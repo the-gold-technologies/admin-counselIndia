@@ -1,5 +1,5 @@
 {
-  "_note": "Page SEO imported from the old admin (admin.counselindia.com → Main Masters → Page SEO) on 2026-11-26. Old addresses are mapped to the new website (e.g. /faq → /faqs, /course/m-a-in-psychology → the current M.A. in Psychology course). Where a page had several old entries the newest was used. Blog post SEO is in blogs-seo-data.json. Share images keep their original links on the old admin server. Loaded by npm run seed — rows already saved in the new admin are never overwritten.",
+  "_note": "Page SEO imported from the old admin (admin.counselindia.com → Main Masters → Page SEO) on 2026-11-26. Old addresses are mapped to the new website (e.g. /course/m-a-in-psychology → the current M.A. in Psychology course). Where a page had several old entries the newest was used. Blog post SEO is in blogs-seo-data.json. Share images keep their original links on the old admin server. Loaded by npm run seed — rows already saved in the new admin are never overwritten.",
   "rows": [
     {
       "path": "/",
@@ -1046,7 +1046,7 @@
       "oldAdminIds": [17]
     },
     {
-      "path": "/events",
+      "path": "/event",
       "pageName": "Events & Workshops",
       "metaTitle": "Discover Exciting Mental-Health Events for Personal Growth",
       "metaDescription": "Join us for insightful workshops, supportive gatherings, and transformative sessions focused on guiding you towards a happier, healthier life.",
@@ -1109,7 +1109,7 @@
       "oldAdminIds": [88]
     },
     {
-      "path": "/faqs",
+      "path": "/faq",
       "pageName": "FAQs",
       "metaTitle": "Ask Anything! Your Questions Answered Here at Counsel India",
       "metaDescription": "Got questions? Explore a range of topics and ask anything on Counsel India's 'Ask a Question' section. Expert responses await!",
@@ -1154,7 +1154,7 @@
       "oldAdminIds": [210]
     },
     {
-      "path": "/newsletter",
+      "path": "/newsLetter",
       "pageName": "Newsletter",
       "metaTitle": "Stay Informed with Counsel India's Newsletter",
       "metaDescription": "Sign up for Counsel India's newsletter to receive valuable insights, tips, and updates straight to your inbox.",
@@ -1208,7 +1208,7 @@
       "oldAdminIds": [74, 67]
     },
     {
-      "path": "/terms-and-conditions",
+      "path": "/terms-condition",
       "pageName": "Terms & Conditions",
       "metaTitle": "Understand Your Rights: Counsel India's Terms and Conditions",
       "metaDescription": "Discover the rules and guidelines governing your use of Counsel India's services in plain, easy-to-understand language.",

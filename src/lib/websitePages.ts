@@ -69,13 +69,13 @@ export const WEBSITE_PAGES: WebsitePage[] = [
     builtInTitle: "News & Media | Counsel India",
   },
   {
-    path: "/events",
+    path: "/event",
     name: "Events & Workshops",
     group: "Main pages",
     builtInTitle: "Events & Workshops | Counsel India",
   },
   {
-    path: "/faqs",
+    path: "/faq",
     name: "FAQs",
     group: "Main pages",
     builtInTitle: "Frequently Asked Questions | Counsel India",
@@ -123,7 +123,7 @@ export const WEBSITE_PAGES: WebsitePage[] = [
     builtInTitle: "Counsel India Support Services | Counsel India",
   },
   { path: "/ebook", name: "E-book", group: "Main pages" },
-  { path: "/newsletter", name: "Newsletter", group: "Main pages" },
+  { path: "/newsLetter", name: "Newsletter", group: "Main pages" },
 
   // Courses
   {
@@ -133,6 +133,31 @@ export const WEBSITE_PAGES: WebsitePage[] = [
     builtInTitle: "Live Courses and Programs | Counsel India",
   },
   { path: "/growth-courses", name: "Growth Courses", group: "Courses" },
+  // Growth course pages (courses written in the website code: growthCoursesData.ts)
+  {
+    path: "/course-detail/psychology-for-everyday-struggles",
+    name: "Growth Course: Psychology for Everyday Struggles",
+    group: "Courses",
+    builtInTitle: "Psychology for Everyday Struggles | Growth Courses | Counsel India",
+  },
+  {
+    path: "/course-detail/counselling-booster-program",
+    name: "Growth Course: Counselling Booster Program",
+    group: "Courses",
+    builtInTitle: "Counselling Booster Program | Growth Courses | Counsel India",
+  },
+  {
+    path: "/course-detail/the-art-of-understanding-yourself",
+    name: "Growth Course: The Art of Understanding Yourself",
+    group: "Courses",
+    builtInTitle: "The Art of Understanding Yourself | Growth Courses | Counsel India",
+  },
+  {
+    path: "/relationshipcounseling",
+    name: "Relationship Psychology Course",
+    group: "Courses",
+    builtInTitle: "Relationship Psychology Course | Counsel India",
+  },
 
   // Community
   {
@@ -222,7 +247,7 @@ export const WEBSITE_PAGES: WebsitePage[] = [
     builtInTitle: "Privacy Policy | Counsel India",
   },
   {
-    path: "/terms-and-conditions",
+    path: "/terms-condition",
     name: "Terms & Conditions",
     group: "Policies",
     builtInTitle: "Terms & Conditions | Counsel India",
@@ -288,6 +313,42 @@ export const WEBSITE_PAGES: WebsitePage[] = [
     name: "General Health Result (alt)",
     group: "Result pages",
     builtInTitle: "General Health Test Result | Counsel India",
+    hideFromGoogle: true,
+  },
+  // Thank-you pages shown after a form is sent, and the lead form landing page
+  {
+    path: "/successful",
+    name: "Submitted Successfully",
+    group: "Result pages",
+    builtInTitle: "Submitted Successfully | Counsel India",
+    hideFromGoogle: true,
+  },
+  {
+    path: "/thanksu",
+    name: "Thank You (Successfully)",
+    group: "Result pages",
+    builtInTitle: "Successfully | Counsel India",
+    hideFromGoogle: true,
+  },
+  {
+    path: "/thank-you-course",
+    name: "Thank You (Course enquiry)",
+    group: "Result pages",
+    builtInTitle: "Thank You | Counsel India",
+    hideFromGoogle: true,
+  },
+  {
+    path: "/thank-you-for-refer",
+    name: "Thank You (Referral)",
+    group: "Result pages",
+    builtInTitle: "Thank You for Your Referral | Counsel India",
+    hideFromGoogle: true,
+  },
+  {
+    path: "/leadform_ci",
+    name: "Course Lead Form",
+    group: "Forms",
+    builtInTitle: "World of Practical Psychology Courses | Counsel India",
     hideFromGoogle: true,
   },
 ];
