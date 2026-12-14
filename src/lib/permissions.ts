@@ -115,7 +115,8 @@ export const ADMIN_SECTIONS: AdminSection[] = [
   {
     key: "events",
     label: "Events",
-    description: "Add, edit or remove events (website /event list, /events/<name> pages, home slider)",
+    description:
+      "Add, edit or remove events (website /event list, /events/<name> pages, home slider)",
     pages: ["/events"],
     apis: ["/api/events"],
   },
