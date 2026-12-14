@@ -14,8 +14,8 @@
 --     so no table rewrite / long lock.
 --
 -- Run (BEFORE deploying the new app build):
---   npm run db:migrate:prod
--- which is:
+--   npm run db:migrate          (runs every pending file in prisma/sql/, each only once)
+-- or only this file:
 --   npx prisma db execute --file prisma/sql/2026-11-13_security_hardening.sql --schema prisma/schema.prisma
 --
 -- Take a backup first:

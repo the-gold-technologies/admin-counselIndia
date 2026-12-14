@@ -53,6 +53,8 @@ export async function proxy(request: NextRequest) {
     /^\/api\/podcasts$/,
     /^\/api\/podcasts\/[^/]+$/,
     /^\/api\/ebooks$/,
+    /^\/api\/events$/,
+    /^\/api\/events\/[^/]+$/,
     /^\/api\/personality-test\/info$/,
     /^\/api\/personality-test\/questions$/,
     /^\/api\/personality-test\/tab-result$/,

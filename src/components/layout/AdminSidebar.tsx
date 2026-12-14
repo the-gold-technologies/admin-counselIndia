@@ -24,6 +24,7 @@ import {
   Award,
   Video,
   Library,
+  CalendarDays,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useAdminAccess } from "@/hooks/useAdminAccess";
@@ -100,6 +101,11 @@ const sidebarLinks: SidebarItem[] = [
     title: "Ebooks",
     href: "/ebooks",
     icon: Library,
+  },
+  {
+    title: "Events",
+    href: "/events",
+    icon: CalendarDays,
   },
   {
     title: "Enquires/Leads",

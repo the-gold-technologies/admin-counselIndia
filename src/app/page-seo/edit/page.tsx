@@ -15,6 +15,7 @@ import {
   websitePageUrl,
 } from "@/lib/pageSeo";
 import { DEFAULTS_PATH, findWebsitePage } from "@/lib/websitePages";
+import { useEventPages } from "@/lib/useEventPages";
 
 function EditPageSeo() {
   const router = useRouter();
@@ -24,7 +25,8 @@ function EditPageSeo() {
   // "Add page" can start with an address prefix, e.g. /events/ from the Event pages card
   const prefill = isNewCustom ? params.get("path") || "" : "";
   const isDefaults = path === DEFAULTS_PATH;
-  const known = findWebsitePage(path);
+  const eventPages = useEventPages();
+  const known = findWebsitePage(path, eventPages);
 
   const [saved, setSaved] = useState<PageSeoItem[] | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
@@ -89,7 +91,7 @@ function EditPageSeo() {
       </div>
     );
   } else {
-    const { rows, defaults } = buildPageRows(saved);
+    const { rows, defaults } = buildPageRows(saved, eventPages);
     const initial: PageSeoFormValues = row
       ? pageSeoToFormValues(row)
       : {

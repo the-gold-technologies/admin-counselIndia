@@ -329,12 +329,16 @@ export interface PageSeoRow {
 }
 
 /** Joins the known website pages with saved rows. Saved paths not in the list become custom pages. */
-export function buildPageRows(saved: PageSeoItem[]): {
+export function buildPageRows(
+  saved: PageSeoItem[],
+  extraPages: WebsitePage[] = []
+): {
   rows: PageSeoRow[];
   defaults: PageSeoItem | null;
 } {
   const byPath = new Map(saved.map((s) => [s.path, s]));
-  const known = new Set(ALL_WEBSITE_PAGES.map((p) => p.path));
+  const pages = [...ALL_WEBSITE_PAGES, ...extraPages];
+  const known = new Set(pages.map((p) => p.path));
   const make = (
     path: string,
     name: string,
@@ -358,7 +362,7 @@ export function buildPageRows(saved: PageSeoItem[]): {
     };
   };
   const rows = [
-    ...ALL_WEBSITE_PAGES.map((p) => make(p.path, p.name, p.group, p)),
+    ...pages.map((p) => make(p.path, p.name, p.group, p)),
     ...saved
       .filter((s) => s.path !== DEFAULTS_PATH && !known.has(s.path))
       .map((s) => make(s.path, s.pageName, itemGroupFor(s.path) || "Custom pages")),

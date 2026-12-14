@@ -469,6 +469,38 @@ model Podcast {
   @@index([isActive, order])
 }
 
+// Events & workshops: the website's /event list, /events/<slug> pages and home "Events Spotlight"
+model Event {
+  id           String   @id @default(cuid())
+  slug         String   @unique
+  name         String
+  thumbnail    String   // Card image on /event and the home spotlight
+  banner       String?  // Wide image at the top of the event page
+  date         String   // Shown as written, e.g. "Oct 26th - 28th, 2024"
+  time         String?
+  type         String   @default("Online") // "Online" | "Offline"
+  address      String?
+  price        Int      @default(0)
+  seats        String?
+  paymentLink  String?
+  about        String[] // Paragraphs
+  perks        String[]
+  areasFocused String[]
+  keyBenefits  String[]
+  keyFeatures  Json?    // [{ title, description }]
+  speakers     Json     @default("[]") // [{ name, designation, image }]
+  faqs         Json     @default("[]") // [{ question, answer }]
+  showOnHome   Boolean  @default(false)
+  homeOrder    Int      @default(0)
+  order        Int      @default(0)
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([isActive, order])
+  @@index([showOnHome, homeOrder])
+}
+
 // Free e-books listed on the website's /ebook page (cover + downloadable PDF)
 model Ebook {
   id          String   @id @default(cuid())

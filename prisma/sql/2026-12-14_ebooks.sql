@@ -8,8 +8,8 @@
 -- Safe to run more than once: every statement uses IF NOT EXISTS.
 --
 -- Run (together with deploying the new website + admin builds):
---   npm run db:migrate:2026-12-14
--- which is:
+--   npm run db:migrate          (runs every pending file in prisma/sql/, each only once)
+-- or only this file:
 --   npx prisma db execute --file prisma/sql/2026-12-14_ebooks.sql --schema prisma/schema.prisma
 -- =============================================================================
 

@@ -858,6 +858,49 @@ async function seedEbooks(prismaInstance) {
   );
 }
 
+// 16. Seed Events (from events-data.json). Only adds events that are missing (matched by
+// slug), so edits made in Admin → Events are never overwritten by a re-run.
+async function seedEvents(prismaInstance) {
+  const p = prismaInstance || prisma;
+  console.log("--- 16/16 Seeding Events ---");
+  const jsonPath = path.join(__dirname, "events-data.json");
+  if (!fs.existsSync(jsonPath)) {
+    console.log("No events-data.json found, skipping.");
+    return;
+  }
+  const items = JSON.parse(fs.readFileSync(jsonPath, "utf8"));
+  const result = await p.event.createMany({
+    data: items.map((item, idx) => ({
+      slug: item.slug,
+      name: item.name,
+      thumbnail: item.thumbnail,
+      banner: item.banner || null,
+      date: item.date,
+      time: item.time || null,
+      type: item.type || "Online",
+      address: item.address || null,
+      price: item.price ?? 0,
+      seats: item.seats || null,
+      paymentLink: item.paymentLink || null,
+      about: item.about || [],
+      perks: item.perks || [],
+      areasFocused: item.areasFocused || [],
+      keyBenefits: item.keyBenefits || [],
+      keyFeatures: item.keyFeatures && item.keyFeatures.length ? item.keyFeatures : undefined,
+      speakers: item.speakers || [],
+      faqs: item.faqs || [],
+      showOnHome: Boolean(item.showOnHome),
+      homeOrder: item.homeOrder ?? 0,
+      order: item.order ?? idx + 1,
+      isActive: item.isActive !== false,
+    })),
+    skipDuplicates: true,
+  });
+  console.log(
+    `✓ Events seeded: ${result.count} added, ${items.length - result.count} already present`
+  );
+}
+
 async function main() {
   console.log("==================================================");
   console.log("🚀 Starting Counsel India CMS Database Seeder");
@@ -879,6 +922,7 @@ async function main() {
     await seedAccreditations(prisma);
     await seedPodcasts(prisma);
     await seedEbooks(prisma);
+    await seedEvents(prisma);
 
     console.log("==================================================");
     console.log("✅ All seeds completed successfully!");
@@ -908,6 +952,7 @@ module.exports = {
   seedAccreditations,
   seedPodcasts,
   seedEbooks,
+  seedEvents,
 };
 
 if (require.main === module) {

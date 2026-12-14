@@ -354,170 +354,16 @@ export const WEBSITE_PAGES: WebsitePage[] = [
 ];
 
 /**
- * Event pages of the website. Events are written in the website code
- * (counselIndia → src/components/events/data/eventsData.ts) and have no admin form, so each
- * event is listed here and gets its own SEO in Page SEO. Add new events here too.
+ * Event pages of the website (/events/<slug>). Events are managed in Admin → Events, so this
+ * list is built from them (see useEventPages) and every event gets its own SEO in Page SEO.
  */
-export const EVENT_PAGES: WebsitePage[] = [
-  {
-    path: "/events/masterclass-on-relationship-psychology",
-    name: "Masterclass on Relationship Psychology",
+export const eventPagesFrom = (events: { slug: string; name: string }[]): WebsitePage[] =>
+  events.map((e) => ({
+    path: `/events/${e.slug}`,
+    name: e.name,
     group: "Event pages",
-    builtInTitle: "Masterclass on Relationship Psychology | Counsel India Events",
-  },
-  {
-    path: "/events/emotional-well-being-and-happiness",
-    name: "Emotional Well-Being and Happiness",
-    group: "Event pages",
-    builtInTitle: "Emotional Well-Being and Happiness | Counsel India Events",
-  },
-  {
-    path: "/events/3-day-live-online-bootcamp-on-self-healing-live-a-happy-life",
-    name: "3-Day LIVE & Online Bootcamp on Self-Healing & Live a Happy Life!",
-    group: "Event pages",
-    builtInTitle:
-      "3-Day LIVE & Online Bootcamp on Self-Healing & Live a Happy Life! | Counsel India Events",
-  },
-  {
-    path: "/events/skills-required-to-become-a-counsellor",
-    name: "Skills Required to become a Counsellor",
-    group: "Event pages",
-    builtInTitle: "Skills Required to become a Counsellor | Counsel India Events",
-  },
-  {
-    path: "/events/one-day-at-counsel-india",
-    name: "One Day at Counsel India",
-    group: "Event pages",
-    builtInTitle: "One Day at Counsel India | Counsel India Events",
-  },
-  {
-    path: "/events/master-emotional-well-being-and-happiness",
-    name: "Master Emotional Well-being and Happiness",
-    group: "Event pages",
-    builtInTitle: "Master Emotional Well-being and Happiness | Counsel India Events",
-  },
-  {
-    path: "/events/become-a-counsellor-guarantee-10x-growth-in-life",
-    name: "Become a counsellor & guarantee 10x growth in life",
-    group: "Event pages",
-    builtInTitle: "Become a counsellor & guarantee 10x growth in life | Counsel India Events",
-  },
-  {
-    path: "/events/competitive-exam-with-healthy-mind-booster-program",
-    name: "Competitive Exam with Healthy Mind - Booster Program",
-    group: "Event pages",
-    builtInTitle: "Competitive Exam with Healthy Mind - Booster Program | Counsel India Events",
-  },
-  {
-    path: "/events/workshop-on-nurturing-attachment-in-your-child-with-expressive-art",
-    name: "Workshop on Nurturing Attachment in Your Child with Expressive Art!",
-    group: "Event pages",
-    builtInTitle:
-      "Workshop on Nurturing Attachment in Your Child with Expressive Art! | Counsel India Events",
-  },
-  {
-    path: "/events/how-to-upskill-your-career-in-the-field-of-psychology-and-earn-in-6-figures",
-    name: "How to Upskill your Career in the field of psychology and Earn in 6 figures",
-    group: "Event pages",
-    builtInTitle:
-      "How to Upskill your Career in the field of psychology and Earn in 6 figures | Counsel India Events",
-  },
-  {
-    path: "/events/emotional-intelligence-through-expressive-art",
-    name: "Emotional Intelligence through Expressive ART",
-    group: "Event pages",
-    builtInTitle: "Emotional Intelligence through Expressive ART | Counsel India Events",
-  },
-  {
-    path: "/events/how-to-become-a-successful-counsellor-10x-your-income",
-    name: "How To Become A Successful Counsellor & 10X Your Income",
-    group: "Event pages",
-    builtInTitle: "How To Become A Successful Counsellor & 10X Your Income | Counsel India Events",
-  },
-  {
-    path: "/events/roadmap-to-become-a-successful-counsellor-5x-your-earning",
-    name: "Roadmap to become a successful counsellor, 5x your earning",
-    group: "Event pages",
-    builtInTitle:
-      "Roadmap to become a successful counsellor, 5x your earning | Counsel India Events",
-  },
-  {
-    path: "/events/emotional-wellbeing-and-happiness",
-    name: "Emotional Wellbeing and Happiness",
-    group: "Event pages",
-    builtInTitle: "Emotional Wellbeing and Happiness | Counsel India Events",
-  },
-  {
-    path: "/events/start-your-career-in-psychology-5x-your-growth",
-    name: "Start Your Career in Psychology & 5x Your Growth",
-    group: "Event pages",
-    builtInTitle: "Start Your Career in Psychology & 5x Your Growth | Counsel India Events",
-  },
-  {
-    path: "/events/how-to-grow-as-a-counsellor-and-earn-7lpa",
-    name: "How to grow as a Counsellor and earn 7LPA",
-    group: "Event pages",
-    builtInTitle: "How to grow as a Counsellor and earn 7LPA | Counsel India Events",
-  },
-  {
-    path: "/events/counsellor-se-charcha-episode-2",
-    name: "Counsellor Se Charcha - Episode 2",
-    group: "Event pages",
-    builtInTitle: "Counsellor Se Charcha - Episode 2 | Counsel India Events",
-  },
-  {
-    path: "/events/step-by-step-process-to-become-counsellor-and-earn-at-least-7-lpa",
-    name: "Step by Step process to become Counsellor and earn at least 7 LPA",
-    group: "Event pages",
-    builtInTitle:
-      "Step by Step process to become Counsellor and earn at least 7 LPA | Counsel India Events",
-  },
-  {
-    path: "/events/counsellor-se-charcha",
-    name: "Counsellor Se Charcha",
-    group: "Event pages",
-    builtInTitle: "Counsellor Se Charcha | Counsel India Events",
-  },
-  {
-    path: "/events/become-a-counsellor-and-guarantee-10x-growth-in-life",
-    name: "Become a Counsellor and Guarantee 10X Growth in Life",
-    group: "Event pages",
-    builtInTitle: "Become a Counsellor and Guarantee 10X Growth in Life | Counsel India Events",
-  },
-  {
-    path: "/events/how-to-grow-as-a-counsellor-and-earn-50k-month",
-    name: "How to grow as a Counsellor and earn 50K/month",
-    group: "Event pages",
-    builtInTitle: "How to grow as a Counsellor and earn 50K/month | Counsel India Events",
-  },
-  {
-    path: "/events/manage-your-day-to-day-life",
-    name: "Manage your day to day life",
-    group: "Event pages",
-    builtInTitle: "Manage your day to day life | Counsel India Events",
-  },
-  {
-    path: "/events/successful-counsellor",
-    name: "How to become a successful counsellor and 10x your income",
-    group: "Event pages",
-    builtInTitle:
-      "How to become a successful counsellor and 10x your income | Counsel India Events",
-  },
-  {
-    path: "/events/crack-competitive-exams-with-a-healthy-mind-exclusive-bootcamp",
-    name: "Crack Competitive Exams with a Healthy Mind : Exclusive Bootcamp!",
-    group: "Event pages",
-    builtInTitle:
-      "Crack Competitive Exams with a Healthy Mind : Exclusive Bootcamp! | Counsel India Events",
-  },
-  {
-    path: "/events/mega-offline-event-roadmap-to-become-a-successful-counselor-5x-your-earning",
-    name: "MEGA OFFLINE EVENT - Roadmap to Become a Successful Counselor, 5x your Earning",
-    group: "Event pages",
-    builtInTitle:
-      "MEGA OFFLINE EVENT - Roadmap to Become a Successful Counselor, 5x your Earning | Counsel India Events",
-  },
-];
+    builtInTitle: `${e.name} | Counsel India Events`,
+  }));
 
 /**
  * Pages built per item. Their SEO is saved in Page SEO under these addresses (one row per item,
@@ -571,6 +417,7 @@ export const DYNAMIC_PAGES: {
   },
 ];
 
-export const ALL_WEBSITE_PAGES: WebsitePage[] = [...WEBSITE_PAGES, ...EVENT_PAGES];
+export const ALL_WEBSITE_PAGES: WebsitePage[] = WEBSITE_PAGES;
 
-export const findWebsitePage = (path: string) => ALL_WEBSITE_PAGES.find((p) => p.path === path);
+export const findWebsitePage = (path: string, extra: WebsitePage[] = []) =>
+  [...ALL_WEBSITE_PAGES, ...extra].find((p) => p.path === path);

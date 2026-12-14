@@ -113,6 +113,13 @@ export const ADMIN_SECTIONS: AdminSection[] = [
     apis: ["/api/ebooks"],
   },
   {
+    key: "events",
+    label: "Events",
+    description: "Add, edit or remove events (website /event list, /events/<name> pages, home slider)",
+    pages: ["/events"],
+    apis: ["/api/events"],
+  },
+  {
     key: "staff",
     label: "Staff & Roles",
     description: "Add staff and control their access",
@@ -143,6 +150,7 @@ const SHARED_PATHS: { prefix: string; anyOf: string[] }[] = [
       "accreditations",
       "podcasts",
       "ebooks",
+      "events",
     ],
   },
 ];

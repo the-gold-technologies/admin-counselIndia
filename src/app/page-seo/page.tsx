@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 import { SearchableSelect } from "@/components/ui/SearchableSelect";
 import { PageSeoItem, PageSeoRow, buildPageRows, gradeClasses, scoreRow } from "@/lib/pageSeo";
+import { useEventPages } from "@/lib/useEventPages";
 import { DEFAULTS_PATH, DYNAMIC_PAGES, PAGE_GROUPS } from "@/lib/websitePages";
 import { generatePageSeoPdf } from "@/lib/generatePageSeoPdf";
 
@@ -62,7 +63,8 @@ export default function PageSeoListPage() {
     load();
   }, [load]);
 
-  const { rows, defaults } = useMemo(() => buildPageRows(saved), [saved]);
+  const eventPages = useEventPages();
+  const { rows, defaults } = useMemo(() => buildPageRows(saved, eventPages), [saved, eventPages]);
   const scored = useMemo(
     () => rows.map((r) => ({ row: r, score: scoreRow(r, rows, defaults) })),
     [rows, defaults]

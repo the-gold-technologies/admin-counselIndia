@@ -15,8 +15,8 @@
 --   * One transaction — either everything is applied or nothing is.
 --
 -- Run (BEFORE deploying the new admin build):
---   npm run db:migrate:2026-11-26
--- which is:
+--   npm run db:migrate          (runs every pending file in prisma/sql/, each only once)
+-- or only this file:
 --   npx prisma db execute --file prisma/sql/2026-11-26_all_changes.sql --schema prisma/schema.prisma
 --
 -- Take a backup first:
@@ -134,7 +134,10 @@ ALTER TABLE "Counselor" ADD COLUMN IF NOT EXISTS "isFeatured" BOOLEAN NOT NULL D
 CREATE INDEX IF NOT EXISTS "Counselor_isFeatured_sNo_idx" ON "Counselor"("isFeatured", "sNo");
 
 -- Active trainers shown at the top: Sweta A. Gorania (269), Nazima Sayyed (170), Varnica Kotnala (152)
-UPDATE "Counselor" SET "isFeatured" = true WHERE "liveId" IN ('269', '170', '152');
+-- Only on a database where nobody is featured yet, so a re-run never overrides choices made in the admin.
+UPDATE "Counselor" SET "isFeatured" = true
+ WHERE "liveId" IN ('269', '170', '152')
+   AND NOT EXISTS (SELECT 1 FROM "Counselor" WHERE "isFeatured" = true);
 
 -- -----------------------------------------------------------------------------
 -- 6. Page SEO imported from the old admin (admin.counselindia.com → Page SEO)
