@@ -28,6 +28,8 @@ import {
 } from "lucide-react";
 import { Course, SubModuleItem } from "@/types/course";
 import { generateSubModulePdf } from "@/lib/generateSubModulePdf";
+import { ImageUploadField } from "@/components/ui/ImageUploadField";
+import { CustomSelect } from "@/components/ui/CustomSelect";
 
 interface Props {
   courseId: string;
@@ -1319,9 +1321,9 @@ export default function CourseSubModuleManager({
       {/* Add / Edit Item Modal */}
       {isModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl max-w-lg w-full shadow-2xl border border-gray-200 overflow-hidden animate-in fade-in zoom-in-95 duration-150">
+          <div className="bg-white rounded-2xl max-w-lg w-full max-h-[90vh] flex flex-col shadow-2xl border border-gray-200 overflow-hidden animate-in fade-in zoom-in-95 duration-150">
             {/* Header */}
-            <div className="flex items-center justify-between px-6 py-4 border-b border-gray-100 bg-gray-50/70">
+            <div className="flex items-center justify-between px-6 py-4 border-b border-gray-100 bg-gray-50/70 shrink-0">
               <h3 className="font-bold text-gray-900 text-base">
                 {editingIndex !== null ? "Edit Item" : "Add New Item"}
               </h3>
@@ -1335,7 +1337,7 @@ export default function CourseSubModuleManager({
             </div>
 
             {/* Form */}
-            <div className="p-6 space-y-4">
+            <div className="p-6 space-y-4 overflow-y-auto">
               <div>
                 <label className="text-xs font-bold text-gray-700 uppercase tracking-wider block mb-1">
                   Title / Content *
@@ -1355,17 +1357,13 @@ export default function CourseSubModuleManager({
                     Type
                   </label>
                   {typeOptions.length > 0 ? (
-                    <select
+                    <CustomSelect
                       value={itemType}
-                      onChange={(e) => setItemType(e.target.value)}
-                      className="w-full h-10 px-3 text-xs rounded-xl border border-gray-200 focus:outline-none focus:border-[#09A64A] font-semibold text-gray-800 bg-white"
-                    >
-                      {typeOptions.map((opt) => (
-                        <option key={opt} value={opt}>
-                          {opt}
-                        </option>
-                      ))}
-                    </select>
+                      onChange={(val) => setItemType(val)}
+                      options={typeOptions}
+                      className="w-full"
+                      ariaLabel="Select Item Type"
+                    />
                   ) : (
                     <input
                       type="text"
@@ -1391,70 +1389,44 @@ export default function CourseSubModuleManager({
                 </div>
               </div>
 
-              <div className="grid grid-cols-2 gap-3 items-center">
-                <div>
-                  <label className="text-xs font-bold text-gray-700 uppercase tracking-wider block mb-1">
-                    Status
-                  </label>
-                  <button
-                    type="button"
-                    onClick={() => setItemStatus(itemStatus === "Active" ? "Inactive" : "Active")}
-                    className={`w-full h-10 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 transition-colors cursor-pointer ${
-                      itemStatus === "Active"
-                        ? "bg-[#09A64A] text-white shadow-2xs"
-                        : "bg-gray-100 text-gray-600 border border-gray-200"
-                    }`}
-                  >
-                    {itemStatus === "Active" ? (
-                      <>
-                        <Check className="w-3.5 h-3.5" />
-                        <span>Active</span>
-                      </>
-                    ) : (
-                      <span>Inactive</span>
-                    )}
-                  </button>
-                </div>
-
-                <div>
-                  <label className="text-xs font-bold text-gray-700 uppercase tracking-wider block mb-1">
-                    Image URL
-                  </label>
-                  <input
-                    type="text"
-                    value={itemImage}
-                    onChange={(e) => setItemImage(e.target.value)}
-                    placeholder="https://... or /images/..."
-                    className="w-full h-10 px-3 text-xs rounded-xl border border-gray-200 focus:outline-none focus:border-[#09A64A]"
-                  />
-                </div>
+              <div>
+                <label className="text-xs font-bold text-gray-700 uppercase tracking-wider block mb-1">
+                  Status
+                </label>
+                <button
+                  type="button"
+                  onClick={() => setItemStatus(itemStatus === "Active" ? "Inactive" : "Active")}
+                  className={`w-full h-10 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 transition-colors cursor-pointer ${
+                    itemStatus === "Active"
+                      ? "bg-[#09A64A] text-white shadow-2xs"
+                      : "bg-gray-100 text-gray-600 border border-gray-200"
+                  }`}
+                >
+                  {itemStatus === "Active" ? (
+                    <>
+                      <Check className="w-3.5 h-3.5" />
+                      <span>Active</span>
+                    </>
+                  ) : (
+                    <span>Inactive</span>
+                  )}
+                </button>
               </div>
 
-              {itemImage && (
-                <div className="p-2 border border-gray-200 rounded-xl bg-gray-50 flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-lg border border-gray-200 overflow-hidden bg-white shrink-0">
-                    <img
-                      src={encodeURI(decodeURI(itemImage))}
-                      alt="Preview"
-                      className="w-full h-full object-cover"
-                      onError={(e) => {
-                        (e.target as HTMLElement).style.display = "none";
-                      }}
-                    />
-                  </div>
-                  <div className="min-w-0 flex-1">
-                    <p className="text-[11px] font-semibold text-gray-700 truncate">{itemImage}</p>
-                    <p className="text-[10px] text-emerald-600 font-bold">Image preview</p>
-                  </div>
-                  <button
-                    type="button"
-                    onClick={() => setItemImage("")}
-                    className="p-1 text-gray-400 hover:text-rose-600"
-                  >
-                    <X className="w-4 h-4" />
-                  </button>
-                </div>
-              )}
+              <div className="space-y-2">
+                <ImageUploadField
+                  label="Image (Upload or Paste URL)"
+                  value={itemImage}
+                  onChange={(url) => setItemImage(url)}
+                />
+                <input
+                  type="text"
+                  value={itemImage}
+                  onChange={(e) => setItemImage(e.target.value)}
+                  placeholder="Or paste image URL (https://... or /images/...)"
+                  className="w-full h-9 px-3 text-xs rounded-xl border border-gray-200 focus:outline-none focus:border-[#09A64A] text-gray-700"
+                />
+              </div>
 
               {/* Actions */}
               <div className="flex items-center justify-end gap-3 pt-3 border-t border-gray-100">

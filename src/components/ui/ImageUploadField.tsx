@@ -9,6 +9,8 @@ interface ImageUploadFieldProps {
   onChange: (url: string) => void;
   tooltip?: string;
   containerClassName?: string;
+  /** Where to load the preview from, when the stored value is not loadable here (e.g. a website path). */
+  previewUrl?: string;
 }
 
 export const ImageUploadField: React.FC<ImageUploadFieldProps> = ({
@@ -16,6 +18,7 @@ export const ImageUploadField: React.FC<ImageUploadFieldProps> = ({
   value = "",
   onChange,
   containerClassName = "",
+  previewUrl,
 }) => {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [isDragging, setIsDragging] = useState(false);
@@ -79,11 +82,13 @@ export const ImageUploadField: React.FC<ImageUploadFieldProps> = ({
   };
 
   // Resolve display URL
-  const displayUrl = value
-    ? value.startsWith("http") || value.startsWith("/")
-      ? value
-      : `/uploads/${value}`
-    : "";
+  const displayUrl = previewUrl
+    ? previewUrl
+    : value
+      ? value.startsWith("http") || value.startsWith("/")
+        ? value
+        : `/uploads/${value}`
+      : "";
 
   return (
     <div className={`flex flex-col gap-2 ${containerClassName}`}>

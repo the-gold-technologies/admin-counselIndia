@@ -830,6 +830,34 @@ async function seedPodcasts(prismaInstance) {
   console.log("✓ Podcasts seeded successfully");
 }
 
+// 15. Seed Ebooks (from ebooks-data.json). Only adds e-books that are missing (matched by
+// slug), so edits made in Admin → Ebooks are never overwritten by a re-run.
+async function seedEbooks(prismaInstance) {
+  const p = prismaInstance || prisma;
+  console.log("--- 15/15 Seeding Ebooks ---");
+  const jsonPath = path.join(__dirname, "ebooks-data.json");
+  if (!fs.existsSync(jsonPath)) {
+    console.log("No ebooks-data.json found, skipping.");
+    return;
+  }
+  const items = JSON.parse(fs.readFileSync(jsonPath, "utf8"));
+  const result = await p.ebook.createMany({
+    data: items.map((item, idx) => ({
+      name: item.name,
+      slug: item.slug,
+      image: item.image,
+      downloadUrl: item.downloadUrl,
+      category: item.category || null,
+      order: item.order ?? idx + 1,
+      isActive: item.isActive !== false,
+    })),
+    skipDuplicates: true,
+  });
+  console.log(
+    `✓ Ebooks seeded: ${result.count} added, ${items.length - result.count} already present`
+  );
+}
+
 async function main() {
   console.log("==================================================");
   console.log("🚀 Starting Counsel India CMS Database Seeder");
@@ -850,6 +878,7 @@ async function main() {
     await seedTeamMembers(prisma);
     await seedAccreditations(prisma);
     await seedPodcasts(prisma);
+    await seedEbooks(prisma);
 
     console.log("==================================================");
     console.log("✅ All seeds completed successfully!");
@@ -878,6 +907,7 @@ module.exports = {
   seedTeamMembers,
   seedAccreditations,
   seedPodcasts,
+  seedEbooks,
 };
 
 if (require.main === module) {

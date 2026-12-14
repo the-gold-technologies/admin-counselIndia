@@ -23,6 +23,7 @@ import {
   SearchCheck,
   Award,
   Video,
+  Library,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useAdminAccess } from "@/hooks/useAdminAccess";
@@ -94,6 +95,11 @@ const sidebarLinks: SidebarItem[] = [
     title: "Podcasts",
     href: "/podcasts",
     icon: Video,
+  },
+  {
+    title: "Ebooks",
+    href: "/ebooks",
+    icon: Library,
   },
   {
     title: "Enquires/Leads",

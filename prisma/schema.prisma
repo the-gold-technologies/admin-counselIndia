@@ -469,3 +469,19 @@ model Podcast {
   @@index([isActive, order])
 }
 
+// Free e-books listed on the website's /ebook page (cover + downloadable PDF)
+model Ebook {
+  id          String   @id @default(cuid())
+  name        String
+  slug        String   @unique
+  image       String   // Cover image: website path (/ebook/...) or uploaded URL
+  downloadUrl String   // PDF: website path (/ebook/...) or uploaded URL
+  category    String?
+  order       Int      @default(0)
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([isActive, order])
+}
+
