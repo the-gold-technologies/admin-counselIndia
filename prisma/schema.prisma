@@ -517,3 +517,19 @@ model Ebook {
   @@index([isActive, order])
 }
 
+
+// Job openings listed on the website's /career page
+model JobOpening {
+  id          String   @id @default(cuid())
+  title       String
+  slug        String   @unique
+  summary     String   // Short text on the job card
+  description String   // Full text in "Read More". Lines starting "### " are headings, "- " bullets
+  applyUrl    String   // "Apply Now" link (e.g. a Google Form)
+  order       Int      @default(0)
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([isActive, order])
+}

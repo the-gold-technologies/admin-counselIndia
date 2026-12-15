@@ -21,6 +21,7 @@ import CounsellorTable from "@/components/counsellors/CounsellorTable";
 import { generateCounsellorPdf } from "@/lib/generateCounsellorPdf";
 import { CounselorItem } from "@/types/counsellor";
 
+import { toast } from "@/components/ui/Toaster";
 function CounsellorsContent() {
   const searchParams = useSearchParams();
   const router = useRouter();
@@ -127,7 +128,7 @@ function CounsellorsContent() {
         );
         fetchCounsellors();
       } else {
-        alert(json.error || "Could not update");
+        toast.error(json.error || "Could not update");
       }
     } catch (err) {
       console.error("Failed to toggle show-at-top:", err);
@@ -248,7 +249,7 @@ function CounsellorsContent() {
         json.success && Array.isArray(json.data) ? json.data : counsellors;
 
       if (exportList.length === 0) {
-        alert("No counsellors to print for this selection.");
+        toast.info("No counsellors to print for this selection.");
         return;
       }
 

@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { AdminSidebar } from "./AdminSidebar";
 import { AdminAccessProvider } from "@/hooks/useAdminAccess";
 import type { Access } from "@/lib/permissions";
+import { Toaster } from "@/components/ui/Toaster";
 
 export function AdminShell({
   children,
@@ -28,6 +29,7 @@ export function AdminShell({
           <div className="px-10 py-8">{children}</div>
         </main>
       </div>
+      <Toaster />
     </AdminAccessProvider>
   );
 }

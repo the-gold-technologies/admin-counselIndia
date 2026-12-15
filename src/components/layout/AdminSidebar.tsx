@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import {
@@ -25,6 +25,7 @@ import {
   Video,
   Library,
   CalendarDays,
+  Briefcase,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useAdminAccess } from "@/hooks/useAdminAccess";
@@ -106,6 +107,11 @@ const sidebarLinks: SidebarItem[] = [
     title: "Events",
     href: "/events",
     icon: CalendarDays,
+  },
+  {
+    title: "Job Openings",
+    href: "/job-openings",
+    icon: Briefcase,
   },
   {
     title: "Enquires/Leads",
@@ -267,6 +273,22 @@ export function AdminSidebar() {
     });
   }, [pathname]);
 
+  // Keep the current page's link in view: on load (or a direct link to a page far down the
+  // list) the sidebar scrolls to it. Runs after its group has opened.
+  const navRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const container = navRef.current;
+    const active = container?.querySelector<HTMLElement>('[data-active="true"]');
+    if (!container || !active) return;
+    const box = container.getBoundingClientRect();
+    const item = active.getBoundingClientRect();
+    if (item.top >= box.top && item.bottom <= box.bottom) return; // already visible
+    container.scrollTo({
+      top: container.scrollTop + (item.top - box.top) - (box.height - item.height) / 2,
+      behavior: "smooth",
+    });
+  }, [pathname, openGroups]);
+
   const toggleGroup = (title: string) => {
     setOpenGroups((prev) =>
       prev.includes(title) ? prev.filter((t) => t !== title) : [...prev, title]
@@ -293,7 +315,7 @@ export function AdminSidebar() {
       </div>
 
       {/* Navigation Links */}
-      <div className="flex-1 overflow-y-auto py-4 custom-scrollbar">
+      <div ref={navRef} className="flex-1 overflow-y-auto py-4 custom-scrollbar">
         <nav className="space-y-1.5 px-4">
           {visibleLinks.map((item, index) => {
             const isActive =
@@ -348,6 +370,7 @@ export function AdminSidebar() {
                           <Link
                             key={subIndex}
                             href={sublink.href}
+                            data-active={isSubActive}
                             className={cn(
                               "flex items-center gap-2.5 px-3 py-2 rounded-xl text-[13px] font-semibold transition-all duration-150 whitespace-nowrap",
                               isSubActive
@@ -378,6 +401,7 @@ export function AdminSidebar() {
               <Link
                 key={index}
                 href={item.href!}
+                data-active={isActive}
                 className={cn(
                   "flex items-center justify-between px-3.5 py-2.5 rounded-xl text-[14px] font-medium transition-all duration-150 whitespace-nowrap",
                   isActive

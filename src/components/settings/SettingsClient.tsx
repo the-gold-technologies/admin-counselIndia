@@ -9,8 +9,6 @@ import {
   FileText,
   PanelBottom,
   Save,
-  CheckCircle2,
-  AlertCircle,
   Loader2,
   Building,
   Mail,
@@ -19,6 +17,7 @@ import {
 } from "lucide-react";
 import { ImageUploadField } from "@/components/ui/ImageUploadField";
 import { CmsEditor } from "@/components/ui/CmsEditor";
+import { toast } from "@/components/ui/Toaster";
 
 export type SettingsTab = "admin" | "config" | "contact" | "content" | "footer";
 
@@ -31,10 +30,6 @@ export function SettingsClient({ initialTab = "admin" }: SettingsClientProps) {
   const [activeTab, setActiveTab] = useState<SettingsTab>(initialTab);
   const [loading, setLoading] = useState(true);
   const [savingTab, setSavingTab] = useState<SettingsTab | null>(null);
-  const [toast, setToast] = useState<{
-    type: "success" | "error";
-    message: string;
-  } | null>(null);
 
   // Settings State
   const [settings, setSettings] = useState({
@@ -112,10 +107,7 @@ export function SettingsClient({ initialTab = "admin" }: SettingsClientProps) {
         }
       } catch (err) {
         console.error("Failed to load settings:", err);
-        setToast({
-          type: "error",
-          message: "Failed to load settings. Please refresh.",
-        });
+        toast.error("Failed to load settings. Please refresh.");
       } finally {
         setLoading(false);
       }
@@ -135,12 +127,8 @@ export function SettingsClient({ initialTab = "admin" }: SettingsClientProps) {
     router.push(`/settings/${tab}`);
   };
 
-  const showToast = (message: string, type: "success" | "error" = "success") => {
-    setToast({ type, message });
-    setTimeout(() => {
-      setToast(null);
-    }, 4000);
-  };
+  const showToast = (message: string, type: "success" | "error" = "success") =>
+    type === "success" ? toast.success(message) : toast.error(message);
 
   const handleSaveTab = async (tab: SettingsTab) => {
     try {
@@ -204,7 +192,7 @@ export function SettingsClient({ initialTab = "admin" }: SettingsClientProps) {
 
       const res = await fetch("/api/settings", {
         method: "PATCH",
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type": "application/json", "x-no-toast": "1" },
         body: JSON.stringify(payload),
       });
 
@@ -245,24 +233,6 @@ export function SettingsClient({ initialTab = "admin" }: SettingsClientProps) {
 
   return (
     <div className="space-y-8 pb-16">
-      {/* Toast Notification */}
-      {toast && (
-        <div
-          className={`fixed top-6 right-6 z-50 flex items-center gap-3 px-5 py-3.5 rounded-2xl shadow-xl border text-xs font-bold transition-all duration-300 animate-in fade-in slide-in-from-top-4 ${
-            toast.type === "success"
-              ? "bg-emerald-50 border-emerald-200 text-emerald-800"
-              : "bg-rose-50 border-rose-200 text-rose-800"
-          }`}
-        >
-          {toast.type === "success" ? (
-            <CheckCircle2 className="w-4 h-4 text-[#09A64A] shrink-0" />
-          ) : (
-            <AlertCircle className="w-4 h-4 text-rose-600 shrink-0" />
-          )}
-          <span>{toast.message}</span>
-        </div>
-      )}
-
       {/* Top Header matching Courses & Counsellors page layout */}
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>

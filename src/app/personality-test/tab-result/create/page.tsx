@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, CheckCircle2, Loader2 } from "lucide-react";
 
+import { toast } from "@/components/ui/Toaster";
 export default function CreateTabResultPage() {
   const router = useRouter();
   const [submitting, setSubmitting] = useState(false);
@@ -31,11 +32,11 @@ export default function CreateTabResultPage() {
       if (json.success) {
         router.push("/personality-test/tab-result");
       } else {
-        alert(json.error || "Failed to create tab result");
+        toast.error(json.error || "Failed to create tab result");
       }
     } catch (err) {
       console.error("Create error:", err);
-      alert("An unexpected error occurred.");
+      toast.error("An unexpected error occurred.");
     } finally {
       setSubmitting(false);
     }

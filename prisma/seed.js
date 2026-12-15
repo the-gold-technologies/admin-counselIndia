@@ -901,6 +901,34 @@ async function seedEvents(prismaInstance) {
   );
 }
 
+// 17. Seed Job Openings (from job-openings-data.json). Only adds openings that are missing
+// (matched by slug), so edits made in Admin → Job Openings are never overwritten by a re-run.
+async function seedJobOpenings(prismaInstance) {
+  const p = prismaInstance || prisma;
+  console.log("--- 17/17 Seeding Job Openings ---");
+  const jsonPath = path.join(__dirname, "job-openings-data.json");
+  if (!fs.existsSync(jsonPath)) {
+    console.log("No job-openings-data.json found, skipping.");
+    return;
+  }
+  const items = JSON.parse(fs.readFileSync(jsonPath, "utf8"));
+  const result = await p.jobOpening.createMany({
+    data: items.map((item, idx) => ({
+      title: item.title,
+      slug: item.slug,
+      summary: item.summary || "",
+      description: item.description || "",
+      applyUrl: item.applyUrl,
+      order: item.order ?? idx + 1,
+      isActive: item.isActive !== false,
+    })),
+    skipDuplicates: true,
+  });
+  console.log(
+    `✓ Job openings seeded: ${result.count} added, ${items.length - result.count} already present`
+  );
+}
+
 async function main() {
   console.log("==================================================");
   console.log("🚀 Starting Counsel India CMS Database Seeder");
@@ -923,6 +951,7 @@ async function main() {
     await seedPodcasts(prisma);
     await seedEbooks(prisma);
     await seedEvents(prisma);
+    await seedJobOpenings(prisma);
 
     console.log("==================================================");
     console.log("✅ All seeds completed successfully!");
@@ -953,6 +982,7 @@ module.exports = {
   seedPodcasts,
   seedEbooks,
   seedEvents,
+  seedJobOpenings,
 };
 
 if (require.main === module) {

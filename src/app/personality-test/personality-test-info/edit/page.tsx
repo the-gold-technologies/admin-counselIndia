@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import { ChevronLeft, CheckCircle2, Loader2, Save } from "lucide-react";
 import { CmsEditor } from "@/components/ui/CmsEditor";
 
+import { toast } from "@/components/ui/Toaster";
 export default function EditPersonalityTestInfoPage() {
   const router = useRouter();
   const [loading, setLoading] = useState(true);
@@ -59,11 +60,11 @@ export default function EditPersonalityTestInfoPage() {
       if (json.success) {
         router.push("/personality-test/personality-test-info");
       } else {
-        alert(json.error || "Failed to update configuration");
+        toast.error(json.error || "Failed to update configuration");
       }
     } catch (err) {
       console.error("Save error:", err);
-      alert("An unexpected error occurred.");
+      toast.error("An unexpected error occurred.");
     } finally {
       setSubmitting(false);
     }

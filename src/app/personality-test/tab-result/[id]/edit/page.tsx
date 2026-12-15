@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, CheckCircle2, Loader2 } from "lucide-react";
 
+import { toast } from "@/components/ui/Toaster";
 export default function EditTabResultPage({ params }: { params: Promise<{ id: string }> }) {
   const resolvedParams = use(params);
   const resultId = resolvedParams.id;
@@ -35,7 +36,7 @@ export default function EditTabResultPage({ params }: { params: Promise<{ id: st
             status: item.status || "Active",
           });
         } else {
-          alert("Tab result not found");
+          toast.error("Tab result not found");
           router.push("/personality-test/tab-result");
         }
       } catch (err) {
@@ -62,11 +63,11 @@ export default function EditTabResultPage({ params }: { params: Promise<{ id: st
       if (json.success) {
         router.push("/personality-test/tab-result");
       } else {
-        alert(json.error || "Failed to update tab result");
+        toast.error(json.error || "Failed to update tab result");
       }
     } catch (err) {
       console.error("Update error:", err);
-      alert("An unexpected error occurred.");
+      toast.error("An unexpected error occurred.");
     } finally {
       setSubmitting(false);
     }

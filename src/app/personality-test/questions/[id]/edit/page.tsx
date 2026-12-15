@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, CheckCircle2, Loader2 } from "lucide-react";
 
+import { toast } from "@/components/ui/Toaster";
 const PERSONALITY_TYPES = ["Achiever", "Empath", "Logical", "Enthusiast", "Initiator"];
 
 export default function EditQuestionPage({ params }: { params: Promise<{ id: string }> }) {
@@ -56,7 +57,7 @@ export default function EditQuestionPage({ params }: { params: Promise<{ id: str
             status: item.status || "Active",
           });
         } else {
-          alert("Question not found");
+          toast.error("Question not found");
           router.push("/personality-test/questions");
         }
       } catch (err) {
@@ -89,11 +90,11 @@ export default function EditQuestionPage({ params }: { params: Promise<{ id: str
       if (json.success) {
         router.push("/personality-test/questions");
       } else {
-        alert(json.error || "Failed to update question");
+        toast.error(json.error || "Failed to update question");
       }
     } catch (err) {
       console.error("Update error:", err);
-      alert("An unexpected error occurred.");
+      toast.error("An unexpected error occurred.");
     } finally {
       setSubmitting(false);
     }

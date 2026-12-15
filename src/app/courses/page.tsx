@@ -23,6 +23,7 @@ import { SearchableSelect } from "@/components/ui/SearchableSelect";
 import { generateCoursesPdf } from "@/lib/generateCoursesPdf";
 import { Course, CourseStats } from "@/types/course";
 
+import { toast } from "@/components/ui/Toaster";
 function CoursesContent() {
   const searchParams = useSearchParams();
   const router = useRouter();
@@ -222,7 +223,7 @@ function CoursesContent() {
       const exportList: Course[] = json.courses || courses;
 
       if (exportList.length === 0) {
-        alert("No courses to print for this selection.");
+        toast.info("No courses to print for this selection.");
         return;
       }
 

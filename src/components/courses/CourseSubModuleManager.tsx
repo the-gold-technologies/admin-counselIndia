@@ -31,6 +31,7 @@ import { generateSubModulePdf } from "@/lib/generateSubModulePdf";
 import { ImageUploadField } from "@/components/ui/ImageUploadField";
 import { CustomSelect } from "@/components/ui/CustomSelect";
 
+import { toast } from "@/components/ui/Toaster";
 interface Props {
   courseId: string;
   moduleKey: "overview" | "learning-objectives" | "credentials" | "curriculum";
@@ -187,7 +188,7 @@ export default function CourseSubModuleManager({
 
   const handleSaveItem = async () => {
     if (!itemTitle.trim()) {
-      alert("Please enter a title or description");
+      toast.error("Please enter a title or description");
       return;
     }
 
@@ -262,7 +263,7 @@ export default function CourseSubModuleManager({
   // 1. Export CSV with UTF-8 BOM
   const handleExportCSV = () => {
     if (items.length === 0) {
-      alert("No items to export");
+      toast.info("No items to export");
       return;
     }
     const headers = ["#ID", "Type", "Title", "Position", "Status", "Image"];
@@ -290,7 +291,7 @@ export default function CourseSubModuleManager({
   // 2. Export Excel (.xls HTML table format with UTF-8 BOM)
   const handleExportExcel = () => {
     if (items.length === 0) {
-      alert("No items to export");
+      toast.info("No items to export");
       return;
     }
     const rowsHtml = items
@@ -347,7 +348,7 @@ export default function CourseSubModuleManager({
   // 3. Export PDF using jsPDF
   const handleExportPDF = () => {
     if (items.length === 0) {
-      alert("No items to export");
+      toast.info("No items to export");
       return;
     }
     generateSubModulePdf(items, course?.name || "Course", moduleTitle, course?.slug || "course");
@@ -356,7 +357,7 @@ export default function CourseSubModuleManager({
   // 4. Print Handler matching Course Leads and Counsellors dedicated print window
   const handlePrint = () => {
     if (items.length === 0) {
-      alert("No items to print");
+      toast.info("No items to print");
       return;
     }
 

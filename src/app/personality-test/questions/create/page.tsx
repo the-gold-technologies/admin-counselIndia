@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, CheckCircle2, Loader2 } from "lucide-react";
 
+import { toast } from "@/components/ui/Toaster";
 const PERSONALITY_TYPES = ["Achiever", "Empath", "Logical", "Enthusiast", "Initiator"];
 
 export default function CreateQuestionPage() {
@@ -43,11 +44,11 @@ export default function CreateQuestionPage() {
       if (json.success) {
         router.push("/personality-test/questions");
       } else {
-        alert(json.error || "Failed to create question");
+        toast.error(json.error || "Failed to create question");
       }
     } catch (err) {
       console.error("Create error:", err);
-      alert("An unexpected error occurred.");
+      toast.error("An unexpected error occurred.");
     } finally {
       setSubmitting(false);
     }

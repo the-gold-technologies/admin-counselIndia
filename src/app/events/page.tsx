@@ -20,6 +20,7 @@ import {
 import Link from "next/link";
 import { CustomSelect } from "@/components/ui/CustomSelect";
 
+import { toast } from "@/components/ui/Toaster";
 interface Speaker {
   name: string;
   designation: string;
@@ -131,7 +132,7 @@ export default function EventsPage() {
       setDeleteTarget(null);
       fetchEvents();
     } catch (err: any) {
-      alert(err?.message || "Failed to delete event");
+      toast.error(err?.message || "Failed to delete event");
     } finally {
       setDeleting(false);
     }
@@ -148,7 +149,7 @@ export default function EventsPage() {
       if (!res.ok || !json.success) throw new Error(json.error || "Failed to update event");
       fetchEvents();
     } catch (err: any) {
-      alert(err?.message || "Failed to update event");
+      toast.error(err?.message || "Failed to update event");
     }
   };
 

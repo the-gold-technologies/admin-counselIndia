@@ -20,6 +20,7 @@ import {
 import { ImageUploadField } from "@/components/ui/ImageUploadField";
 import { CustomSelect } from "@/components/ui/CustomSelect";
 
+import { toast } from "@/components/ui/Toaster";
 export interface EbookItem {
   id: string;
   name: string;
@@ -267,7 +268,7 @@ export default function EbooksPage() {
       setDeleteTarget(null);
       fetchEbooks();
     } catch (err: any) {
-      alert(err?.message || "Failed to delete ebook");
+      toast.error(err?.message || "Failed to delete ebook");
     } finally {
       setDeleting(false);
     }
@@ -284,7 +285,7 @@ export default function EbooksPage() {
       if (!res.ok || !json.success) throw new Error(json.error || "Failed to update status");
       fetchEbooks();
     } catch (err: any) {
-      alert(err?.message || "Failed to update status");
+      toast.error(err?.message || "Failed to update status");
     }
   };
 

@@ -21,6 +21,7 @@ import { BlogItem, websiteBlogUrl } from "@/components/blogs/BlogForm";
 import { generateBlogsPdf, formatBlogDate } from "@/lib/generateBlogsPdf";
 import { SearchableSelect } from "@/components/ui/SearchableSelect";
 
+import { toast } from "@/components/ui/Toaster";
 const escapeHtml = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
@@ -104,7 +105,7 @@ export default function BlogsPage() {
     });
     const json = await res.json();
     if (json.success) setBlogs((prev) => prev.map((b) => (b.id === blog.id ? json.data : b)));
-    else alert(json.error || "Could not change status");
+    else toast.error(json.error || "Could not change status");
   };
 
   const handleDelete = async (blog: BlogItem) => {
@@ -112,7 +113,7 @@ export default function BlogsPage() {
     const res = await fetch(`/api/blogs/${blog.id}`, { method: "DELETE" });
     const json = await res.json();
     if (json.success) setBlogs((prev) => prev.filter((b) => b.id !== blog.id));
-    else alert(json.error || "Could not delete blog");
+    else toast.error(json.error || "Could not delete blog");
   };
 
   // Exports use the currently filtered list

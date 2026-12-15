@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
+import { toast } from "@/components/ui/Toaster";
 export interface TabResultItem {
   id: string;
   liveId?: string;
@@ -62,7 +63,7 @@ export default function TabResultTable() {
       if (json.success) {
         fetchData();
       } else {
-        alert(json.error || "Failed to delete result");
+        toast.error(json.error || "Failed to delete result");
       }
     } catch (e) {
       console.error("Failed to delete result:", e);

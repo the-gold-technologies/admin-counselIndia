@@ -25,6 +25,7 @@ import { SearchableSelect } from "@/components/ui/SearchableSelect";
 import { generateCourseLeadsPdf } from "@/lib/generateCourseLeadsPdf";
 import { CourseLeadItem } from "@/types/courseLead";
 
+import { toast } from "@/components/ui/Toaster";
 function CourseLeadsContent() {
   const searchParams = useSearchParams();
   const router = useRouter();
@@ -254,7 +255,7 @@ function CourseLeadsContent() {
       const exportList: CourseLeadItem[] = json.success ? json.data : leads;
 
       if (exportList.length === 0) {
-        alert("No course leads to print for this selection.");
+        toast.info("No course leads to print for this selection.");
         return;
       }
 

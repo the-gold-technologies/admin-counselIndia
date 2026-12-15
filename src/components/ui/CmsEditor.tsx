@@ -21,6 +21,7 @@ import {
   Loader2,
 } from "lucide-react";
 
+import { toast } from "@/components/ui/Toaster";
 interface CmsEditorProps {
   label?: string;
   value: string;
@@ -95,7 +96,7 @@ export const CmsEditor: React.FC<CmsEditorProps> = ({
   const handleImageFile = async (file: File | undefined) => {
     if (!file) return;
     if (!file.type.startsWith("image/")) {
-      alert("Please choose an image file.");
+      toast.error("Please choose an image file.");
       return;
     }
     setImageUploading(true);
@@ -131,7 +132,7 @@ export const CmsEditor: React.FC<CmsEditorProps> = ({
       );
       handleInput();
     } catch (err: any) {
-      alert(err?.message || "Image upload failed");
+      toast.error(err?.message || "Image upload failed");
     } finally {
       setImageUploading(false);
       if (imageInputRef.current) imageInputRef.current.value = "";

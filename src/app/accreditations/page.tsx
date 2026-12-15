@@ -22,6 +22,7 @@ import {
 import { ImageUploadField } from "@/components/ui/ImageUploadField";
 import { CustomSelect } from "@/components/ui/CustomSelect";
 
+import { toast } from "@/components/ui/Toaster";
 export interface AccreditationItem {
   id: string;
   title: string;
@@ -217,7 +218,7 @@ function AccreditationsContent() {
       setDeleteTarget(null);
       fetchItems();
     } catch (err: any) {
-      alert(err?.message || "Failed to delete");
+      toast.error(err?.message || "Failed to delete");
     } finally {
       setDeleting(false);
     }

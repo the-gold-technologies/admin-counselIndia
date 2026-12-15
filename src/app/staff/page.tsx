@@ -18,6 +18,7 @@ import {
 import { ADMIN_SECTIONS } from "@/lib/permissions";
 import { SearchableSelect } from "@/components/ui/SearchableSelect";
 
+import { toast } from "@/components/ui/Toaster";
 interface RoleOption {
   id: string;
   name: string;
@@ -172,7 +173,7 @@ export default function StaffPage() {
     });
     const json = await res.json();
     if (json.success) setStaff((prev) => prev.map((x) => (x.id === s.id ? json.data : x)));
-    else alert(json.error);
+    else toast.error(json.error);
   };
 
   const remove = async (s: StaffMember) => {
@@ -180,7 +181,7 @@ export default function StaffPage() {
     const res = await fetch(`/api/staff/${s.id}`, { method: "DELETE" });
     const json = await res.json();
     if (json.success) setStaff((prev) => prev.filter((x) => x.id !== s.id));
-    else alert(json.error);
+    else toast.error(json.error);
   };
 
   const exportCsv = () => {

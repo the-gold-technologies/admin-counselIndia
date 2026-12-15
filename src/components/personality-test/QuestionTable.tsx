@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Plus, Search, Edit2, Trash2, Loader2 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
+import { toast } from "@/components/ui/Toaster";
 export interface AnswerOption {
   answer: string;
   value: string;
@@ -62,7 +63,7 @@ export default function QuestionTable() {
       if (json.success) {
         fetchData();
       } else {
-        alert(json.error || "Failed to delete question");
+        toast.error(json.error || "Failed to delete question");
       }
     } catch (e) {
       console.error("Failed to delete question:", e);

@@ -23,6 +23,7 @@ import {
 import { ImageUploadField } from "@/components/ui/ImageUploadField";
 import { CustomSelect } from "@/components/ui/CustomSelect";
 
+import { toast } from "@/components/ui/Toaster";
 export interface PodcastItem {
   id: string;
   title: string;
@@ -210,7 +211,7 @@ function PodcastsContent() {
       setDeleteTarget(null);
       fetchPodcasts();
     } catch (err: any) {
-      alert(err?.message || "Failed to delete");
+      toast.error(err?.message || "Failed to delete");
     } finally {
       setDeleting(false);
     }

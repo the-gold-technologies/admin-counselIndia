@@ -121,6 +121,13 @@ export const ADMIN_SECTIONS: AdminSection[] = [
     apis: ["/api/events"],
   },
   {
+    key: "job-openings",
+    label: "Job Openings",
+    description: "Add, edit, hide or remove the job openings on the website /career page",
+    pages: ["/job-openings"],
+    apis: ["/api/job-openings"],
+  },
+  {
     key: "staff",
     label: "Staff & Roles",
     description: "Add staff and control their access",

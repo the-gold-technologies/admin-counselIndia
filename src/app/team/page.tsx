@@ -30,6 +30,7 @@ import { ImageUploadField } from "@/components/ui/ImageUploadField";
 import { CustomSelect } from "@/components/ui/CustomSelect";
 import { generateTeamPdf } from "@/lib/generateTeamPdf";
 
+import { toast } from "@/components/ui/Toaster";
 export interface AboutMemberItem {
   id: string;
   name: string;
@@ -273,7 +274,7 @@ function TeamContent() {
       setDeleteTarget(null);
       fetchMembers();
     } catch (err: any) {
-      alert(err?.message || "Failed to delete member");
+      toast.error(err?.message || "Failed to delete member");
     } finally {
       setDeleting(false);
     }
