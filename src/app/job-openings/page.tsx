@@ -326,30 +326,38 @@ export default function JobOpeningsPage() {
           </p>
         </div>
       ) : (
-        <div className="space-y-3">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {filtered.map((item) => (
             <div
               key={item.id}
-              className={`bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-all p-4 flex flex-col md:flex-row md:items-center gap-4 ${
-                item.isActive ? "" : "bg-gray-50/60 opacity-75"
+              className={`bg-white rounded-xl border p-5 shadow-sm hover:shadow-md transition-all flex flex-col justify-between ${
+                item.isActive ? "border-gray-200" : "border-gray-200 bg-gray-50/60 opacity-80"
               }`}
             >
-              <div className="w-10 h-10 rounded-lg bg-[#09A64A]/10 text-[#09A64A] flex items-center justify-center shrink-0">
-                <Briefcase className="w-5 h-5" />
-              </div>
-              <div className="flex-1 min-w-0">
-                <div className="flex items-center gap-2 flex-wrap">
-                  <span className="text-xs text-gray-400">#{item.order}</span>
-                  <h3 className="font-semibold text-gray-900 text-sm">{item.title}</h3>
-                  {!item.isActive && (
-                    <span className="bg-gray-800/80 text-white text-[10px] font-semibold px-2 py-0.5 rounded">
-                      Hidden
-                    </span>
-                  )}
+              <div>
+                <div className="flex items-start justify-between gap-3 mb-3">
+                  <div className="w-11 h-11 rounded-lg bg-[#09A64A]/10 text-[#09A64A] flex items-center justify-center shrink-0">
+                    <Briefcase className="w-5 h-5" />
+                  </div>
+                  <div className="flex flex-col items-end gap-1">
+                    {item.isActive ? (
+                      <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                        Live
+                      </span>
+                    ) : (
+                      <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-gray-100 text-gray-600 border border-gray-200">
+                        Hidden
+                      </span>
+                    )}
+                    <span className="text-xs text-gray-400">Order #{item.order}</span>
+                  </div>
                 </div>
-                <p className="text-xs text-gray-500 mt-1 line-clamp-2">{item.summary}</p>
+
+                <h3 className="font-semibold text-gray-900 text-base line-clamp-2">{item.title}</h3>
+                <p className="text-xs text-gray-500 mt-2 line-clamp-3">{item.summary}</p>
               </div>
-              <div className="flex items-center gap-1 shrink-0 text-xs">
+
+              <div className="flex items-center justify-between pt-3 mt-4 border-t border-gray-100 text-xs">
                 <button
                   type="button"
                   onClick={() => toggleStatus(item)}
@@ -369,31 +377,34 @@ export default function JobOpeningsPage() {
                     </>
                   )}
                 </button>
-                <a
-                  href={item.applyUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  title="Open apply link"
-                  className="p-1.5 text-gray-500 hover:text-[#09A64A] hover:bg-emerald-50 rounded-lg transition-colors"
-                >
-                  <ExternalLink className="w-4 h-4" />
-                </a>
-                <button
-                  type="button"
-                  onClick={() => openEditModal(item)}
-                  title="Edit"
-                  className="p-1.5 text-gray-500 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors cursor-pointer"
-                >
-                  <Edit2 className="w-4 h-4" />
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setDeleteTarget(item)}
-                  title="Delete"
-                  className="p-1.5 text-gray-500 hover:text-red-600 hover:bg-red-50 rounded-lg transition-colors cursor-pointer"
-                >
-                  <Trash2 className="w-4 h-4" />
-                </button>
+
+                <div className="flex items-center gap-1">
+                  <a
+                    href={item.applyUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    title="Open apply link"
+                    className="p-1.5 text-gray-500 hover:text-[#09A64A] hover:bg-emerald-50 rounded-lg transition-colors"
+                  >
+                    <ExternalLink className="w-4 h-4" />
+                  </a>
+                  <button
+                    type="button"
+                    onClick={() => openEditModal(item)}
+                    title="Edit"
+                    className="p-1.5 text-gray-500 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors cursor-pointer"
+                  >
+                    <Edit2 className="w-4 h-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setDeleteTarget(item)}
+                    title="Delete"
+                    className="p-1.5 text-gray-500 hover:text-red-600 hover:bg-red-50 rounded-lg transition-colors cursor-pointer"
+                  >
+                    <Trash2 className="w-4 h-4" />
+                  </button>
+                </div>
               </div>
             </div>
           ))}
