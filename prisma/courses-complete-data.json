@@ -397,7 +397,7 @@
       }
     ],
     "paymentLink": "https://rzp.io/rzp/X5Q7xhF",
-    "nextBatchDate": "2026-09-26",
+    "nextBatchDate": "2026-10-31",
     "position": 1,
     "category": "Certification Programs",
     "mainCategory": "CI Programs",
@@ -412,42 +412,42 @@
       {
         "type": "key_features",
         "image": "",
-        "title": "Psychological theories covered: psychodynamic, cog...",
+        "title": "Psychological theories covered: psychodynamic, cognitive-behavioral, humanistic, and systemic approaches.",
         "status": "Active",
         "position": "1"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Counseling techniques taught: active listening, em...",
+        "title": "Counseling techniques taught: active listening, empathy building, reflective questioning, etc.",
         "status": "Active",
         "position": "2"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Clinical assessment methods: intake interviews, me...",
+        "title": "Clinical assessment methods: intake interviews, mental status examinations, etc.",
         "status": "Active",
         "position": "3"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Emphasis on building a therapeutic alliance: trust...",
+        "title": "Emphasis on building a therapeutic alliance: trust, empathy, rapport, and boundaries.",
         "status": "Active",
         "position": "4"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Study of psychological disorders: mood disorders,...",
+        "title": "Study of psychological disorders: mood disorders, anxiety disorders, etc.",
         "status": "Active",
         "position": "5"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Exploration of cultural diversity: cultural compet...",
+        "title": "Exploration of cultural diversity: cultural competence, sensitivity, awareness.",
         "status": "Active",
         "position": "6"
       },
@@ -560,7 +560,142 @@
       }
     ],
     "createdAt": "2026-10-12T09:25:21.305Z",
-    "updatedAt": "2026-10-12T10:56:03.583Z"
+    "updatedAt": "2026-10-12T10:56:03.583Z",
+    "scholarship": {
+      "title": "Get Upto 30% Scholarship",
+      "subtitle": "Avail up to a 30% scholarship and receive exclusive additional benefits.",
+      "image": "https://prod-s3.counselindia.com/mastergalaxyimages/Untitled%20design-23_1734162900.png",
+      "points": [
+        {
+          "label": "Alumni Network of 12,500+ Members",
+          "desc": "Gain access to a vast network of over 12,500 alumni who can support and guide you in your professional ventures."
+        },
+        {
+          "label": "90+ Hiring Partners",
+          "desc": "Benefit from dedicated job assistance through our extensive network of over 90 hiring partners, ensuring you have the best opportunities in the industry."
+        },
+        {
+          "label": "Exclusive Membership",
+          "desc": "Enroll now and enjoy a complimentary membership, providing access to valuable resources and opportunities."
+        },
+        {
+          "label": "Personalized Mentoring Sessions",
+          "desc": "Receive multiple one-on-one mentoring sessions with industry professionals throughout the course, helping you navigate your career path."
+        },
+        {
+          "label": "Workshops, Events, and Bootcamps",
+          "desc": "Get free access to a wide range of workshops, events, bootcamps, and networking meetings, designed to enhance your skills and expand your professional network."
+        }
+      ]
+    },
+    "faculty": [
+      {
+        "name": "Sweta A. Gorania",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/7564953381703873617.jpg"
+      },
+      {
+        "name": "VARNICA KOTNALA",
+        "title": "Clinical Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/16451453501691141457.jpg"
+      },
+      {
+        "name": "Snigdha Maitra",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-09 at 2.49.39 PM_1792841807.png"
+      },
+      {
+        "name": "Bobby Thakur",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-26 at 7.27.59 PM_1793023273.png"
+      }
+    ],
+    "referEarn": {
+      "title": "Refer someone and Earn upto INR 12,000 Cashback/Vouchers, on every successful enrollment",
+      "subtitle": "Your friend also gets an instant scholarship!",
+      "buttonText": "Start Referring",
+      "buttonLink": "/refer-and-earn?course_id=52"
+    },
+    "reviews": [
+      {
+        "quote": "The instructors were not just teachers; they were true mentors. Their deep passion for psychology was evident in every lecture, making complex theories and concepts accessible and engrossing, so I would highly recommend this course to everyone.",
+        "name": "Anushka Ghosh",
+        "city": "Noida",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_20221207_163301 - Anushka Ghosh (2)_1693906637.jpeg"
+      },
+      {
+        "quote": "I recently had the privilege of enrolling in this psychology Course that left me utterly impressed and profoundly enriched. This course was nothing short of exceptional, and I would like to share my glowing review to encourage others to embark on this enlightening journey.",
+        "name": "Muskan Maan",
+        "city": "delhi",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_1658507699678__01 - Muskan Maan (2)_1693906710.jpeg"
+      },
+      {
+        "quote": "I am a mental health practitioner working as counselling psychologist this course was helpful to develop my knowledge in such a good direction and by this I am doing very well in my professional practice. The trainers at Counsel India are very knowledgeable, professional and helpful. They shape the course according to the trainee.",
+        "name": "Shelly John",
+        "city": "South Africa",
+        "image": "https://prod-s3.counselindia.com/success_stories/shelly.jpg"
+      },
+      {
+        "quote": "It was super session to me & I learned many things regarding child psychology like developmental milestones, learning disability and preventions and more about it... Thanks to counsel India for conducting these type of work shops to acquire more knowledge ....once again Thanks ?",
+        "name": "Naveen",
+        "city": "Mumbai",
+        "image": "https://prod-s3.counselindia.com/success_stories/naveen.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How does this program address the specific needs of children with diverse backgrounds and experiences?",
+        "answer": [
+          "Our program emphasizes cultural competence and inclusivity, providing training to work effectively with children from diverse cultural, linguistic, and socioeconomic backgrounds. Students learn strategies to address systemic inequalities and promote equitable access to mental health services for all children."
+        ]
+      },
+      {
+        "question": "How does this program incorporate the latest research findings and evidence-based practices in child psychology?",
+        "answer": [
+          "Our program integrates cutting-edge research and evidence-based practices into the curriculum, ensuring that students are equipped with the most up-to-date knowledge and skills in child psychology. Faculty members are actively engaged in research and bring their expertise into the classroom to enrich students' learning experience."
+        ]
+      },
+      {
+        "question": "How does this program prepare graduates to address the mental health needs of children in today's complex world?",
+        "answer": [
+          "Our program provides training in evidence-based assessment and intervention techniques to address a wide range of mental health issues affecting children, including anxiety, depression, trauma, behavioral disorders, and developmental disabilities. Students learn how to collaborate with families, educators, and other professionals to provide comprehensive support for children's mental well-being"
+        ]
+      },
+      {
+        "question": "What career pathways can I pursue after completing this program?",
+        "answer": [
+          "Graduates of the Advanced Certification in Child Psychology program can pursue various career paths, including roles as child psychologists, school counselors, behavior analysts, child life specialists, and researchers in educational, clinical, healthcare, and social service settings."
+        ]
+      },
+      {
+        "question": "What opportunities are available for hands-on experience in child psychology during the program?",
+        "answer": [
+          "Students can gain practical experience through supervised internships, clinical placements, and applied projects in settings such as schools, clinics, hospitals, and community organizations. They work directly with children and families, applying evidence-based interventions and assessment techniques under the guidance of experienced professionals."
+        ]
+      },
+      {
+        "question": "Can the credits earned in this program be transferred to other academic programs or institutions?",
+        "answer": [
+          "Yes, our program follows a stackable system of education, allowing students to earn credits that may be transferable to other academic programs or institutions. This flexibility enables students to build upon their existing qualifications and pursue further education or specialization in Child Psychology."
+        ]
+      }
+    ],
+    "learnersWorkAt": [
+      "https://www.counselindia.com/assets/images/partners-logo/partner1.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner2.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner3.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner4.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner5.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner6.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner7.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner8.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner9.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner10.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner11.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner12.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner13.jpg"
+    ],
+    "enrolment": "20"
   },
   {
     "id": "cmv51qr76000hyl92r7fftga1",
@@ -3483,7 +3618,7 @@
       }
     ],
     "paymentLink": "https://rzp.io/rzp/X5Q7xhF",
-    "nextBatchDate": "2026-09-26",
+    "nextBatchDate": "2026-10-31",
     "position": 1,
     "category": "PG Diploma Programs",
     "mainCategory": "CI Programs",
@@ -3610,7 +3745,145 @@
       }
     ],
     "createdAt": "2026-10-12T09:25:21.285Z",
-    "updatedAt": "2026-10-12T10:56:03.552Z"
+    "updatedAt": "2026-10-12T10:56:03.552Z",
+    "scholarship": {
+      "title": "Get Upto 30% Scholarship",
+      "subtitle": "Avail up to a 30% scholarship and receive exclusive additional benefits.",
+      "image": "https://prod-s3.counselindia.com/mastergalaxyimages/Untitled%20design-23_1734162900.png",
+      "points": [
+        {
+          "label": "Alumni Network of 12,500+ Members",
+          "desc": "Gain access to a vast network of over 12,500 alumni who can support and guide you in your professional ventures."
+        },
+        {
+          "label": "90+ Hiring Partners",
+          "desc": "Benefit from dedicated job assistance through our extensive network of over 90 hiring partners, ensuring you have the best opportunities in the industry."
+        },
+        {
+          "label": "Exclusive Membership",
+          "desc": "Enroll now and enjoy a complimentary membership, providing access to valuable resources and opportunities."
+        },
+        {
+          "label": "Personalized Mentoring Sessions",
+          "desc": "Receive multiple one-on-one mentoring sessions with industry professionals throughout the course, helping you navigate your career path."
+        },
+        {
+          "label": "Workshops, Events, and Bootcamps",
+          "desc": "Get free access to a wide range of workshops, events, bootcamps, and networking meetings, designed to enhance your skills and expand your professional network."
+        }
+      ]
+    },
+    "faculty": [
+      {
+        "name": "Sweta A. Gorania",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/7564953381703873617.jpg"
+      },
+      {
+        "name": "VARNICA KOTNALA",
+        "title": "Clinical Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/16451453501691141457.jpg"
+      },
+      {
+        "name": "Shreosi Mondal",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-08-21 at 6.49.35 PM_1792838764.png"
+      },
+      {
+        "name": "Snigdha Maitra",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-09 at 2.49.39 PM_1792841807.png"
+      },
+      {
+        "name": "Bobby Thakur",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-26 at 7.27.59 PM_1793023273.png"
+      },
+      {
+        "name": "Nazima Sayyed",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/2906292291693329244.jpg"
+      }
+    ],
+    "referEarn": {
+      "title": "Refer someone and Earn upto INR 12,000 Cashback/Vouchers, on every successful enrollment",
+      "subtitle": "Your friend also gets an instant scholarship!",
+      "buttonText": "Start Referring",
+      "buttonLink": "/refer-and-earn?course_id=57"
+    },
+    "reviews": [
+      {
+        "quote": "Counsel India helped with my growth and progress. It enhanced my knowledge and also it was helpful along with my Post Graduation. I was been cherished because of the knowledge i had through the course.",
+        "name": "Shivani Kumari",
+        "city": "Delhi,India",
+        "image": "https://prod-s3.counselindia.com/success_stories/shivani.jpg"
+      },
+      {
+        "quote": "The instructors were not just teachers; they were true mentors. Their deep passion for psychology was evident in every lecture, making complex theories and concepts accessible and engrossing, so I would highly recommend this course to everyone.",
+        "name": "Anushka Ghosh",
+        "city": "Noida",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_20221207_163301 - Anushka Ghosh (2)_1693906637.jpeg"
+      },
+      {
+        "quote": "I recently had the privilege of enrolling in this psychology Course that left me utterly impressed and profoundly enriched. This course was nothing short of exceptional, and I would like to share my glowing review to encourage others to embark on this enlightening journey.",
+        "name": "Muskan Maan",
+        "city": "delhi",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_1658507699678__01 - Muskan Maan (2)_1693906710.jpeg"
+      },
+      {
+        "quote": "I started helping my own kids, I understand them in better way.",
+        "name": "Riya Raizada",
+        "city": "Nagpur",
+        "image": "https://prod-s3.counselindia.com/success_stories/riya.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is a Practical and activity based session?",
+        "answer": [
+          "a) You will love each and every class as all sessions are practically conducted and participation in psychology activities is very easy and effective.",
+          "b) You will get practical exposure on how to deal with real life clients and not just cover the theory part.",
+          "c) Online training sessions will also help you to understand how to take online sessions as a counsellor across the globe and not just limit your client base in your area which is a big challenge for offline mode of training."
+        ]
+      },
+      {
+        "question": "Is it mandatory to complete the Psychology Foundation Course, and what are the details?",
+        "answer": [
+          "Yes, completing the Psychology Foundation Course is mandatory and complimentary for all enrolled learners. This foundational course must be completed within 3 months to qualify for the final certificate. It is designed to strengthen your basics in psychology, ensuring you have a solid understanding to excel in advanced modules of the program."
+        ]
+      },
+      {
+        "question": "What is Marketing and branding support?",
+        "answer": [
+          "a) Thousands of people get to know about you with the help of marketing sessions.",
+          "b) You reach to needy people by learning Marketing tactics.",
+          "c) You can never get clients till the time you master the skills of marketing and self branding"
+        ]
+      },
+      {
+        "question": "What kind of Study Material I will get?",
+        "answer": [
+          "a) You can read notes over a soft copy at your comfort which is accessible on your phone, laptop or desktop.",
+          "b) You will also receive Hard copies of the study material at your doorstep after the completion of the course for lifetime reference and support."
+        ]
+      }
+    ],
+    "learnersWorkAt": [
+      "https://www.counselindia.com/assets/images/partners-logo/partner1.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner2.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner3.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner4.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner5.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner6.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner7.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner8.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner9.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner10.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner11.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner12.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner13.jpg"
+    ],
+    "enrolment": "12"
   },
   {
     "id": "cmv51qr73000gyl923krz177g",
@@ -3687,7 +3960,7 @@
       }
     ],
     "paymentLink": "https://rzp.io/rzp/X5Q7xhF",
-    "nextBatchDate": "2026-06-30",
+    "nextBatchDate": "2026-10-31",
     "position": 1,
     "category": "Entrepreneurship Programs",
     "mainCategory": "CI Programs",
@@ -3717,42 +3990,42 @@
       {
         "type": "objective",
         "image": "",
-        "title": "Understand the basics of marketing psychology and...",
+        "title": "Understand the basics of marketing psychology and how to position your services.",
         "status": "Active",
         "position": "3"
       },
       {
         "type": "objective",
         "image": "",
-        "title": "Learn how to build a personal brand that establish...",
+        "title": "Learn how to build a personal brand that establishes authority and trust.",
         "status": "Active",
         "position": "4"
       },
       {
         "type": "objective",
         "image": "",
-        "title": "Master digital marketing strategies like social me...",
+        "title": "Master digital marketing strategies like social media, email marketing, and search engine optimization (SEO) to reach a larger audience.",
         "status": "Active",
         "position": "5"
       },
       {
         "type": "objective",
         "image": "",
-        "title": "Develop business skills such as pricing, creating...",
+        "title": "Develop business skills such as pricing, creating packages, and financial management for a thriving practice.",
         "status": "Active",
         "position": "6"
       },
       {
         "type": "objective",
         "image": "",
-        "title": "Create a sustainable client acquisition funnel to...",
+        "title": "Create a sustainable client acquisition funnel to ensure consistent growth.",
         "status": "Active",
         "position": "7"
       },
       {
         "type": "objective",
         "image": "",
-        "title": "Implement networking and collaboration strategies...",
+        "title": "Implement networking and collaboration strategies to expand your reach.",
         "status": "Active",
         "position": "8"
       }
@@ -3874,7 +4147,190 @@
       }
     ],
     "createdAt": "2026-10-12T09:25:21.327Z",
-    "updatedAt": "2026-10-12T10:56:03.608Z"
+    "updatedAt": "2026-10-12T10:56:03.608Z",
+    "scholarship": {
+      "title": "Get Upto 30% Scholarship",
+      "subtitle": "Avail up to a 30% scholarship and receive exclusive additional benefits.",
+      "image": "https://prod-s3.counselindia.com/mastergalaxyimages/Untitled%20design-23_1734162900.png",
+      "points": [
+        {
+          "label": "Alumni Network of 12,500+ Members",
+          "desc": "Gain access to a vast network of over 12,500 alumni who can support and guide you in your professional ventures."
+        },
+        {
+          "label": "90+ Hiring Partners",
+          "desc": "Benefit from dedicated job assistance through our extensive network of over 90 hiring partners, ensuring you have the best opportunities in the industry."
+        },
+        {
+          "label": "Exclusive Membership",
+          "desc": "Enroll now and enjoy a complimentary membership, providing access to valuable resources and opportunities."
+        },
+        {
+          "label": "Personalized Mentoring Sessions",
+          "desc": "Receive multiple one-on-one mentoring sessions with industry professionals throughout the course, helping you navigate your career path."
+        },
+        {
+          "label": "Workshops, Events, and Bootcamps",
+          "desc": "Get free access to a wide range of workshops, events, bootcamps, and networking meetings, designed to enhance your skills and expand your professional network."
+        }
+      ]
+    },
+    "faculty": [
+      {
+        "name": "Sweta A. Gorania",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/7564953381703873617.jpg"
+      },
+      {
+        "name": "VARNICA KOTNALA",
+        "title": "Clinical Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/16451453501691141457.jpg"
+      },
+      {
+        "name": "Shreosi Mondal",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-08-21 at 6.49.35 PM_1792838764.png"
+      },
+      {
+        "name": "Snigdha Maitra",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-09 at 2.49.39 PM_1792841807.png"
+      },
+      {
+        "name": "Bobby Thakur",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-26 at 7.27.59 PM_1793023273.png"
+      },
+      {
+        "name": "Nazima Sayyed",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/2906292291693329244.jpg"
+      }
+    ],
+    "referEarn": {
+      "title": "Refer someone and Earn upto INR 12,000 Cashback/Vouchers, on every successful enrollment",
+      "subtitle": "Your friend also gets an instant scholarship!",
+      "buttonText": "Start Referring",
+      "buttonLink": "/refer-and-earn?course_id=61"
+    },
+    "reviews": [
+      {
+        "quote": "Counsel India helped with my growth and progress. It enhanced my knowledge and also it was helpful along with my Post Graduation. I was been cherished because of the knowledge i had through the course.",
+        "name": "Shivani Kumari",
+        "city": "Delhi,India",
+        "image": "https://prod-s3.counselindia.com/success_stories/shivani.jpg"
+      },
+      {
+        "quote": "The instructors were not just teachers; they were true mentors. Their deep passion for psychology was evident in every lecture, making complex theories and concepts accessible and engrossing, so I would highly recommend this course to everyone.",
+        "name": "Anushka Ghosh",
+        "city": "Noida",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_20221207_163301 - Anushka Ghosh (2)_1693906637.jpeg"
+      },
+      {
+        "quote": "I recently had the privilege of enrolling in this psychology Course that left me utterly impressed and profoundly enriched. This course was nothing short of exceptional, and I would like to share my glowing review to encourage others to embark on this enlightening journey.",
+        "name": "Muskan Maan",
+        "city": "delhi",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_1658507699678__01 - Muskan Maan (2)_1693906710.jpeg"
+      },
+      {
+        "quote": "Amazing Session. To the point Conversation, all questions answered with real life examples and beautifully conveyed. Personally, learned quite a lot in just few sessions of the Course. Feeling not only satisfied with the course overall but also, somewhat wise mentally, emotionally and spiritually.",
+        "name": "Balwan Singh",
+        "city": "Gurgaon",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_passport size photo_1693906790.jpeg"
+      },
+      {
+        "quote": "When I join counsel india I was unknown to the most of things of psychology and segment wise I understand and step by step also to this situation and most of the time RCI illusion create by the surrounding people but counsel india solve my problem ,No need for this only knowledge and experience basis you can start this.",
+        "name": "Garry",
+        "city": "UAE",
+        "image": "https://prod-s3.counselindia.com/success_stories/garry.jpg"
+      },
+      {
+        "quote": "I started helping my own kids, I understand them in better way.Counsel india has changed my entire level of thinking and living as thank you sooo much for being all time supportive team",
+        "name": "Riya",
+        "city": "Delhi",
+        "image": "https://prod-s3.counselindia.com/success_stories/riyaa.jpg"
+      },
+      {
+        "quote": "I have done the child psychology course under council india. Very good and well efficient organization. Short time course but very helpful. I will try to join another course in future",
+        "name": "Anyasa saha",
+        "city": "Bangalore",
+        "image": "https://prod-s3.counselindia.com/success_stories/anyasa-saha.jpg"
+      },
+      {
+        "quote": "It was awesome to learn more about the subject, that is Psychology, from the experts here. It was such an refreshing experience to learn with practical case studies rather than the theory based learning...",
+        "name": "Lisha Rao",
+        "city": "Chennai",
+        "image": "https://prod-s3.counselindia.com/success_stories/lisha-rao.jpg"
+      },
+      {
+        "quote": "I had opted for Child Psychology Certification Program. The coaching was really good, coaches also were very understanding and they cleared all the doubts. I had a wonderful experience all together. The knowledge I gained was remarkable. Thanks to Counsel India.",
+        "name": "Gurpreet Kaur",
+        "city": "Chandigarh",
+        "image": "https://prod-s3.counselindia.com/success_stories/gurpreet-kaur.jpg"
+      },
+      {
+        "quote": "I had a really good time during the internship and the case studies were very knowledgeable. The assignments were interesting as well.",
+        "name": "Sneh Kochar",
+        "city": "Jammu",
+        "image": "https://prod-s3.counselindia.com/success_stories/sneh.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is Marketing and branding support?",
+        "answer": [
+          "a) Thousands of people get to know about you with the help of marketing sessions.",
+          "b) You reach to needy people by learning Marketing tactics.",
+          "c) You can never get clients till the time you master the skills of marketing and self branding"
+        ]
+      },
+      {
+        "question": "Will I receive a certification upon completion?",
+        "answer": [
+          "Yes, absolutely! Upon the successful completion of our enriching bootcamp, each attendee will be presented with a prestigious certification of completion. This certificate serves as an acknowledgment of your dedicated participation and the mastery you've achieved in honing your counselling skills throughout the session."
+        ]
+      },
+      {
+        "question": "What if I have a busy schedule?",
+        "answer": [
+          "We understand! Our course offers flexible learning options to accommodate your busy lifestyle. You can choose from various schedules and formats to fit your needs."
+        ]
+      },
+      {
+        "question": "What kind of practical experience will I gain?",
+        "answer": [
+          "You'll gain invaluable experience through supervised internships where you'll work directly with clients in real-world scenarios. This hands-on approach ensures that you not only learn the theory but also develop the practical skills needed to handle various counselling situations effectively. Think of it as a launchpad for your counselling career!"
+        ]
+      },
+      {
+        "question": "How flexible is the program for working professionals?",
+        "answer": [
+          "We understand the demands of a busy schedule, so our program is designed with flexibility in mind. You can choose from online classes, evening sessions, and weekend workshops, allowing you to balance your work and studies without missing a beat. It’s all about fitting your education into your life, not the other way around."
+        ]
+      },
+      {
+        "question": "Can students expect to receive practical training in evidence-based therapeutic techniques?",
+        "answer": [
+          "Yes, the program emphasizes the application of evidence-based therapeutic approaches such as cognitive-behavioral therapy (CBT), psychodynamic therapy, mindfulness-based interventions, and solution-focused therapy. Students receive practical training in these techniques through coursework, supervised clinical practice, and experiential learning opportunities."
+        ]
+      }
+    ],
+    "learnersWorkAt": [
+      "https://www.counselindia.com/assets/images/partners-logo/partner1.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner2.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner3.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner4.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner5.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner6.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner7.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner8.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner9.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner10.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner11.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner12.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner13.jpg"
+    ],
+    "enrolment": "100"
   },
   {
     "id": "cmv51qr5a0000yl929eypghwp",
@@ -3963,7 +4419,7 @@
       }
     ],
     "paymentLink": "https://rzp.io/rzp/X5Q7xhF",
-    "nextBatchDate": "2026-09-26",
+    "nextBatchDate": "2026-10-31",
     "position": 1,
     "category": "Masters Programs",
     "mainCategory": "IPA",
@@ -3978,70 +4434,70 @@
       {
         "type": "key_features",
         "image": "",
-        "title": "Comprehensive Curriculum The program offers a broa...",
+        "title": "Comprehensive Curriculum The program offers a broad study of psychology, covering key areas such as clinical psychology, counseling, organizational behavior, and psychological research. Students will gain both foundational knowledge and advanced insights, preparing them to excel in various fields of psychology. This comprehensive curriculum makes the program suitable for learners looking for an MA in Psychology Online with exposure to multiple areas of psychology.",
         "status": "Active",
         "position": "1"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Expert-Led Classes Classes are delivered by season...",
+        "title": "Expert-Led Classes Classes are delivered by seasoned psychologists and industry professionals who bring their practical experiences into the classroom, ensuring students receive an education that is both academically robust and relevant to the modern psychological landscape.",
         "status": "Active",
         "position": "2"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Hands-On Training Students will engage in practica...",
+        "title": "Hands-On Training Students will engage in practical experiences through internships, live case studies, and hands-on workshops. This real-world training equips students with essential skills to apply psychological theories and methods in clinical, organizational, and research settings. The practical learning approach makes this Masters in Psychology Online program relevant for learners seeking both academic knowledge and hands-on exposure.",
         "status": "Active",
         "position": "3"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Research Opportunities The program provides multip...",
+        "title": "Research Opportunities The program provides multiple opportunities for students to undertake advanced research projects. These projects help students develop critical thinking, problem-solving skills, and a deeper understanding of psychological phenomena, preparing students for future roles in academia, research, or professional practice.",
         "status": "Active",
         "position": "4"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Career-Ready Skills Graduates will emerge with ski...",
+        "title": "Career-Ready Skills Graduates will emerge with skills essential for careers in mental health counseling, clinical psychology, corporate psychology, and academic research. The program emphasizes psychological assessments, therapy techniques, and organizational behavior analysis to ensure students are ready for a diverse range of professional roles.",
         "status": "Active",
         "position": "5"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Specialization Options Students can personalize th...",
+        "title": "Specialization Options Students can personalize their education by selecting from various specializations in psychology, such as clinical counseling, corporate psychology, or advanced research. This allows students to focus on areas that align with their career goals and interests.",
         "status": "Active",
         "position": "6"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Specialization Options Students can personalize th...",
+        "title": "Specialization Options Students can personalize their education by selecting from various specializations in psychology, such as clinical counseling, corporate psychology, or advanced research. This allows students to focus on areas that align with their career goals and interests.",
         "status": "Active",
         "position": "7"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Academic Bank of Credits (ABC) The program follows...",
+        "title": "Academic Bank of Credits (ABC) The program follows UGC guidelines and allows students to earn credit points that can be added to their Academic Bank of Credits (ABC). This feature gives students the flexibility to accumulate, store, and transfer their credits across institutions, making the learning process more adaptable to their professional and academic growth.",
         "status": "Active",
         "position": "8"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Credit Points Each course within the program earns...",
+        "title": "Credit Points Each course within the program earns students valuable credit points that contribute toward their overall degree. These points can be used to build their Academic Bank of Credits, enabling them to continue their education in other UGC-approved programs or institutions if they choose to pursue further studies.",
         "status": "Active",
         "position": "9"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Flexible Learning Environment The MA Psychology On...",
+        "title": "Flexible Learning Environment The MA Psychology Online program offers a blend of online and on-campus learning options, accommodating the needs of working professionals and full-time students. Interactive workshops, peer discussions, and hands-on projects make learning engaging and practical. For learners specifically looking for MA Psychology Distance Education or flexible MA Psychology Distance Learning options, this learning environment provides flexibility while maintaining practical exposure. If you're feeling uncertain about whether this course is the right fit for you or have any questions, feel free to reach out to our \"Career Expert\". We're here to help you find the best path forward.",
         "status": "Active",
         "position": "10"
       }
@@ -4558,7 +5014,152 @@
       }
     ],
     "createdAt": "2026-10-12T09:25:21.262Z",
-    "updatedAt": "2026-10-12T10:56:03.526Z"
+    "updatedAt": "2026-10-12T10:56:03.526Z",
+    "scholarship": {
+      "title": "Get Upto 30% Scholarship",
+      "subtitle": "Avail up to a 30% scholarship and receive exclusive additional benefits.",
+      "image": "https://prod-s3.counselindia.com/mastergalaxyimages/Untitled%20design-23_1734162900.png",
+      "points": [
+        {
+          "label": "Alumni Network of 12,500+ Members",
+          "desc": "Gain access to a vast network of over 12,500 alumni who can support and guide you in your professional ventures."
+        },
+        {
+          "label": "90+ Hiring Partners",
+          "desc": "Benefit from dedicated job assistance through our extensive network of over 90 hiring partners, ensuring you have the best opportunities in the industry."
+        },
+        {
+          "label": "Exclusive Membership",
+          "desc": "Enroll now and enjoy a complimentary membership, providing access to valuable resources and opportunities."
+        },
+        {
+          "label": "Personalized Mentoring Sessions",
+          "desc": "Receive multiple one-on-one mentoring sessions with industry professionals throughout the course, helping you navigate your career path."
+        },
+        {
+          "label": "Workshops, Events, and Bootcamps",
+          "desc": "Get free access to a wide range of workshops, events, bootcamps, and networking meetings, designed to enhance your skills and expand your professional network."
+        }
+      ]
+    },
+    "faculty": [
+      {
+        "name": "Sweta A. Gorania",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/7564953381703873617.jpg"
+      },
+      {
+        "name": "VARNICA KOTNALA",
+        "title": "Clinical Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/16451453501691141457.jpg"
+      },
+      {
+        "name": "Shreosi Mondal",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-08-21 at 6.49.35 PM_1792838764.png"
+      },
+      {
+        "name": "Snigdha Maitra",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-09 at 2.49.39 PM_1792841807.png"
+      },
+      {
+        "name": "Bobby Thakur",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-26 at 7.27.59 PM_1793023273.png"
+      },
+      {
+        "name": "Nazima Sayyed",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/2906292291693329244.jpg"
+      }
+    ],
+    "referEarn": {
+      "title": "Refer someone and Earn upto INR 12,000 Cashback/Vouchers, on every successful enrollment",
+      "subtitle": "Your friend also gets an instant scholarship!",
+      "buttonText": "Start Referring",
+      "buttonLink": "/refer-and-earn?course_id=64"
+    },
+    "reviews": [
+      {
+        "quote": "The instructors were not just teachers; they were true mentors. Their deep passion for psychology was evident in every lecture, making complex theories and concepts accessible and engrossing, so I would highly recommend this course to everyone.",
+        "name": "Anushka Ghosh",
+        "city": "Noida",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_20221207_163301 - Anushka Ghosh (2)_1693906637.jpeg"
+      },
+      {
+        "quote": "I recently had the privilege of enrolling in this psychology Course that left me utterly impressed and profoundly enriched. This course was nothing short of exceptional, and I would like to share my glowing review to encourage others to embark on this enlightening journey.",
+        "name": "Muskan Maan",
+        "city": "delhi",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_1658507699678__01 - Muskan Maan (2)_1693906710.jpeg"
+      },
+      {
+        "quote": "I had a great time. I learnt a lot from the platform and would recommend it to anyone in the field of Counselling.Thank you so much Counsel India for the support.",
+        "name": "Komal Joshi",
+        "city": "Kotdwar",
+        "image": "https://prod-s3.counselindia.com/success_stories/komal.jpg"
+      },
+      {
+        "quote": "I had a really good time during the internship and the case studies were very knowledgeable. The assignments were interesting as well.",
+        "name": "Sneh Kochar",
+        "city": "Jammu",
+        "image": "https://prod-s3.counselindia.com/success_stories/sneh.jpg"
+      },
+      {
+        "quote": "An amazing experience with Counsel India. I did my Industrial Internship with the help of experienced mentors of Counsel India. Sessions were theoretical as well as practical. A good platform to learn more about psychology. I wish for more practical sessions.",
+        "name": "Pragun Sharma",
+        "city": "Shimla",
+        "image": "https://prod-s3.counselindia.com/success_stories/pragun.jpg"
+      },
+      {
+        "quote": "The moment I joined the course, I felt the positive vibe. The level of details that this course offered was tremendous. Overall the experience was excellent and up to the mark. Love to know more about such courses.",
+        "name": "Megha Singh",
+        "city": "Ahmedabad",
+        "image": "https://prod-s3.counselindia.com/success_stories/megha.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is it mandatory to complete the Psychology Foundation Course, and what are the details?",
+        "answer": [
+          "Yes, completing the Psychology Foundation Course is mandatory and complimentary for all enrolled learners. This foundational course must be completed within 3 months to qualify for the final certificate. It is designed to strengthen your basics in psychology, ensuring you have a solid understanding to excel in advanced modules of the program."
+        ]
+      },
+      {
+        "question": "What career opportunities can I pursue after completing this program?",
+        "answer": [
+          "Graduates of the MA in Psychology program can pursue various careers in fields such as counseling, clinical psychology, human resources, organizational behavior, mental health advocacy, and research. Many graduates also choose to continue their education by pursuing doctoral degrees in psychology or related disciplines."
+        ]
+      },
+      {
+        "question": "⁠Will I have the opportunity to gain practical experience during the program?",
+        "answer": [
+          "Yes, the MA in Psychology program often includes practical training components such as internships, practicum placements, or supervised research projects. These opportunities allow students to apply their theoretical knowledge in real-world settings and gain valuable hands-on experience."
+        ]
+      },
+      {
+        "question": "⁠Is the program accredited, and will it meet licensure requirements?",
+        "answer": [
+          "The accreditation status of the Masters in Psychology program may vary by institution. It’s essential to verify that the program is accredited by a recognized accrediting body. Additionally, while many programs provide a strong foundation for licensure, specific licensure requirements vary by state or country, so it's important to research the requirements in your desired location."
+        ]
+      }
+    ],
+    "learnersWorkAt": [
+      "https://www.counselindia.com/assets/images/partners-logo/partner1.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner2.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner3.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner4.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner5.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner6.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner7.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner8.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner9.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner10.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner11.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner12.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner13.jpg"
+    ],
+    "enrolment": "100"
   },
   {
     "id": "cmv51qr630005yl92q7y7a14c",
@@ -4639,7 +5240,7 @@
       }
     ],
     "paymentLink": "https://rzp.io/rzp/X5Q7xhF",
-    "nextBatchDate": "2026-09-26",
+    "nextBatchDate": "2026-10-31",
     "position": 1,
     "category": "Certification Programs",
     "mainCategory": "CI Programs",
@@ -4654,49 +5255,49 @@
       {
         "type": "key_features",
         "image": "",
-        "title": "The program features a meticulously designed curri...",
+        "title": "The program features a meticulously designed curriculum created by experienced psychologists and education experts. It covers a wide array of topics within child psychology, ensuring a holistic understanding of the field.",
         "status": "Active",
         "position": "1"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Emphasis is placed on practical application, with...",
+        "title": "Emphasis is placed on practical application, with participants engaging in case studies, interactive sessions, and hands-on projects. This experiential learning approach enables them to apply theoretical knowledge to real-world scenarios.",
         "status": "Active",
         "position": "2"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "The program places a special focus on developmenta...",
+        "title": "The program places a special focus on developmental psychology, enabling participants to grasp the intricacies of a child's cognitive, emotional, and social development at different stages.",
         "status": "Active",
         "position": "3"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Learn effective behavioral interventions, equippin...",
+        "title": "Learn effective behavioral interventions, equipping them with the tools to address and manage various behavioral challenges that may arise in children.",
         "status": "Active",
         "position": "4"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Counsel India's expertise in mental well-being is...",
+        "title": "Counsel India's expertise in mental well-being is seamlessly integrated into the program, providing participants with a deeper understanding of the psychological and emotional aspects of child development.",
         "status": "Active",
         "position": "5"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "The inclusion of case studies and exposure to real...",
+        "title": "The inclusion of case studies and exposure to real-world scenarios ensures that participants are well-prepared to handle the complexities of child psychology in diverse settings.",
         "status": "Active",
         "position": "6"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Successful completion of the program results in a...",
+        "title": "Successful completion of the program results in a recognized certification, validating participants' expertise in child psychology and enhancing their credibility in the field.",
         "status": "Active",
         "position": "6"
       },
@@ -4807,7 +5408,146 @@
       }
     ],
     "createdAt": "2026-10-12T09:25:21.291Z",
-    "updatedAt": "2026-10-12T10:56:03.563Z"
+    "updatedAt": "2026-10-12T10:56:03.563Z",
+    "scholarship": {
+      "title": "Get Upto 30% Scholarship",
+      "subtitle": "Avail up to a 30% scholarship and receive exclusive additional benefits.",
+      "image": "https://prod-s3.counselindia.com/mastergalaxyimages/Untitled%20design-23_1734162900.png",
+      "points": [
+        {
+          "label": "Alumni Network of 12,500+ Members",
+          "desc": "Gain access to a vast network of over 12,500 alumni who can support and guide you in your professional ventures."
+        },
+        {
+          "label": "90+ Hiring Partners",
+          "desc": "Benefit from dedicated job assistance through our extensive network of over 90 hiring partners, ensuring you have the best opportunities in the industry."
+        },
+        {
+          "label": "Exclusive Membership",
+          "desc": "Enroll now and enjoy a complimentary membership, providing access to valuable resources and opportunities."
+        },
+        {
+          "label": "Personalized Mentoring Sessions",
+          "desc": "Receive multiple one-on-one mentoring sessions with industry professionals throughout the course, helping you navigate your career path."
+        },
+        {
+          "label": "Workshops, Events, and Bootcamps",
+          "desc": "Get free access to a wide range of workshops, events, bootcamps, and networking meetings, designed to enhance your skills and expand your professional network."
+        }
+      ]
+    },
+    "faculty": [
+      {
+        "name": "Sweta A. Gorania",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/7564953381703873617.jpg"
+      },
+      {
+        "name": "VARNICA KOTNALA",
+        "title": "Clinical Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/16451453501691141457.jpg"
+      },
+      {
+        "name": "Shreosi Mondal",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-08-21 at 6.49.35 PM_1792838764.png"
+      },
+      {
+        "name": "Snigdha Maitra",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-09 at 2.49.39 PM_1792841807.png"
+      },
+      {
+        "name": "Bobby Thakur",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-26 at 7.27.59 PM_1793023273.png"
+      },
+      {
+        "name": "Nazima Sayyed",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/2906292291693329244.jpg"
+      }
+    ],
+    "referEarn": {
+      "title": "Refer someone and Earn upto INR 12,000 Cashback/Vouchers, on every successful enrollment",
+      "subtitle": "Your friend also gets an instant scholarship!",
+      "buttonText": "Start Referring",
+      "buttonLink": "/refer-and-earn?course_id=45"
+    },
+    "reviews": [
+      {
+        "quote": "Counsel India helped with my growth and progress. It enhanced my knowledge and also it was helpful along with my Post Graduation. I was been cherished because of the knowledge i had through the course.",
+        "name": "Shivani Kumari",
+        "city": "Delhi,India",
+        "image": "https://prod-s3.counselindia.com/success_stories/shivani.jpg"
+      },
+      {
+        "quote": "The instructors were not just teachers; they were true mentors. Their deep passion for psychology was evident in every lecture, making complex theories and concepts accessible and engrossing, so I would highly recommend this course to everyone.",
+        "name": "Anushka Ghosh",
+        "city": "Noida",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_20221207_163301 - Anushka Ghosh (2)_1693906637.jpeg"
+      },
+      {
+        "quote": "I started helping my own kids, I understand them in better way.",
+        "name": "Riya Raizada",
+        "city": "Nagpur",
+        "image": "https://prod-s3.counselindia.com/success_stories/riya.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How will this program benefit me as a parent or guardian?",
+        "answer": [
+          "This program offers insights into child development, behavior management techniques, and effective communication strategies, empowering you to understand and support your child's emotional and cognitive growth effectively."
+        ]
+      },
+      {
+        "question": "Can I pursue this program if I'm not from a psychology background?",
+        "answer": [
+          "Absolutely! Our program is designed to cater to individuals from diverse educational backgrounds. We provide comprehensive knowledge and practical skills necessary to excel in child psychology, regardless of your prior experience."
+        ]
+      },
+      {
+        "question": "What makes this program unique compared to others available in the market?",
+        "answer": [
+          "Our program integrates the expertise of Counsel India, renowned for its counseling and psychological services, with the academic rigor of Medhavi Skills University. This combination ensures a holistic approach to child psychology, blending theoretical knowledge with practical applications."
+        ]
+      },
+      {
+        "question": "How will this program enhance my career prospects in the field of child psychology?",
+        "answer": [
+          "Upon completion of the program, you'll understand child development, behavior analysis, and therapeutic interventions. This will open doors to various career opportunities such as child counselor, educational psychologist, child life specialist, or behavioral therapist."
+        ]
+      },
+      {
+        "question": "How does the curriculum address the unique challenges and needs of children in today's society?",
+        "answer": [
+          "Our curriculum is continuously updated to reflect the latest research and trends in child psychology. We address contemporary issues such as technology addiction, bullying, and mental health awareness, equipping you with relevant knowledge and tools to address these challenges effectively."
+        ]
+      },
+      {
+        "question": "How can I enroll in the Child Psychology Program powered by Counsel India?",
+        "answer": [
+          "Enrolling is easy! Simply visit our website or contact our admissions team to learn more about the program, admission requirements, and application process. We're here to assist you every step of the way in joining this transformative journey in child psychology."
+        ]
+      }
+    ],
+    "learnersWorkAt": [
+      "https://www.counselindia.com/assets/images/partners-logo/partner1.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner2.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner3.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner4.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner5.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner6.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner7.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner8.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner9.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner10.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner11.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner12.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner13.jpg"
+    ],
+    "enrolment": "50"
   },
   {
     "id": "cmv51qr7m000pyl92uad9lltc",
@@ -5548,7 +6288,7 @@
       }
     ],
     "paymentLink": "https://rzp.io/rzp/X5Q7xhF",
-    "nextBatchDate": "2026-09-26",
+    "nextBatchDate": "2026-10-31",
     "position": 1,
     "category": "Masters Programs",
     "mainCategory": "IPA",
@@ -5564,7 +6304,212 @@
     "credentialData": [],
     "curriculumData": [],
     "createdAt": "2026-10-12T09:25:21.282Z",
-    "updatedAt": "2026-10-12T09:25:21.282Z"
+    "updatedAt": "2026-10-12T09:25:21.282Z",
+    "scholarship": {
+      "title": "Get Upto 30% Scholarship",
+      "subtitle": "Avail up to a 30% scholarship and receive exclusive additional benefits.",
+      "image": "https://prod-s3.counselindia.com/mastergalaxyimages/Untitled%20design-23_1734162900.png",
+      "points": [
+        {
+          "label": "Alumni Network of 12,500+ Members",
+          "desc": "Gain access to a vast network of over 12,500 alumni who can support and guide you in your professional ventures."
+        },
+        {
+          "label": "90+ Hiring Partners",
+          "desc": "Benefit from dedicated job assistance through our extensive network of over 90 hiring partners, ensuring you have the best opportunities in the industry."
+        },
+        {
+          "label": "Exclusive Membership",
+          "desc": "Enroll now and enjoy a complimentary membership, providing access to valuable resources and opportunities."
+        },
+        {
+          "label": "Personalized Mentoring Sessions",
+          "desc": "Receive multiple one-on-one mentoring sessions with industry professionals throughout the course, helping you navigate your career path."
+        },
+        {
+          "label": "Workshops, Events, and Bootcamps",
+          "desc": "Get free access to a wide range of workshops, events, bootcamps, and networking meetings, designed to enhance your skills and expand your professional network."
+        }
+      ]
+    },
+    "faculty": [
+      {
+        "name": "Sweta A. Gorania",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/7564953381703873617.jpg"
+      },
+      {
+        "name": "VARNICA KOTNALA",
+        "title": "Clinical Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/16451453501691141457.jpg"
+      },
+      {
+        "name": "Shreosi Mondal",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-08-21 at 6.49.35 PM_1792838764.png"
+      },
+      {
+        "name": "Snigdha Maitra",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-09 at 2.49.39 PM_1792841807.png"
+      },
+      {
+        "name": "Bobby Thakur",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-26 at 7.27.59 PM_1793023273.png"
+      },
+      {
+        "name": "Nazima Sayyed",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/2906292291693329244.jpg"
+      }
+    ],
+    "referEarn": {
+      "title": "Refer someone and Earn upto INR 12,000 Cashback/Vouchers, on every successful enrollment",
+      "subtitle": "Your friend also gets an instant scholarship!",
+      "buttonText": "Start Referring",
+      "buttonLink": "/refer-and-earn?course_id=80"
+    },
+    "reviews": [
+      {
+        "quote": "Counsel India helped with my growth and progress. It enhanced my knowledge and also it was helpful along with my Post Graduation. I was been cherished because of the knowledge i had through the course.",
+        "name": "Shivani Kumari",
+        "city": "Delhi,India",
+        "image": "https://prod-s3.counselindia.com/success_stories/shivani.jpg"
+      },
+      {
+        "quote": "The instructors were not just teachers; they were true mentors. Their deep passion for psychology was evident in every lecture, making complex theories and concepts accessible and engrossing, so I would highly recommend this course to everyone.",
+        "name": "Anushka Ghosh",
+        "city": "Noida",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_20221207_163301 - Anushka Ghosh (2)_1693906637.jpeg"
+      },
+      {
+        "quote": "I recently had the privilege of enrolling in this psychology Course that left me utterly impressed and profoundly enriched. This course was nothing short of exceptional, and I would like to share my glowing review to encourage others to embark on this enlightening journey.",
+        "name": "Muskan Maan",
+        "city": "delhi",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_1658507699678__01 - Muskan Maan (2)_1693906710.jpeg"
+      },
+      {
+        "quote": "I started helping my own kids, I understand them in better way.",
+        "name": "Riya Raizada",
+        "city": "Nagpur",
+        "image": "https://prod-s3.counselindia.com/success_stories/riya.jpg"
+      },
+      {
+        "quote": "Counsel india has changed my entire level of thinking and living as thank you sooo much for being all time supportive team",
+        "name": "Sachin Soni",
+        "city": "Bangalore",
+        "image": "https://prod-s3.counselindia.com/success_stories/sachin.jpg"
+      },
+      {
+        "quote": "Amazing Session. To the point Conversation, all questions answered with real life examples and beautifully conveyed. Personally, learned quite a lot in just few sessions of the Course. Feeling not only satisfied with the course overall but also, somewhat wise mentally, emotionally and spiritually.",
+        "name": "Balwan Singh",
+        "city": "Gurgaon",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_passport size photo_1693906790.jpeg"
+      },
+      {
+        "quote": "The learning process was amazing and also enjoyable. Various resources shared by the Trainers, discussions of Case studies, providing creative participation, techniques etc. Gave in depth understanding about the concepts and how to connect and applying the real world.",
+        "name": "Ishika Nigam",
+        "city": "Delhi",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_WhatsApp Image 2023-09-05 at 3.10.29 PMsdfghjkl_1693906908.jpeg"
+      },
+      {
+        "quote": "I am a mental health practitioner working as counselling psychologist this course was helpful to develop my knowledge in such a good direction and by this I am doing very well in my professional practice. The trainers at Counsel India are very knowledgeable, professional and helpful. They shape the course according to the trainee.",
+        "name": "Shelly John",
+        "city": "South Africa",
+        "image": "https://prod-s3.counselindia.com/success_stories/shelly.jpg"
+      },
+      {
+        "quote": "When I join counsel india I was unknown to the most of things of psychology and segment wise I understand and step by step also to this situation and most of the time RCI illusion create by the surrounding people but counsel india solve my problem ,No need for this only knowledge and experience basis you can start this.",
+        "name": "Garry",
+        "city": "UAE",
+        "image": "https://prod-s3.counselindia.com/success_stories/garry.jpg"
+      },
+      {
+        "quote": "The trainer was really good and well organized, this helped me to learn fast and apply the knowledge. I was able to understand how organizations operate and the importance of job satisfaction among workers.",
+        "name": "Shikha Sharma",
+        "city": "Chennai",
+        "image": "https://prod-s3.counselindia.com/success_stories/shikha.jpg"
+      },
+      {
+        "quote": "Child Psychology sessions helped me comprehend the world of psyche in more depth to a particular topic. Children are like a melted wax and that stage of life can be moulded appropriately if treated properly. Thank you Counsel India for sharing your insights.",
+        "name": "Shivanjali Sharma",
+        "city": "Noida",
+        "image": "https://prod-s3.counselindia.com/success_stories/shivanjali-sharma.jpg"
+      },
+      {
+        "quote": "I started helping my own kids, I understand them in better way.Counsel india has changed my entire level of thinking and living as thank you sooo much for being all time supportive team",
+        "name": "Riya",
+        "city": "Delhi",
+        "image": "https://prod-s3.counselindia.com/success_stories/riyaa.jpg"
+      },
+      {
+        "quote": "I have done the child psychology course under council india. Very good and well efficient organization. Short time course but very helpful. I will try to join another course in future",
+        "name": "Anyasa saha",
+        "city": "Bangalore",
+        "image": "https://prod-s3.counselindia.com/success_stories/anyasa-saha.jpg"
+      },
+      {
+        "quote": "It was super session to me & I learned many things regarding child psychology like developmental milestones, learning disability and preventions and more about it... Thanks to counsel India for conducting these type of work shops to acquire more knowledge ....once again Thanks ?",
+        "name": "Naveen",
+        "city": "Mumbai",
+        "image": "https://prod-s3.counselindia.com/success_stories/naveen.jpg"
+      },
+      {
+        "quote": "I had d taken up Child Psychology course.The coaching was really good, coaches also were very understanding and they cleared all the doubts. I had a wonderful experience all together of course the knowledge i gained was remarkable.Thanks to Counsel India for bringing up such short courses which anyone could afford for.??",
+        "name": "Sumalatha M",
+        "city": "Bangalore",
+        "image": "https://prod-s3.counselindia.com/success_stories/sumalatha.jpg"
+      },
+      {
+        "quote": "It was awesome to learn more about the subject, that is Psychology, from the experts here. It was such an refreshing experience to learn with practical case studies rather than the theory based learning...",
+        "name": "Lisha Rao",
+        "city": "Chennai",
+        "image": "https://prod-s3.counselindia.com/success_stories/lisha-rao.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is it mandatory to complete the Psychology Foundation Course, and what are the details?",
+        "answer": [
+          "Yes, completing the Psychology Foundation Course is mandatory and complimentary for all enrolled learners. This foundational course must be completed within 3 months to qualify for the final certificate. It is designed to strengthen your basics in psychology, ensuring you have a solid understanding to excel in advanced modules of the program."
+        ]
+      },
+      {
+        "question": "⁠Will I have the opportunity to gain practical experience during the program?",
+        "answer": [
+          "Yes, the MA in Psychology program often includes practical training components such as internships, practicum placements, or supervised research projects. These opportunities allow students to apply their theoretical knowledge in real-world settings and gain valuable hands-on experience."
+        ]
+      },
+      {
+        "question": "⁠Is the program accredited, and will it meet licensure requirements?",
+        "answer": [
+          "The accreditation status of the Masters in Psychology program may vary by institution. It’s essential to verify that the program is accredited by a recognized accrediting body. Additionally, while many programs provide a strong foundation for licensure, specific licensure requirements vary by state or country, so it's important to research the requirements in your desired location."
+        ]
+      },
+      {
+        "question": "What career pathways can I pursue after completing this program?",
+        "answer": [
+          "Graduates of the Advanced Certificate in IO Psychology program can pursue various career paths, including roles in human resources management, organizational development, talent management, training and development, and consulting. They are well-equipped to work in a wide range of industries and organizational settings, contributing to positive organizational outcomes."
+        ]
+      }
+    ],
+    "learnersWorkAt": [
+      "https://www.counselindia.com/assets/images/partners-logo/partner1.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner2.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner3.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner4.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner5.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner6.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner7.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner8.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner9.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner10.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner11.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner12.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner13.jpg"
+    ],
+    "enrolment": "100"
   },
   {
     "id": "cmv51qr5r0001yl92k1wmc6be",
@@ -5649,7 +6594,7 @@
       }
     ],
     "paymentLink": "https://rzp.io/rzp/X5Q7xhF",
-    "nextBatchDate": "2026-09-26",
+    "nextBatchDate": "2026-10-31",
     "position": 1,
     "category": "Certification Programs",
     "mainCategory": "CI Programs",
@@ -5664,28 +6609,28 @@
       {
         "type": "key_features",
         "image": "",
-        "title": "12 sessions with a comprehensive course roadmap an...",
+        "title": "12 sessions with a comprehensive course roadmap and milestones.",
         "status": "Active",
         "position": "1"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Key therapy skills and learning objectives defined...",
+        "title": "Key therapy skills and learning objectives defined.",
         "status": "Active",
         "position": "2"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "The program curriculum is designed in a comprehens...",
+        "title": "The program curriculum is designed in a comprehensive manner focusing on counselling skills, testings, case discussions, marketing skills and other skills.",
         "status": "Active",
         "position": "3"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "All sessions to be conducted live online by RCI ce...",
+        "title": "All sessions to be conducted live online by RCI certified trainers and industry experts.",
         "status": "Active",
         "position": "4"
       },
@@ -5713,14 +6658,14 @@
       {
         "type": "key_features",
         "image": "",
-        "title": "Support to start your own practice or business set...",
+        "title": "Support to start your own practice or business setup",
         "status": "Active",
         "position": "8"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "5 Core Modules + Practical Assignments and Case St...",
+        "title": "5 Core Modules + Practical Assignments and Case Studies for each module.",
         "status": "Active",
         "position": "9"
       }
@@ -5813,7 +6758,158 @@
       }
     ],
     "createdAt": "2026-10-12T09:25:21.280Z",
-    "updatedAt": "2026-10-12T10:56:03.546Z"
+    "updatedAt": "2026-10-12T10:56:03.546Z",
+    "scholarship": {
+      "title": "Get Upto 30% Scholarship",
+      "subtitle": "Avail up to a 30% scholarship and receive exclusive additional benefits.",
+      "image": "https://prod-s3.counselindia.com/mastergalaxyimages/Untitled%20design-23_1734162900.png",
+      "points": [
+        {
+          "label": "Alumni Network of 12,500+ Members",
+          "desc": "Gain access to a vast network of over 12,500 alumni who can support and guide you in your professional ventures."
+        },
+        {
+          "label": "90+ Hiring Partners",
+          "desc": "Benefit from dedicated job assistance through our extensive network of over 90 hiring partners, ensuring you have the best opportunities in the industry."
+        },
+        {
+          "label": "Exclusive Membership",
+          "desc": "Enroll now and enjoy a complimentary membership, providing access to valuable resources and opportunities."
+        },
+        {
+          "label": "Personalized Mentoring Sessions",
+          "desc": "Receive multiple one-on-one mentoring sessions with industry professionals throughout the course, helping you navigate your career path."
+        },
+        {
+          "label": "Workshops, Events, and Bootcamps",
+          "desc": "Get free access to a wide range of workshops, events, bootcamps, and networking meetings, designed to enhance your skills and expand your professional network."
+        }
+      ]
+    },
+    "faculty": [
+      {
+        "name": "Sweta A. Gorania",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/7564953381703873617.jpg"
+      },
+      {
+        "name": "VARNICA KOTNALA",
+        "title": "Clinical Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/16451453501691141457.jpg"
+      },
+      {
+        "name": "Shreosi Mondal",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-08-21 at 6.49.35 PM_1792838764.png"
+      },
+      {
+        "name": "Snigdha Maitra",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-09 at 2.49.39 PM_1792841807.png"
+      },
+      {
+        "name": "Bobby Thakur",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-26 at 7.27.59 PM_1793023273.png"
+      },
+      {
+        "name": "Nazima Sayyed",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/2906292291693329244.jpg"
+      }
+    ],
+    "referEarn": {
+      "title": "Refer someone and Earn upto INR 12,000 Cashback/Vouchers, on every successful enrollment",
+      "subtitle": "Your friend also gets an instant scholarship!",
+      "buttonText": "Start Referring",
+      "buttonLink": "/refer-and-earn?course_id=10"
+    },
+    "reviews": [
+      {
+        "quote": "Counselling Master Course is really a great Course. Efforts made by experts is really appreciable. I suggest everyone to take this course and learning Counselling Framework to be successful in life.",
+        "name": "Esha Sharma",
+        "city": "Ajmer",
+        "image": "https://prod-s3.counselindia.com/success_stories/esha.jpg"
+      },
+      {
+        "quote": "I have experienced Counselling Master Course which is a great learning experience to get success in life.",
+        "name": "Neha Gupta",
+        "city": "Manali",
+        "image": "https://prod-s3.counselindia.com/success_stories/nehaa.jpg"
+      },
+      {
+        "quote": "The overall experience was top notch. The classes were perfectly on time and trainers were very professional.",
+        "name": "Maninder Kaur",
+        "city": "Chandigarh",
+        "image": "https://prod-s3.counselindia.com/success_stories/maninder-kaur.jpg"
+      },
+      {
+        "quote": "Counselling psychology is one such course that requires more of practical knowledge. Inspite of COVID situation, the team managed well through online platform , coming from a psychology background got my basics even more stronger from this experience.",
+        "name": "Vishal Yadav",
+        "city": "Patna",
+        "image": "https://prod-s3.counselindia.com/success_stories/vishal.jpg"
+      },
+      {
+        "quote": "It was the best experience to be a part of Counsel India. A great initiative by the team for building people into professionals. The organization has such friendly experts and they just simplify the counselling technique to make us understand in depth.I took up Counselling Master Course from them and am fully satisfied.",
+        "name": "Anand Sinha",
+        "city": "Chennai",
+        "image": "https://prod-s3.counselindia.com/success_stories/anand.jpg"
+      },
+      {
+        "quote": "Great opportunity to explore, discover & learn topics related to psychology. Counsel India enables you to acquire relevant workspace skills and specialisations.",
+        "name": "Renuka Rai",
+        "city": "Mumbai",
+        "image": "https://prod-s3.counselindia.com/success_stories/renuka.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is a Practical and activity based session?",
+        "answer": [
+          "a) You will love each and every class as all sessions are practically conducted and participation in psychology activities is very easy and effective.",
+          "b) You will get practical exposure on how to deal with real life clients and not just cover the theory part.",
+          "c) Online training sessions will also help you to understand how to take online sessions as a counsellor across the globe and not just limit your client base in your area which is a big challenge for offline mode of training."
+        ]
+      },
+      {
+        "question": "What is Marketing and branding support?",
+        "answer": [
+          "a) Thousands of people get to know about you with the help of marketing sessions.",
+          "b) You reach to needy people by learning Marketing tactics.",
+          "c) You can never get clients till the time you master the skills of marketing and self branding"
+        ]
+      },
+      {
+        "question": "What kind of Study Material I will get?",
+        "answer": [
+          "a) You can read notes over a soft copy at your comfort which is accessible on your phone, laptop or desktop.",
+          "b) You will also receive Hard copies of the study material at your doorstep after the completion of the course for lifetime reference and support."
+        ]
+      },
+      {
+        "question": "What is Western style of learning?",
+        "answer": [
+          "a) You take one class every week and start applying it for the rest of your week days.",
+          "b) Free yourself from the burden of being disturbed in your working schedule."
+        ]
+      }
+    ],
+    "learnersWorkAt": [
+      "https://www.counselindia.com/assets/images/partners-logo/partner1.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner2.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner3.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner4.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner5.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner6.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner7.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner8.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner9.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner10.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner11.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner12.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner13.jpg"
+    ],
+    "enrolment": "28"
   },
   {
     "id": "cmv51qr660006yl92n3enur89",
@@ -5898,7 +6994,7 @@
       }
     ],
     "paymentLink": "https://rzp.io/rzp/X5Q7xhF",
-    "nextBatchDate": "2026-09-26",
+    "nextBatchDate": "2026-10-31",
     "position": 2,
     "category": "Internships",
     "mainCategory": "CI Programs",
@@ -5964,7 +7060,7 @@
       {
         "type": "objective",
         "image": "",
-        "title": "Enhance your Resume and practical professional exp...",
+        "title": "Enhance your Resume and practical professional experience.",
         "status": "Active",
         "position": "3"
       },
@@ -6036,7 +7132,173 @@
       }
     ],
     "createdAt": "2026-10-12T09:25:21.294Z",
-    "updatedAt": "2026-10-12T10:56:03.568Z"
+    "updatedAt": "2026-10-12T10:56:03.568Z",
+    "scholarship": {
+      "title": "Get Upto 30% Scholarship",
+      "subtitle": "Avail up to a 30% scholarship and receive exclusive additional benefits.",
+      "image": "https://prod-s3.counselindia.com/mastergalaxyimages/Untitled%20design-23_1734162900.png",
+      "points": [
+        {
+          "label": "Alumni Network of 12,500+ Members",
+          "desc": "Gain access to a vast network of over 12,500 alumni who can support and guide you in your professional ventures."
+        },
+        {
+          "label": "90+ Hiring Partners",
+          "desc": "Benefit from dedicated job assistance through our extensive network of over 90 hiring partners, ensuring you have the best opportunities in the industry."
+        },
+        {
+          "label": "Exclusive Membership",
+          "desc": "Enroll now and enjoy a complimentary membership, providing access to valuable resources and opportunities."
+        },
+        {
+          "label": "Personalized Mentoring Sessions",
+          "desc": "Receive multiple one-on-one mentoring sessions with industry professionals throughout the course, helping you navigate your career path."
+        },
+        {
+          "label": "Workshops, Events, and Bootcamps",
+          "desc": "Get free access to a wide range of workshops, events, bootcamps, and networking meetings, designed to enhance your skills and expand your professional network."
+        }
+      ]
+    },
+    "faculty": [
+      {
+        "name": "Sweta A. Gorania",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/7564953381703873617.jpg"
+      },
+      {
+        "name": "VARNICA KOTNALA",
+        "title": "Clinical Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/16451453501691141457.jpg"
+      },
+      {
+        "name": "Shreosi Mondal",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-08-21 at 6.49.35 PM_1792838764.png"
+      },
+      {
+        "name": "Snigdha Maitra",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-09 at 2.49.39 PM_1792841807.png"
+      },
+      {
+        "name": "Bobby Thakur",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-26 at 7.27.59 PM_1793023273.png"
+      },
+      {
+        "name": "Nazima Sayyed",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/2906292291693329244.jpg"
+      }
+    ],
+    "referEarn": {
+      "title": "Refer someone and Earn upto INR 12,000 Cashback/Vouchers, on every successful enrollment",
+      "subtitle": "Your friend also gets an instant scholarship!",
+      "buttonText": "Start Referring",
+      "buttonLink": "/refer-and-earn?course_id=16"
+    },
+    "reviews": [
+      {
+        "quote": "I’m a spiritual person and enjoy psychology. I think body, mind and soul must be worked upon together else life is waste. After completing my Masters from IGNOU I was totally confused about my future. Now after completing this internship most of my queries are resolved and I have started working in hospital as a Psychologist.",
+        "name": "Shreya Verma",
+        "city": "Delhi",
+        "image": "https://prod-s3.counselindia.com/success_stories/shreyaa.jpg"
+      },
+      {
+        "quote": "After doing my graduation in Psychology and I was looking for some organization who can train me to understand the real meaning of Psychology. I got to know about Counsel India by my friend and I am really thankful for her. CI is really amazing and I so lucky to have them in my life.",
+        "name": "Rhea",
+        "city": "Bangalore",
+        "image": "https://prod-s3.counselindia.com/success_stories/rhea.jpg"
+      },
+      {
+        "quote": "I'm a Psychology student apart from being a teacher in which I am trained. I want to build my career in Clinical Psychology and want to be a Psychologist. After completing my Internship from Counsel India I really feel I have got what I was actually looking in my career. Special thanks to my Trainers.",
+        "name": "Asma",
+        "city": "Noida",
+        "image": "https://prod-s3.counselindia.com/success_stories/asma.jpg"
+      },
+      {
+        "quote": "If there’s one thing that I would like you to know about me it’s psychology,it has been my passion ever since i’ve dived into this field, After completing my internship from Counsel India I realised Psychology is not about Theory and books. Real Psychology is Implementation and understanding it Practically.",
+        "name": "Juanita",
+        "city": "Mumbai",
+        "image": "https://prod-s3.counselindia.com/success_stories/juanita.jpg"
+      },
+      {
+        "quote": "The Internship Program offered by Counsel India was very useful and helped me a lot in progressing my career ahead.",
+        "name": "Rajat Singh",
+        "city": "Ahmedabad",
+        "image": "https://prod-s3.counselindia.com/success_stories/rajat.jpg"
+      },
+      {
+        "quote": "I had got an amazing opportunity to get skilled with counsel India. Learnt good amount of skills there",
+        "name": "Kartik Mudgal",
+        "city": "Jaipur",
+        "image": "https://prod-s3.counselindia.com/success_stories/kartik.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is a Practical and activity based session?",
+        "answer": [
+          "a) You will love each and every class as all sessions are practically conducted and participation in psychology activities is very easy and effective.",
+          "b) You will get practical exposure on how to deal with real life clients and not just cover the theory part.",
+          "c) Online training sessions will also help you to understand how to take online sessions as a counsellor across the globe and not just limit your client base in your area which is a big challenge for offline mode of training."
+        ]
+      },
+      {
+        "question": "Who is this program designed for?",
+        "answer": [
+          "This program is designed for a variety of individuals, including recent psychology graduates,",
+          "HR professionals, managers, and anyone interested in pursuing a career related to improving workplace behavior and performance."
+        ]
+      },
+      {
+        "question": "What kind of Study Material I will get?",
+        "answer": [
+          "a) You can read notes over a soft copy at your comfort which is accessible on your phone, laptop or desktop.",
+          "b) You will also receive Hard copies of the study material at your doorstep after the completion of the course for lifetime reference and support."
+        ]
+      },
+      {
+        "question": "What is Western style of learning?",
+        "answer": [
+          "a) You take one class every week and start applying it for the rest of your week days.",
+          "b) Free yourself from the burden of being disturbed in your working schedule."
+        ]
+      },
+      {
+        "question": "Mode of communication?",
+        "answer": ["The mode of communication in the session will be only English."]
+      },
+      {
+        "question": "How do I access lectures, assignments, and other course materials online?",
+        "answer": [
+          "We will provide you login credentials for Counsel India’s Learning Management System."
+        ]
+      },
+      {
+        "question": "What are the career prospects after completing this program?",
+        "answer": [
+          "Graduates can pursue careers as HR consultants, talent acquisition specialists, organizational development specialists, training and development managers, research analysts in I-O Psychology, and more. The program equips students with skills relevant to improving workplace performance and well-being."
+        ]
+      }
+    ],
+    "learnersWorkAt": [
+      "https://www.counselindia.com/assets/images/partners-logo/partner1.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner2.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner3.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner4.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner5.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner6.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner7.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner8.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner9.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner10.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner11.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner12.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner13.jpg"
+    ],
+    "enrolment": "23"
   },
   {
     "id": "cmv51qr8f0011yl92ums4ybb0",
@@ -6407,7 +7669,7 @@
       }
     ],
     "paymentLink": "https://rzp.io/rzp/X5Q7xhF",
-    "nextBatchDate": "2026-09-26",
+    "nextBatchDate": "2026-10-31",
     "position": 2,
     "category": "Masters Programs",
     "mainCategory": "IPA",
@@ -6420,158 +7682,67 @@
     "curriculumCount": 29,
     "overviewData": [
       {
-        "type": "key_differentiation",
-        "image": "",
-        "title": "UGC Recognised",
-        "status": "Active",
-        "position": "10"
-      },
-      {
-        "type": "key_differentiation",
-        "image": "",
-        "title": "Learn & Earn Opportunity",
-        "status": "Inactive",
-        "position": "2"
-      },
-      {
-        "type": "key_differentiation",
-        "image": "",
-        "title": "On The Job Learning",
-        "status": "Active",
-        "position": "3"
-      },
-      {
-        "type": "key_differentiation",
-        "image": "",
-        "title": "Blended Learning",
-        "status": "Active",
-        "position": "4"
-      },
-      {
-        "type": "key_differentiation",
-        "image": "",
-        "title": "Placement Opportunity",
-        "status": "Active",
-        "position": "5"
-      },
-      {
-        "type": "key_differentiation",
-        "image": "",
-        "title": "National Education Policy 2020",
-        "status": "Active",
-        "position": "6"
-      },
-      {
-        "type": "key_differentiation",
-        "image": "",
-        "title": "ABC (Academic Bank Of Credit)",
-        "status": "Active",
-        "position": "7"
-      },
-      {
         "type": "key_features",
         "image": "",
-        "title": "Explore a well-rounded curriculum that covers esse...",
-        "status": "Inactive",
-        "position": "13"
-      },
-      {
-        "type": "key_features",
-        "image": "",
-        "title": "Our program accommodates diverse schedules, allowi...",
-        "status": "Inactive",
-        "position": "11"
-      },
-      {
-        "type": "key_features",
-        "image": "",
-        "title": "Benefit from the mentorship of professionals dedic...",
-        "status": "Inactive",
-        "position": "15"
-      },
-      {
-        "type": "key_features",
-        "image": "",
-        "title": "Engage in a dynamic and interactive learning envir...",
-        "status": "Inactive",
-        "position": "11"
-      },
-      {
-        "type": "key_features",
-        "image": "",
-        "title": "Access a range of continuous learning resources, i...",
-        "status": "Inactive",
-        "position": "15"
-      },
-      {
-        "type": "key_features",
-        "image": "",
-        "title": "Learn about the multiple aspects of a child’s grow...",
+        "title": "Learn about the multiple aspects of a child’s growth, covering physical, cognitive, social, and emotional aspects, to develop an overall understanding of their developmental phase.",
         "status": "Active",
         "position": "1"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Explore the sequential milestones that show the ke...",
+        "title": "Explore the sequential milestones that show the key stages of development in childhood, examining the behavioral patterns, abilities in children, and challenges they encounter at each phase, providing important insights for observation and effective intervention.",
         "status": "Active",
         "position": "2"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Learn about the underlying factors which influence...",
+        "title": "Learn about the underlying factors which influence children's behaviors, including environmental, social, and biological factors, and master countless evidence-based techniques to help manage and redirect behavior positively, and foster healthy development.",
         "status": "Active",
         "position": "3"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Examine the interplay of family dynamics, parentin...",
+        "title": "Examine the interplay of family dynamics, parenting styles, socioeconomic factors, and cultural influences which impact the development of children, recognizing the significant role played by families in shaping their experiences and outcomes.",
         "status": "Active",
         "position": "4"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Access a diverse toolkit of intervention strategie...",
+        "title": "Access a diverse toolkit of intervention strategies to address diverse challenges that are commonly encountered by children, like academic difficulties, emotional disturbances, or social adjustment issues, and help promote resilience and well-being.",
         "status": "Active",
         "position": "5"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Build observational abilities and assess and inter...",
+        "title": "Build observational abilities and assess and interpret children's behaviors, interactions, and developmental progress accurately, by employing systematic observation techniques and assessment tools and develop tailored interventions.",
         "status": "Active",
         "position": "6"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Get practical training, including supervised inter...",
+        "title": "Get practical training, including supervised internships, hands-on exercises, or fieldwork, to apply theoretical insights in real-world settings, developing and enhancing practical skills and building your professional competency.",
         "status": "Active",
         "position": "7"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Stay updated about latest research and empirical f...",
+        "title": "Stay updated about latest research and empirical findings in the field, critically evaluating research material to make use of evidence-based practices and innovative approaches to promoting children's well-being.",
         "status": "Active",
         "position": "8"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Explore diverse career pathways in education, coun...",
+        "title": "Explore diverse career pathways in education, counselling, clinical psychology, social work, or child advocacy, and get equipped with a strong foundation of knowledge, practical skills, and ethical principles to make meaningful contributions to children's lives and society.",
         "status": "Active",
         "position": "9"
-      },
-      {
-        "type": "key_features",
-        "image": "",
-        "title": "Prepare for diverse career pathways in fields such...",
-        "status": "Inactive",
-        "position": "10"
       }
     ],
     "learnData": [],
@@ -7028,7 +8199,146 @@
       }
     ],
     "createdAt": "2026-10-12T09:25:21.309Z",
-    "updatedAt": "2026-10-12T10:56:03.588Z"
+    "updatedAt": "2026-10-12T10:56:03.588Z",
+    "scholarship": {
+      "title": "Get Upto 30% Scholarship",
+      "subtitle": "Avail up to a 30% scholarship and receive exclusive additional benefits.",
+      "image": "https://prod-s3.counselindia.com/mastergalaxyimages/Untitled%20design-23_1734162900.png",
+      "points": [
+        {
+          "label": "Alumni Network of 12,500+ Members",
+          "desc": "Gain access to a vast network of over 12,500 alumni who can support and guide you in your professional ventures."
+        },
+        {
+          "label": "90+ Hiring Partners",
+          "desc": "Benefit from dedicated job assistance through our extensive network of over 90 hiring partners, ensuring you have the best opportunities in the industry."
+        },
+        {
+          "label": "Exclusive Membership",
+          "desc": "Enroll now and enjoy a complimentary membership, providing access to valuable resources and opportunities."
+        },
+        {
+          "label": "Personalized Mentoring Sessions",
+          "desc": "Receive multiple one-on-one mentoring sessions with industry professionals throughout the course, helping you navigate your career path."
+        },
+        {
+          "label": "Workshops, Events, and Bootcamps",
+          "desc": "Get free access to a wide range of workshops, events, bootcamps, and networking meetings, designed to enhance your skills and expand your professional network."
+        }
+      ]
+    },
+    "faculty": [
+      {
+        "name": "Sweta A. Gorania",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/7564953381703873617.jpg"
+      },
+      {
+        "name": "VARNICA KOTNALA",
+        "title": "Clinical Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/16451453501691141457.jpg"
+      },
+      {
+        "name": "Shreosi Mondal",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-08-21 at 6.49.35 PM_1792838764.png"
+      },
+      {
+        "name": "Snigdha Maitra",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-09 at 2.49.39 PM_1792841807.png"
+      },
+      {
+        "name": "Bobby Thakur",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-26 at 7.27.59 PM_1793023273.png"
+      },
+      {
+        "name": "Nazima Sayyed",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/2906292291693329244.jpg"
+      }
+    ],
+    "referEarn": {
+      "title": "Refer someone and Earn upto INR 12,000 Cashback/Vouchers, on every successful enrollment",
+      "subtitle": "Your friend also gets an instant scholarship!",
+      "buttonText": "Start Referring",
+      "buttonLink": "/refer-and-earn?course_id=35"
+    },
+    "reviews": [
+      {
+        "quote": "Counsel India helped with my growth and progress. It enhanced my knowledge and also it was helpful along with my Post Graduation. I was been cherished because of the knowledge i had through the course.",
+        "name": "Shivani Kumari",
+        "city": "Delhi,India",
+        "image": "https://prod-s3.counselindia.com/success_stories/shivani.jpg"
+      },
+      {
+        "quote": "The instructors were not just teachers; they were true mentors. Their deep passion for psychology was evident in every lecture, making complex theories and concepts accessible and engrossing, so I would highly recommend this course to everyone.",
+        "name": "Anushka Ghosh",
+        "city": "Noida",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_20221207_163301 - Anushka Ghosh (2)_1693906637.jpeg"
+      },
+      {
+        "quote": "I recently had the privilege of enrolling in this psychology Course that left me utterly impressed and profoundly enriched. This course was nothing short of exceptional, and I would like to share my glowing review to encourage others to embark on this enlightening journey.",
+        "name": "Muskan Maan",
+        "city": "delhi",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_1658507699678__01 - Muskan Maan (2)_1693906710.jpeg"
+      },
+      {
+        "quote": "I started helping my own kids, I understand them in better way.",
+        "name": "Riya Raizada",
+        "city": "Nagpur",
+        "image": "https://prod-s3.counselindia.com/success_stories/riya.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is it mandatory to complete the Psychology Foundation Course, and what are the details?",
+        "answer": [
+          "Yes, completing the Psychology Foundation Course is mandatory and complimentary for all enrolled learners. This foundational course must be completed within 3 months to qualify for the final certificate. It is designed to strengthen your basics in psychology, ensuring you have a solid understanding to excel in advanced modules of the program."
+        ]
+      },
+      {
+        "question": "How does this program prepare graduates to work with children with special needs or developmental disabilities?",
+        "answer": [
+          "This Pr ogram include s coursework and practical training in assessing and supporting children with a wide range of developmental challenges, including autism spectrum disorder, learning disabilities, ADHD, emotional and behavioral disorders, and trauma-related difficulties. Students learn evidence-based interventions and strategies to promote positive outcomes for children with special needs."
+        ]
+      },
+      {
+        "question": "How does this program address ethical considerations in working with children and families?",
+        "answer": [
+          "Ethical principles and guidelines are integrated into the curriculum to ensure that students develop a strong understanding of professional ethics and legal standards in child psychology practice. Students learn about informed consent, confidentiality, boundary issues, cultural competence, and ethical decision-making in their interactions with children and families."
+        ]
+      },
+      {
+        "question": "Can the credits earned in this program be transferred to other academic programs or institutions?",
+        "answer": [
+          "Yes, our program follows a stackable system of education, allowing students to earn credits that may be transferable to other academic programs or institutions. This flexibility enables students to build upon their existing qualifications and pursue further education or specialization in Career Counselling."
+        ]
+      },
+      {
+        "question": "Can the credits earned in this program be transferred to other academic programs or institutions?",
+        "answer": [
+          "Yes, our program follows a stackable system of education, allowing students to earn credits that may be transferable to other academic programs or institutions. This flexibility enables students to build upon their existing qualifications and pursue further education or specialization in Masters in Child Psychology and Development."
+        ]
+      }
+    ],
+    "learnersWorkAt": [
+      "https://www.counselindia.com/assets/images/partners-logo/partner1.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner2.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner3.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner4.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner5.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner6.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner7.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner8.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner9.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner10.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner11.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner12.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner13.jpg"
+    ],
+    "enrolment": "100"
   },
   {
     "id": "cmv51qr71000fyl92xbe3gz67",
@@ -7600,7 +8910,7 @@
       }
     ],
     "paymentLink": "https://rzp.io/rzp/X5Q7xhF",
-    "nextBatchDate": "2026-09-26",
+    "nextBatchDate": "2026-10-31",
     "position": 2,
     "category": "Certification Programs",
     "mainCategory": "CI Programs",
@@ -7615,28 +8925,28 @@
       {
         "type": "key_features",
         "image": "",
-        "title": "20 sessions with a comprehensive course roadmap an...",
+        "title": "20 sessions with a comprehensive course roadmap and milestones.",
         "status": "Active",
         "position": "1"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Key therapy skills and learning objectives defined...",
+        "title": "Key therapy skills and learning objectives defined.",
         "status": "Active",
         "position": "2"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "The program curriculum is designed in a comprehens...",
+        "title": "The program curriculum is designed in a comprehensive manner focusing on counselling skills, testings, case discussions, marketing skills and other skills.",
         "status": "Active",
         "position": "3"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "All sessions to be conducted live online by RCI ce...",
+        "title": "All sessions to be conducted live online by RCI certified trainers and industry experts.",
         "status": "Active",
         "position": "4"
       },
@@ -7664,14 +8974,14 @@
       {
         "type": "key_features",
         "image": "",
-        "title": "Support to start your own practice or business set...",
+        "title": "Support to start your own practice or business setup",
         "status": "Active",
         "position": "8"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "5 Core Modules + Practical Assignments and Case St...",
+        "title": "5 Core Modules + Practical Assignments and Case Studies for each module.",
         "status": "Active",
         "position": "9"
       }
@@ -7708,14 +9018,14 @@
       {
         "type": "objective",
         "image": "",
-        "title": "CMC is the perfect dose of counselling knowledge y...",
+        "title": "CMC is the perfect dose of counselling knowledge you require to qualify as a primary counsellor.",
         "status": "Active",
         "position": "5"
       },
       {
         "type": "objective",
         "image": "",
-        "title": "Become a skilled counsellor with a stronghold over...",
+        "title": "Become a skilled counsellor with a stronghold over understanding human psychology!",
         "status": "Active",
         "position": "6"
       }
@@ -8035,7 +9345,158 @@
       }
     ],
     "createdAt": "2026-10-12T09:25:21.299Z",
-    "updatedAt": "2026-10-12T10:56:03.573Z"
+    "updatedAt": "2026-10-12T10:56:03.573Z",
+    "scholarship": {
+      "title": "Get Upto 30% Scholarship",
+      "subtitle": "Avail up to a 30% scholarship and receive exclusive additional benefits.",
+      "image": "https://prod-s3.counselindia.com/mastergalaxyimages/Untitled%20design-23_1734162900.png",
+      "points": [
+        {
+          "label": "Alumni Network of 12,500+ Members",
+          "desc": "Gain access to a vast network of over 12,500 alumni who can support and guide you in your professional ventures."
+        },
+        {
+          "label": "90+ Hiring Partners",
+          "desc": "Benefit from dedicated job assistance through our extensive network of over 90 hiring partners, ensuring you have the best opportunities in the industry."
+        },
+        {
+          "label": "Exclusive Membership",
+          "desc": "Enroll now and enjoy a complimentary membership, providing access to valuable resources and opportunities."
+        },
+        {
+          "label": "Personalized Mentoring Sessions",
+          "desc": "Receive multiple one-on-one mentoring sessions with industry professionals throughout the course, helping you navigate your career path."
+        },
+        {
+          "label": "Workshops, Events, and Bootcamps",
+          "desc": "Get free access to a wide range of workshops, events, bootcamps, and networking meetings, designed to enhance your skills and expand your professional network."
+        }
+      ]
+    },
+    "faculty": [
+      {
+        "name": "Sweta A. Gorania",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/7564953381703873617.jpg"
+      },
+      {
+        "name": "VARNICA KOTNALA",
+        "title": "Clinical Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/16451453501691141457.jpg"
+      },
+      {
+        "name": "Shreosi Mondal",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-08-21 at 6.49.35 PM_1792838764.png"
+      },
+      {
+        "name": "Snigdha Maitra",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-09 at 2.49.39 PM_1792841807.png"
+      },
+      {
+        "name": "Bobby Thakur",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-26 at 7.27.59 PM_1793023273.png"
+      },
+      {
+        "name": "Nazima Sayyed",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/2906292291693329244.jpg"
+      }
+    ],
+    "referEarn": {
+      "title": "Refer someone and Earn upto INR 12,000 Cashback/Vouchers, on every successful enrollment",
+      "subtitle": "Your friend also gets an instant scholarship!",
+      "buttonText": "Start Referring",
+      "buttonLink": "/refer-and-earn?course_id=9"
+    },
+    "reviews": [
+      {
+        "quote": "Counselling Master Course is a very beautiful course. It covers one class on one topic which is very practical and important. But the best part is they are keeping practical classes, procedure classes and teaching marketing and branding also at the same time. Which is giving overall learning to us. Because we all have knowledge but don't know how to increase our clients and Counsel India taught me that. Thank you Guys",
+        "name": "Neha Yadav",
+        "city": "Ahmedabad",
+        "image": "https://prod-s3.counselindia.com/success_stories/neha.jpg"
+      },
+      {
+        "quote": "Counselling Master Course is an amazing tool provided by Counsel India. It really helped me to get success in life. Thank you for your support.",
+        "name": "Manpreet Malik",
+        "city": "Delhi",
+        "image": "https://prod-s3.counselindia.com/success_stories/manpreet.jpg"
+      },
+      {
+        "quote": "I have experienced Counselling Master Course which is a great learning experience to get success in life. Thank you for providing such a valuable course to the masses.",
+        "name": "Sandeep Maslekar",
+        "city": "Gwalior",
+        "image": "https://prod-s3.counselindia.com/success_stories/sandeep.jpg"
+      },
+      {
+        "quote": "Counselling Master Course is such an amazing initiative! They train you deal with very practical and field problems. One should definitely join! Keep it up guys.",
+        "name": "Divya Verma",
+        "city": "Noida",
+        "image": "https://prod-s3.counselindia.com/success_stories/divya.jpg"
+      },
+      {
+        "quote": "Counselling Master Course is really a great Course. Efforts made by experts is really appreciable. I suggest everyone to take this course and learning Counselling Framework to be successful in life.",
+        "name": "Anjali Kashyap",
+        "city": "Dehradun",
+        "image": "https://prod-s3.counselindia.com/success_stories/anjali.jpg"
+      },
+      {
+        "quote": "Have done Counselling Master Course from here, Initially I was thinking that it would be like the similar online classes but I was wrong. Got more practical in-depth learning in sessions, and the procedure session added a better clarity to implement my learning.",
+        "name": "Sahil Singh",
+        "city": "Shimla",
+        "image": "https://prod-s3.counselindia.com/success_stories/sahil.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is a Practical and activity based session?",
+        "answer": [
+          "a) You will love each and every class as all sessions are practically conducted and participation in psychology activities is very easy and effective.",
+          "b) You will get practical exposure on how to deal with real life clients and not just cover the theory part.",
+          "c) Online training sessions will also help you to understand how to take online sessions as a counsellor across the globe and not just limit your client base in your area which is a big challenge for offline mode of training."
+        ]
+      },
+      {
+        "question": "What is Marketing and branding support?",
+        "answer": [
+          "a) Thousands of people get to know about you with the help of marketing sessions.",
+          "b) You reach to needy people by learning Marketing tactics.",
+          "c) You can never get clients till the time you master the skills of marketing and self branding"
+        ]
+      },
+      {
+        "question": "What kind of Study Material I will get?",
+        "answer": [
+          "a) You can read notes over a soft copy at your comfort which is accessible on your phone, laptop or desktop.",
+          "b) You will also receive Hard copies of the study material at your doorstep after the completion of the course for lifetime reference and support."
+        ]
+      },
+      {
+        "question": "What is Western style of learning?",
+        "answer": [
+          "a) You take one class every week and start applying it for the rest of your week days.",
+          "b) Free yourself from the burden of being disturbed in your working schedule."
+        ]
+      }
+    ],
+    "learnersWorkAt": [
+      "https://www.counselindia.com/assets/images/partners-logo/partner1.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner2.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner3.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner4.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner5.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner6.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner7.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner8.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner9.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner10.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner11.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner12.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner13.jpg"
+    ],
+    "enrolment": "22"
   },
   {
     "id": "cmv51qr87000xyl920i06ie4c",
@@ -8309,7 +9770,7 @@
       }
     ],
     "paymentLink": "https://payment.collexo.com/medhavi-skills-university-counsel-india-49669/applicant/add/",
-    "nextBatchDate": "2026-09-26",
+    "nextBatchDate": "2026-10-31",
     "position": 3,
     "category": "Masters Program",
     "mainCategory": "IPA",
@@ -8324,42 +9785,42 @@
       {
         "type": "key_features",
         "image": "",
-        "title": "Mathematical and Statistical Foundations   Start y...",
+        "title": "Mathematical and Statistical Foundations Start your journey with a strong foundation in mathematics and statistics, essential for data-driven decision-making in business. The course covers four core functions—linear, power, exponential, and logarithmic—and introduces you to the basics of calculus and descriptive statistics. These concepts will help you navigate complex data and enhance your problem-solving abilities in managerial settings.",
         "status": "Active",
         "position": "1"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Managerial Accounting & Financial Decision-Making...",
+        "title": "Managerial Accounting & Financial Decision-Making Gain a solid understanding of accounting principles, focusing on how business managers can effectively manage financial resources. The course begins with fundamental concepts like cash flow analysis and financial statement interpretation, then advances to topics such as capital budgeting, risk and return, and investment decision-making. You’ll explore how organizations secure short-term and long-term funding, with case analyses demonstrating how the capital markets can play a key role in this process.",
         "status": "Active",
         "position": "3"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Principles of Economics and Finance   This foundat...",
+        "title": "Principles of Economics and Finance This foundational course introduces you to the practicalities of economics and finance with real-world applications. Topics covered include classical vs. modern economic thought, supply and demand, inflation, and unemployment. On the finance side, you’ll dive into the workings of the Federal Reserve, interest rates, and how financial markets influence decision-making. The course gives you a deep understanding of how these economic and financial principles drive organizational success.",
         "status": "Active",
         "position": "4"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Managerial Economics: Strategic Decision-Making...",
+        "title": "Managerial Economics: Strategic Decision-Making Explore how economic theory can guide strategic decision-making in the business world. You’ll learn to apply economic variables like output, pricing, interest rates, and competition to solve real business challenges. This course covers profit measurement, economic optimization, demand estimation, and long-term investment decisions—all crucial for leaders in the field of industrial and organizational psychology.",
         "status": "Active",
         "position": "5"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Managerial Marketing: Bridging Psychology and Busi...",
+        "title": "Managerial Marketing: Bridging Psychology and Business Understand how to leverage psychological insights in marketing and consumer behavior to boost organizational success. This course integrates marketing principles with the study of human behavior to help you craft effective marketing strategies that align with both organizational goals and consumer needs.",
         "status": "Active",
         "position": "6"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Whether you’re working within a corporation or lau...",
+        "title": "Whether you’re working within a corporation or launching your own venture, this course explores entrepreneurial skills in both settings. You’ll learn how to identify and develop your leadership skills, fostering an entrepreneurial mindset within your organization. Topics include project management, innovation, and leadership development, all of which are essential for driving organizational change and success.",
         "status": "Active",
         "position": "7"
       },
@@ -8791,7 +10252,159 @@
       }
     ],
     "createdAt": "2026-10-12T09:25:21.315Z",
-    "updatedAt": "2026-10-12T10:56:03.593Z"
+    "updatedAt": "2026-10-12T10:56:03.593Z",
+    "scholarship": {
+      "title": "Get Upto 30% Scholarship",
+      "subtitle": "Avail up to a 30% scholarship and receive exclusive additional benefits.",
+      "image": "https://prod-s3.counselindia.com/mastergalaxyimages/Untitled%20design-23_1734162900.png",
+      "points": [
+        {
+          "label": "Alumni Network of 12,500+ Members",
+          "desc": "Gain access to a vast network of over 12,500 alumni who can support and guide you in your professional ventures."
+        },
+        {
+          "label": "90+ Hiring Partners",
+          "desc": "Benefit from dedicated job assistance through our extensive network of over 90 hiring partners, ensuring you have the best opportunities in the industry."
+        },
+        {
+          "label": "Exclusive Membership",
+          "desc": "Enroll now and enjoy a complimentary membership, providing access to valuable resources and opportunities."
+        },
+        {
+          "label": "Personalized Mentoring Sessions",
+          "desc": "Receive multiple one-on-one mentoring sessions with industry professionals throughout the course, helping you navigate your career path."
+        },
+        {
+          "label": "Workshops, Events, and Bootcamps",
+          "desc": "Get free access to a wide range of workshops, events, bootcamps, and networking meetings, designed to enhance your skills and expand your professional network."
+        }
+      ]
+    },
+    "faculty": [
+      {
+        "name": "Sweta A. Gorania",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/7564953381703873617.jpg"
+      },
+      {
+        "name": "VARNICA KOTNALA",
+        "title": "Clinical Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/16451453501691141457.jpg"
+      },
+      {
+        "name": "Shreosi Mondal",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-08-21 at 6.49.35 PM_1792838764.png"
+      },
+      {
+        "name": "Snigdha Maitra",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-09 at 2.49.39 PM_1792841807.png"
+      },
+      {
+        "name": "Bobby Thakur",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-26 at 7.27.59 PM_1793023273.png"
+      },
+      {
+        "name": "Nazima Sayyed",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/2906292291693329244.jpg"
+      }
+    ],
+    "referEarn": {
+      "title": "Refer someone and Earn upto INR 12,000 Cashback/Vouchers, on every successful enrollment",
+      "subtitle": "Your friend also gets an instant scholarship!",
+      "buttonText": "Start Referring",
+      "buttonLink": "/refer-and-earn?course_id=37"
+    },
+    "reviews": [
+      {
+        "quote": "Counsel India helped with my growth and progress. It enhanced my knowledge and also it was helpful along with my Post Graduation. I was been cherished because of the knowledge i had through the course.",
+        "name": "Shivani Kumari",
+        "city": "Delhi,India",
+        "image": "https://prod-s3.counselindia.com/success_stories/shivani.jpg"
+      },
+      {
+        "quote": "The instructors were not just teachers; they were true mentors. Their deep passion for psychology was evident in every lecture, making complex theories and concepts accessible and engrossing, so I would highly recommend this course to everyone.",
+        "name": "Anushka Ghosh",
+        "city": "Noida",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_20221207_163301 - Anushka Ghosh (2)_1693906637.jpeg"
+      },
+      {
+        "quote": "I recently had the privilege of enrolling in this psychology Course that left me utterly impressed and profoundly enriched. This course was nothing short of exceptional, and I would like to share my glowing review to encourage others to embark on this enlightening journey.",
+        "name": "Muskan Maan",
+        "city": "delhi",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_1658507699678__01 - Muskan Maan (2)_1693906710.jpeg"
+      },
+      {
+        "quote": "I started helping my own kids, I understand them in better way.",
+        "name": "Riya Raizada",
+        "city": "Nagpur",
+        "image": "https://prod-s3.counselindia.com/success_stories/riya.jpg"
+      },
+      {
+        "quote": "Counsel india has changed my entire level of thinking and living as thank you sooo much for being all time supportive team",
+        "name": "Sachin Soni",
+        "city": "Bangalore",
+        "image": "https://prod-s3.counselindia.com/success_stories/sachin.jpg"
+      },
+      {
+        "quote": "I have done the child psychology course under council india. Very good and well efficient organization. Short time course but very helpful. I will try to join another course in future",
+        "name": "Anyasa saha",
+        "city": "Bangalore",
+        "image": "https://prod-s3.counselindia.com/success_stories/anyasa-saha.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a background in psychology to apply for this course?",
+        "answer": [
+          "While a background in psychology can be helpful, it’s not mandatory . The course is designed to cater to individuals from diverse academic backgrounds, including business, management, and social sciences. We provide all the necessary foundational knowledge to help you succeed, no matter your prior education."
+        ]
+      },
+      {
+        "question": "What are the career opportunities after completing this MBA program?",
+        "answer": [
+          "Graduates of the Masters in Industrial/Organizational Psychology can pursue a wide range of careers, including:",
+          "Human Resources Manager",
+          "Organizational Development Consultant",
+          "Talent Acquisition Specialist",
+          "Employee Engagement and Well-being Specialist",
+          "Leadership Coach or Development Expert",
+          "Corporate Trainer",
+          "Consultant in Organizational Strategy and Culture This program also opens doors to leadership roles across various industries, including corporate, healthcare, education, and government sectors ."
+        ]
+      },
+      {
+        "question": "Is the course available online or in-person?",
+        "answer": [
+          "Yes! The Masters in Industrial/Organizational Psychology program is available in online formats . We offer flexibility to cater to students' needs, by providing them with online learning environment that fits into your busy schedule."
+        ]
+      },
+      {
+        "question": "Will this program provide practical, real-world experience?",
+        "answer": [
+          "Absolutely! The program is designed to be highly practical , with a focus on applying psychological principles to real-world business challenges. You will engage in case studies , hands-on projects , and internship opportunities that allow you to work with actual organizations, developing strategies for talent management, employee engagement, and organizational development."
+        ]
+      }
+    ],
+    "learnersWorkAt": [
+      "https://www.counselindia.com/assets/images/partners-logo/partner1.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner2.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner3.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner4.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner5.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner6.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner7.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner8.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner9.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner10.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner11.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner12.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner13.jpg"
+    ],
+    "enrolment": "100"
   },
   {
     "id": "cmv51qr6e0009yl92rjr6tq73",
@@ -8876,7 +10489,7 @@
       }
     ],
     "paymentLink": "https://rzp.io/rzp/X5Q7xhF",
-    "nextBatchDate": "2026-09-26",
+    "nextBatchDate": "2026-10-31",
     "position": 3,
     "category": "Certification Programs",
     "mainCategory": "CI Programs",
@@ -8891,77 +10504,77 @@
       {
         "type": "key_features",
         "image": "",
-        "title": "84+ Live Online Sessions Structured around a clear...",
+        "title": "84+ Live Online Sessions Structured around a clear roadmap and milestones, delivered by RCI-certified trainers and industry experts",
         "status": "Active",
         "position": "1"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Comprehensive Curriculum across 25+ Counselling Do...",
+        "title": "Comprehensive Curriculum across 25+ Counselling Domains Covers a wide range of specializations including anxiety, trauma, addiction, relationship counselling, and more",
         "status": "Active",
         "position": "2"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Psychology Foundation Course (Mandatory) Complimen...",
+        "title": "Psychology Foundation Course (Mandatory) Complimentary 3-month foundational module to strengthen your core psychological understanding.",
         "status": "Active",
         "position": "3"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Cohort-Based Western Learning Model Two live sessi...",
+        "title": "Cohort-Based Western Learning Model Two live sessions weekly with 5 days of assignments, mimicking global psychology learning approaches",
         "status": "Active",
         "position": "4"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Hands-On Practical Learning Includes capstone proj...",
+        "title": "Hands-On Practical Learning Includes capstone projects, real-life case discussions, role plays, and assignments after every module.",
         "status": "Active",
         "position": "5"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "1-on-1 Personalized Mentorship Tailored guidance f...",
+        "title": "1-on-1 Personalized Mentorship Tailored guidance from industry professionals to help you navigate your personal and career goals.",
         "status": "Active",
         "position": "6"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "100% Job Support & Career Assistance Dedicated pla...",
+        "title": "100% Job Support & Career Assistance Dedicated placement help, interview preparation, and internship opportunities post-course.",
         "status": "Active",
         "position": "7"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Business & Practice Set-up Guidance Support to est...",
+        "title": "Business & Practice Set-up Guidance Support to establish your private practice, from legalities to branding and client management.",
         "status": "Active",
         "position": "8"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Self-Marketing & Branding Classes Learn how to pos...",
+        "title": "Self-Marketing & Branding Classes Learn how to position yourself, build a presence, and attract clients through digital branding.",
         "status": "Active",
         "position": "9"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "NEP-Aligned with Academic Credits Earn 4 academic...",
+        "title": "NEP-Aligned with Academic Credits Earn 4 academic credits stored in the Academic Bank of Credit under NEP 2020 & NCrF guidelines.",
         "status": "Active",
         "position": "10"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Ask Me Anything Sessions & Practice Classes Regula...",
+        "title": "Ask Me Anything Sessions & Practice Classes Regular AMA sessions, feedback loops, and doubt-clearing for consistent support throughout.",
         "status": "Active",
         "position": "11"
       },
@@ -9026,63 +10639,63 @@
       {
         "type": "objective",
         "image": "",
-        "title": "Gain Mastery in 25+ Advanced Counselling Domains D...",
+        "title": "Gain Mastery in 25+ Advanced Counselling Domains Develop in-depth knowledge and practical expertise across multiple areas like anxiety, trauma, grief, addiction, relationship, and workplace counselling.",
         "status": "Active",
         "position": "1"
       },
       {
         "type": "objective",
         "image": "",
-        "title": "Build a Strong Foundation in Psychological Concept...",
+        "title": "Build a Strong Foundation in Psychological Concepts Strengthen your understanding of the human mind, behavior, emotions, and therapeutic approaches through the foundational psychology course.",
         "status": "Active",
         "position": "2"
       },
       {
         "type": "objective",
         "image": "",
-        "title": "Develop Real-World Counselling Skills Learn to app...",
+        "title": "Develop Real-World Counselling Skills Learn to apply techniques such as CBT, mindfulness, crisis intervention, and psychodynamic methods through live sessions, projects, and role plays.",
         "status": "Active",
         "position": "3"
       },
       {
         "type": "objective",
         "image": "",
-        "title": "Earn Recognized Academic Credits (NEP 2020) Acquir...",
+        "title": "Earn Recognized Academic Credits (NEP 2020) Acquire 4 academic credits stored in the Academic Bank of Credit, boosting your academic and professional profile.",
         "status": "Active",
         "position": "4"
       },
       {
         "type": "objective",
         "image": "",
-        "title": "Enhance Employability in the Mental Health Sector...",
+        "title": "Enhance Employability in the Mental Health Sector Prepare for job opportunities in schools, NGOs, hospitals, corporates, and private clinics with 100% job support and placement guidance.",
         "status": "Active",
         "position": "5"
       },
       {
         "type": "objective",
         "image": "",
-        "title": "Become Entrepreneur-Ready Learn business developme...",
+        "title": "Become Entrepreneur-Ready Learn business development, self-branding, and marketing strategies to launch and grow your independent counselling practice.",
         "status": "Active",
         "position": "6"
       },
       {
         "type": "objective",
         "image": "",
-        "title": "Develop Ethical & Culturally Competent Counselling...",
+        "title": "Develop Ethical & Culturally Competent Counselling Practices Understand client boundaries, ethical responsibilities, and cultural sensitivity in counselling environments.",
         "status": "Active",
         "position": "7"
       },
       {
         "type": "objective",
         "image": "",
-        "title": "Get Personalized Mentorship for Career & Personal...",
+        "title": "Get Personalized Mentorship for Career & Personal Growth Receive guidance from RCI-certified experts to align your career path with your strengths and goals.",
         "status": "Active",
         "position": "8"
       },
       {
         "type": "objective",
         "image": "",
-        "title": "Create Meaningful Social Impact Be equipped to mak...",
+        "title": "Create Meaningful Social Impact Be equipped to make a real difference in people’s lives by helping them navigate emotional, psychological, and life challenges with confidence.",
         "status": "Active",
         "position": "9"
       }
@@ -9602,7 +11215,146 @@
       }
     ],
     "createdAt": "2026-10-12T09:25:21.302Z",
-    "updatedAt": "2026-10-12T10:56:03.579Z"
+    "updatedAt": "2026-10-12T10:56:03.579Z",
+    "scholarship": {
+      "title": "Get Upto 30% Scholarship",
+      "subtitle": "Avail up to a 30% scholarship and receive exclusive additional benefits.",
+      "image": "https://prod-s3.counselindia.com/mastergalaxyimages/Untitled%20design-23_1734162900.png",
+      "points": [
+        {
+          "label": "Alumni Network of 12,500+ Members",
+          "desc": "Gain access to a vast network of over 12,500 alumni who can support and guide you in your professional ventures."
+        },
+        {
+          "label": "90+ Hiring Partners",
+          "desc": "Benefit from dedicated job assistance through our extensive network of over 90 hiring partners, ensuring you have the best opportunities in the industry."
+        },
+        {
+          "label": "Exclusive Membership",
+          "desc": "Enroll now and enjoy a complimentary membership, providing access to valuable resources and opportunities."
+        },
+        {
+          "label": "Personalized Mentoring Sessions",
+          "desc": "Receive multiple one-on-one mentoring sessions with industry professionals throughout the course, helping you navigate your career path."
+        },
+        {
+          "label": "Workshops, Events, and Bootcamps",
+          "desc": "Get free access to a wide range of workshops, events, bootcamps, and networking meetings, designed to enhance your skills and expand your professional network."
+        }
+      ]
+    },
+    "faculty": [
+      {
+        "name": "Sweta A. Gorania",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/7564953381703873617.jpg"
+      },
+      {
+        "name": "VARNICA KOTNALA",
+        "title": "Clinical Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/16451453501691141457.jpg"
+      },
+      {
+        "name": "Shreosi Mondal",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-08-21 at 6.49.35 PM_1792838764.png"
+      },
+      {
+        "name": "Snigdha Maitra",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-09 at 2.49.39 PM_1792841807.png"
+      },
+      {
+        "name": "Bobby Thakur",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-26 at 7.27.59 PM_1793023273.png"
+      },
+      {
+        "name": "Nazima Sayyed",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/2906292291693329244.jpg"
+      }
+    ],
+    "referEarn": {
+      "title": "Refer someone and Earn upto INR 12,000 Cashback/Vouchers, on every successful enrollment",
+      "subtitle": "Your friend also gets an instant scholarship!",
+      "buttonText": "Start Referring",
+      "buttonLink": "/refer-and-earn?course_id=8"
+    },
+    "reviews": [
+      {
+        "quote": "I have learned a lot from their course. Yet to be incorporated/utilized in my career. But I am very sure that these sessions will definitely come in handy in enhancing my career. It was really a great experience and as a mental health professional learning new concepts and working practically on them is always the best.",
+        "name": "Suriyaa M",
+        "city": "Kochi",
+        "image": "https://prod-s3.counselindia.com/success_stories/suriyaa.jpg"
+      },
+      {
+        "quote": "The actual meaning of work-life balance can be seen here , they provide the best psychological courses to make this world a better place of understanding people. The pandemic had created a lot of struggle in all age groups and it was It was the right moment to join the course and get well aware of the aspects and support your friends and peer to grow and handle difficult situation.",
+        "name": "Shubham Rai",
+        "city": "Patna",
+        "image": "https://prod-s3.counselindia.com/success_stories/shubham.jpg"
+      },
+      {
+        "quote": "Counselling psychology is one such course that requires more of practical knowledge. Inspite of COVID situation,the team managed well through online platform , coming from a psychology background got my basics even more stronger from this experience.",
+        "name": "Vishal Yadav",
+        "city": "Ranchi",
+        "image": "https://prod-s3.counselindia.com/success_stories/vishall.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is a Practical and activity based session?",
+        "answer": [
+          "a) You will love each and every class as all sessions are practically conducted and participation in psychology activities is very easy and effective.",
+          "b) You will get practical exposure on how to deal with real life clients and not just cover the theory part.",
+          "c) Online training sessions will also help you to understand how to take online sessions as a counsellor across the globe and not just limit your client base in your area which is a big challenge for offline mode of training."
+        ]
+      },
+      {
+        "question": "Is it mandatory to complete the Psychology Foundation Course, and what are the details?",
+        "answer": [
+          "Yes, completing the Psychology Foundation Course is mandatory and complimentary for all enrolled learners. This foundational course must be completed within 3 months to qualify for the final certificate. It is designed to strengthen your basics in psychology, ensuring you have a solid understanding to excel in advanced modules of the program."
+        ]
+      },
+      {
+        "question": "What is Marketing and branding support?",
+        "answer": [
+          "a) Thousands of people get to know about you with the help of marketing sessions.",
+          "b) You reach to needy people by learning Marketing tactics.",
+          "c) You can never get clients till the time you master the skills of marketing and self branding"
+        ]
+      },
+      {
+        "question": "What kind of Study Material I will get?",
+        "answer": [
+          "a) You can read notes over a soft copy at your comfort which is accessible on your phone, laptop or desktop.",
+          "b) You will also receive Hard copies of the study material at your doorstep after the completion of the course for lifetime reference and support."
+        ]
+      },
+      {
+        "question": "What is Western style of learning?",
+        "answer": [
+          "a) You take one class every week and start applying it for the rest of your week days.",
+          "b) Free yourself from the burden of being disturbed in your working schedule."
+        ]
+      }
+    ],
+    "learnersWorkAt": [
+      "https://www.counselindia.com/assets/images/partners-logo/partner1.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner2.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner3.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner4.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner5.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner6.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner7.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner8.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner9.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner10.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner11.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner12.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner13.jpg"
+    ],
+    "enrolment": "45"
   },
   {
     "id": "cmv51qr600004yl92qmt05btt",
@@ -9683,7 +11435,7 @@
       }
     ],
     "paymentLink": "https://rzp.io/rzp/X5Q7xhF",
-    "nextBatchDate": "2026-09-26",
+    "nextBatchDate": "2026-10-31",
     "position": 3,
     "category": "Entrepreneurship Programs",
     "mainCategory": "CI Programs",
@@ -9698,42 +11450,42 @@
       {
         "type": "key_features",
         "image": "",
-        "title": "Triple Certification: Our program offers a unique...",
+        "title": "Triple Certification: Our program offers a unique dual certification, granting you credentials from Counsel India.",
         "status": "Active",
         "position": "1"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "70% Skill-Driven: The curriculum is designed to eq...",
+        "title": "70% Skill-Driven: The curriculum is designed to equip you with practical skills. 70% of the curriculum is dedicated to hands-on training and real-world applications. This ensures that you are prepared to handle real-life counselling cases and entrepreneurial challenges.",
         "status": "Active",
         "position": "2"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Entrepreneurial Skills in Counselling: Build a bus...",
+        "title": "Entrepreneurial Skills in Counselling: Build a business acumen through project work and practical training. Our program integrates the latest research and best practices to ensure you are prepared for the evolving needs of the market.",
         "status": "Active",
         "position": "3"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Cohort Based Learning with Project Work: Engage in...",
+        "title": "Cohort Based Learning with Project Work: Engage in projects, focusing on entrepreneurial activities such as business idea development, case studies, workshops and capstone projects.",
         "status": "Active",
         "position": "4"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Marketing, Branding & Mentorship: Get mentoring se...",
+        "title": "Marketing, Branding & Mentorship: Get mentoring sessions throughout the program. These sessions provide a personalized career roadmap and mentorship from experienced professionals. Also learn how to market your counselling services and build a strong personal brand.",
         "status": "Active",
         "position": "5"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Community Building: Participate in community-build...",
+        "title": "Community Building: Participate in community-building activities including podcasts, guest meetings, workshops, alumni meet, and doubt-clearing sessions. These activities engage you in an interactive learning environment and enhance your professional network.",
         "status": "Active",
         "position": "6"
       }
@@ -9742,7 +11494,7 @@
       {
         "type": "objective",
         "image": "",
-        "title": "Entrepreneurial Training with Experiential Learnin...",
+        "title": "Entrepreneurial Training with Experiential Learning",
         "status": "Active",
         "position": "1"
       },
@@ -10829,7 +12581,182 @@
       }
     ],
     "createdAt": "2026-10-12T09:25:21.288Z",
-    "updatedAt": "2026-10-12T10:56:03.557Z"
+    "updatedAt": "2026-10-12T10:56:03.557Z",
+    "scholarship": {
+      "title": "Get Upto 30% Scholarship",
+      "subtitle": "Avail up to a 30% scholarship and receive exclusive additional benefits.",
+      "image": "https://prod-s3.counselindia.com/mastergalaxyimages/Untitled%20design-23_1734162900.png",
+      "points": [
+        {
+          "label": "Alumni Network of 12,500+ Members",
+          "desc": "Gain access to a vast network of over 12,500 alumni who can support and guide you in your professional ventures."
+        },
+        {
+          "label": "90+ Hiring Partners",
+          "desc": "Benefit from dedicated job assistance through our extensive network of over 90 hiring partners, ensuring you have the best opportunities in the industry."
+        },
+        {
+          "label": "Exclusive Membership",
+          "desc": "Enroll now and enjoy a complimentary membership, providing access to valuable resources and opportunities."
+        },
+        {
+          "label": "Personalized Mentoring Sessions",
+          "desc": "Receive multiple one-on-one mentoring sessions with industry professionals throughout the course, helping you navigate your career path."
+        },
+        {
+          "label": "Workshops, Events, and Bootcamps",
+          "desc": "Get free access to a wide range of workshops, events, bootcamps, and networking meetings, designed to enhance your skills and expand your professional network."
+        }
+      ]
+    },
+    "faculty": [
+      {
+        "name": "Sweta A. Gorania",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/7564953381703873617.jpg"
+      },
+      {
+        "name": "VARNICA KOTNALA",
+        "title": "Clinical Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/16451453501691141457.jpg"
+      },
+      {
+        "name": "Shreosi Mondal",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-08-21 at 6.49.35 PM_1792838764.png"
+      },
+      {
+        "name": "Snigdha Maitra",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-09 at 2.49.39 PM_1792841807.png"
+      },
+      {
+        "name": "Bobby Thakur",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-26 at 7.27.59 PM_1793023273.png"
+      },
+      {
+        "name": "Nazima Sayyed",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/2906292291693329244.jpg"
+      }
+    ],
+    "referEarn": {
+      "title": "Refer someone and Earn upto INR 12,000 Cashback/Vouchers, on every successful enrollment",
+      "subtitle": "Your friend also gets an instant scholarship!",
+      "buttonText": "Start Referring",
+      "buttonLink": "/refer-and-earn?course_id=56"
+    },
+    "reviews": [
+      {
+        "quote": "Counsel India helped with my growth and progress. It enhanced my knowledge and also it was helpful along with my Post Graduation. I was been cherished because of the knowledge i had through the course.",
+        "name": "Shivani Kumari",
+        "city": "Delhi,India",
+        "image": "https://prod-s3.counselindia.com/success_stories/shivani.jpg"
+      },
+      {
+        "quote": "The instructors were not just teachers; they were true mentors. Their deep passion for psychology was evident in every lecture, making complex theories and concepts accessible and engrossing, so I would highly recommend this course to everyone.",
+        "name": "Anushka Ghosh",
+        "city": "Noida",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_20221207_163301 - Anushka Ghosh (2)_1693906637.jpeg"
+      },
+      {
+        "quote": "I recently had the privilege of enrolling in this psychology Course that left me utterly impressed and profoundly enriched. This course was nothing short of exceptional, and I would like to share my glowing review to encourage others to embark on this enlightening journey.",
+        "name": "Muskan Maan",
+        "city": "delhi",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_1658507699678__01 - Muskan Maan (2)_1693906710.jpeg"
+      },
+      {
+        "quote": "I am a mental health practitioner working as counselling psychologist this course was helpful to develop my knowledge in such a good direction and by this I am doing very well in my professional practice. The trainers at Counsel India are very knowledgeable, professional and helpful. They shape the course according to the trainee.",
+        "name": "Shelly John",
+        "city": "South Africa",
+        "image": "https://prod-s3.counselindia.com/success_stories/shelly.jpg"
+      },
+      {
+        "quote": "When I join counsel india I was unknown to the most of things of psychology and segment wise I understand and step by step also to this situation and most of the time RCI illusion create by the surrounding people but counsel india solve my problem ,No need for this only knowledge and experience basis you can start this.",
+        "name": "Garry",
+        "city": "UAE",
+        "image": "https://prod-s3.counselindia.com/success_stories/garry.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the Counsellor Entrepreneurship Program (CLEP)?",
+        "answer": [
+          "CLEP is a training program designed to help individuals start and grow their own counselling practice. It covers everything from business basics to advanced counselling techniques."
+        ]
+      },
+      {
+        "question": "Is it mandatory to complete the Psychology Foundation Course, and what are the details?",
+        "answer": [
+          "Yes, completing the Psychology Foundation Course is mandatory and complimentary for all enrolled learners. This foundational course must be completed within 3 months to qualify for the final certificate. It is designed to strengthen your basics in psychology, ensuring you have a solid understanding to excel in advanced modules of the program."
+        ]
+      },
+      {
+        "question": "Who can join the CLEP?",
+        "answer": [
+          "Anyone interested in becoming a professional counsellor or starting their own counselling venture can join. You don’t need prior experience, but a passion for helping others is essential."
+        ]
+      },
+      {
+        "question": "What will I learn in CLEP?",
+        "answer": [
+          "You’ll learn how to set up your own practice, understand business strategies, develop counselling skills, and effectively market your services."
+        ]
+      },
+      {
+        "question": "How long is the program?",
+        "answer": [
+          "The program typically lasts 12 months, with flexible learning modules that you can complete at your own pace."
+        ]
+      },
+      {
+        "question": "Do I need any special qualifications to enroll?",
+        "answer": [
+          "No special qualifications are required to enroll, but having a background in psychology or counselling can be helpful. The program is designed for both beginners and those with some experience."
+        ]
+      },
+      {
+        "question": "What kind of support will I receive during the program?",
+        "answer": [
+          "You’ll receive ongoing support from experienced industry leaders, access to a network of peers, and resources to help you succeed in both counselling and business aspects."
+        ]
+      },
+      {
+        "question": "Will I get a certificate after completing the program?",
+        "answer": [
+          "Yes, upon successful completion, you’ll receive a certificate that recognizes your achievement and readiness to start your counselling practice."
+        ]
+      },
+      {
+        "question": "What are the benefits of joining CLEP?",
+        "answer": [
+          "Joining CLEP provides you with the skills and knowledge to start your own practice, develop effective counselling strategies, and connect with a supportive community of professionals."
+        ]
+      },
+      {
+        "question": "How do I apply for the CLEP?",
+        "answer": [
+          "You can apply by visiting our website link, filling out the application form, and submitting any required documents. Our academic counsellor will get in touch with you to guide you through the next steps."
+        ]
+      }
+    ],
+    "learnersWorkAt": [
+      "https://www.counselindia.com/assets/images/partners-logo/partner1.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner2.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner3.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner4.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner5.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner6.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner7.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner8.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner9.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner10.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner11.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner12.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner13.jpg"
+    ],
+    "enrolment": "12"
   },
   {
     "id": "cmv51qr89000yyl92eqm26fsi",
@@ -11125,7 +13052,7 @@
       }
     ],
     "paymentLink": "https://rzp.io/rzp/X5Q7xhF",
-    "nextBatchDate": "2026-09-26",
+    "nextBatchDate": "2026-10-26",
     "position": 3,
     "category": "PG Diploma Programs",
     "mainCategory": "CI Programs",
@@ -11238,7 +13165,166 @@
       }
     ],
     "createdAt": "2026-10-12T09:25:21.296Z",
-    "updatedAt": "2026-10-12T10:56:03.570Z"
+    "updatedAt": "2026-10-12T10:56:03.570Z",
+    "scholarship": {
+      "title": "Get Upto 30% Scholarship",
+      "subtitle": "Avail up to a 30% scholarship and receive exclusive additional benefits.",
+      "image": "https://prod-s3.counselindia.com/mastergalaxyimages/Untitled%20design-23_1734162900.png",
+      "points": [
+        {
+          "label": "Alumni Network of 12,500+ Members",
+          "desc": "Gain access to a vast network of over 12,500 alumni who can support and guide you in your professional ventures."
+        },
+        {
+          "label": "90+ Hiring Partners",
+          "desc": "Benefit from dedicated job assistance through our extensive network of over 90 hiring partners, ensuring you have the best opportunities in the industry."
+        },
+        {
+          "label": "Exclusive Membership",
+          "desc": "Enroll now and enjoy a complimentary membership, providing access to valuable resources and opportunities."
+        },
+        {
+          "label": "Personalized Mentoring Sessions",
+          "desc": "Receive multiple one-on-one mentoring sessions with industry professionals throughout the course, helping you navigate your career path."
+        },
+        {
+          "label": "Workshops, Events, and Bootcamps",
+          "desc": "Get free access to a wide range of workshops, events, bootcamps, and networking meetings, designed to enhance your skills and expand your professional network."
+        }
+      ]
+    },
+    "faculty": [
+      {
+        "name": "Sweta A. Gorania",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/7564953381703873617.jpg"
+      },
+      {
+        "name": "VARNICA KOTNALA",
+        "title": "Clinical Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/16451453501691141457.jpg"
+      },
+      {
+        "name": "Shreosi Mondal",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-08-21 at 6.49.35 PM_1792838764.png"
+      },
+      {
+        "name": "Snigdha Maitra",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-09 at 2.49.39 PM_1792841807.png"
+      },
+      {
+        "name": "Bobby Thakur",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-26 at 7.27.59 PM_1793023273.png"
+      },
+      {
+        "name": "Nazima Sayyed",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/2906292291693329244.jpg"
+      }
+    ],
+    "referEarn": {
+      "title": "Refer someone and Earn upto INR 12,000 Cashback/Vouchers, on every successful enrollment",
+      "subtitle": "Your friend also gets an instant scholarship!",
+      "buttonText": "Start Referring",
+      "buttonLink": "/refer-and-earn?course_id=58"
+    },
+    "reviews": [
+      {
+        "quote": "Counsel India helped with my growth and progress. It enhanced my knowledge and also it was helpful along with my Post Graduation. I was been cherished because of the knowledge i had through the course.",
+        "name": "Shivani Kumari",
+        "city": "Delhi,India",
+        "image": "https://prod-s3.counselindia.com/success_stories/shivani.jpg"
+      },
+      {
+        "quote": "The instructors were not just teachers; they were true mentors. Their deep passion for psychology was evident in every lecture, making complex theories and concepts accessible and engrossing, so I would highly recommend this course to everyone.",
+        "name": "Anushka Ghosh",
+        "city": "Noida",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_20221207_163301 - Anushka Ghosh (2)_1693906637.jpeg"
+      },
+      {
+        "quote": "I recently had the privilege of enrolling in this psychology Course that left me utterly impressed and profoundly enriched. This course was nothing short of exceptional, and I would like to share my glowing review to encourage others to embark on this enlightening journey.",
+        "name": "Muskan Maan",
+        "city": "delhi",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_1658507699678__01 - Muskan Maan (2)_1693906710.jpeg"
+      },
+      {
+        "quote": "Amazing Session. To the point Conversation, all questions answered with real life examples and beautifully conveyed. Personally, learned quite a lot in just few sessions of the Course. Feeling not only satisfied with the course overall but also, somewhat wise mentally, emotionally and spiritually.",
+        "name": "Balwan Singh",
+        "city": "Gurgaon",
+        "image": "https://prod-s3.counselindia.com/success_stories/image_passport size photo_1693906790.jpeg"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is a Practical and activity based session?",
+        "answer": [
+          "a) You will love each and every class as all sessions are practically conducted and participation in psychology activities is very easy and effective.",
+          "b) You will get practical exposure on how to deal with real life clients and not just cover the theory part.",
+          "c) Online training sessions will also help you to understand how to take online sessions as a counsellor across the globe and not just limit your client base in your area which is a big challenge for offline mode of training."
+        ]
+      },
+      {
+        "question": "Who all can attend this Event?",
+        "answer": [
+          "BA/MA I/O Psychology Students,",
+          "Practicing psychologists,",
+          "Counsellors,",
+          "NLP Trainers,",
+          "Managers,",
+          "Leaders,",
+          "Entrepreneurs,",
+          "Research Scholars",
+          "Psychology Masters Students of I/O",
+          "Counselling Students",
+          "Management Professionals",
+          "Teachers/Principals"
+        ]
+      },
+      {
+        "question": "Who all can attend this Workshop?",
+        "answer": [
+          "BA/MA I/O Psychology Students,",
+          "Practicing psychologists,",
+          "NLP Trainers,",
+          "HR Professionals,",
+          "Managers,",
+          "Executives,",
+          "Leaders,",
+          "Entrepreneurs,",
+          "Research Scholars",
+          "Psychology Masters Students of I/O",
+          "Counselling Students",
+          "Management Professionals",
+          "Teachers/Principals"
+        ]
+      },
+      {
+        "question": "Who is this program designed for?",
+        "answer": [
+          "This program is designed for a variety of individuals, including recent psychology graduates,",
+          "HR professionals, managers, and anyone interested in pursuing a career related to improving workplace behavior and performance."
+        ]
+      }
+    ],
+    "learnersWorkAt": [
+      "https://www.counselindia.com/assets/images/partners-logo/partner1.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner2.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner3.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner4.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner5.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner6.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner7.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner8.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner9.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner10.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner11.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner12.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner13.jpg"
+    ],
+    "enrolment": "12"
   },
   {
     "id": "cmv51qr7i000myl92suy1kq7n",
@@ -11507,7 +13593,7 @@
       }
     ],
     "paymentLink": "https://rzp.io/rzp/X5Q7xhF",
-    "nextBatchDate": "2026-09-26",
+    "nextBatchDate": "2026-10-31",
     "position": 4,
     "category": "Certification Programs",
     "mainCategory": "IPA",
@@ -11522,21 +13608,21 @@
       {
         "type": "key_features",
         "image": "",
-        "title": "15 core therapy sessions with a comprehensive cour...",
+        "title": "15 core therapy sessions with a comprehensive course roadmap and milestones.",
         "status": "Active",
         "position": "1"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Key therapy skills and learning objectives defined...",
+        "title": "Key therapy skills and learning objectives defined.",
         "status": "Active",
         "position": "2"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "All sessions to be conducted live online by RCI ce...",
+        "title": "All sessions to be conducted live online by RCI certified trainers and industry experts.",
         "status": "Active",
         "position": "3"
       },
@@ -11571,21 +13657,21 @@
       {
         "type": "key_features",
         "image": "",
-        "title": "Support to start your own practice or business set...",
+        "title": "Support to start your own practice or business setup",
         "status": "Active",
         "position": "8"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "4 Core Modules + Practical Assignments, Assessment...",
+        "title": "4 Core Modules + Practical Assignments, Assessments, Role Plays and Case Studies for each module.",
         "status": "Active",
         "position": "9"
       },
       {
         "type": "key_features",
         "image": "",
-        "title": "Attendance will be recorded at each session. Stude...",
+        "title": "Attendance will be recorded at each session. Students must meet the 75% threshold to qualify for the full 10 marks.",
         "status": "Active",
         "position": "10"
       }
@@ -11594,28 +13680,28 @@
       {
         "type": "objective",
         "image": "",
-        "title": "Gain a comprehensive understanding of various ther...",
+        "title": "Gain a comprehensive understanding of various therapeutic techniques through hands-on experience.",
         "status": "Active",
         "position": "1"
       },
       {
         "type": "objective",
         "image": "",
-        "title": "Exposure to more career opportunities as Counsello...",
+        "title": "Exposure to more career opportunities as Counsellor",
         "status": "Active",
         "position": "2"
       },
       {
         "type": "objective",
         "image": "",
-        "title": "Upskill as a counsellor with multiple therapy skil...",
+        "title": "Upskill as a counsellor with multiple therapy skills",
         "status": "Active",
         "position": "3"
       },
       {
         "type": "objective",
         "image": "",
-        "title": "Participate in instructor-led training sessions fo...",
+        "title": "Participate in instructor-led training sessions for expert guidance and knowledge.",
         "status": "Active",
         "position": "4"
       }
@@ -11919,7 +14005,158 @@
       }
     ],
     "createdAt": "2026-10-12T09:25:21.318Z",
-    "updatedAt": "2026-10-12T10:56:03.598Z"
+    "updatedAt": "2026-10-12T10:56:03.598Z",
+    "scholarship": {
+      "title": "Get Upto 30% Scholarship",
+      "subtitle": "Avail up to a 30% scholarship and receive exclusive additional benefits.",
+      "image": "https://prod-s3.counselindia.com/mastergalaxyimages/Untitled%20design-23_1734162900.png",
+      "points": [
+        {
+          "label": "Alumni Network of 12,500+ Members",
+          "desc": "Gain access to a vast network of over 12,500 alumni who can support and guide you in your professional ventures."
+        },
+        {
+          "label": "90+ Hiring Partners",
+          "desc": "Benefit from dedicated job assistance through our extensive network of over 90 hiring partners, ensuring you have the best opportunities in the industry."
+        },
+        {
+          "label": "Exclusive Membership",
+          "desc": "Enroll now and enjoy a complimentary membership, providing access to valuable resources and opportunities."
+        },
+        {
+          "label": "Personalized Mentoring Sessions",
+          "desc": "Receive multiple one-on-one mentoring sessions with industry professionals throughout the course, helping you navigate your career path."
+        },
+        {
+          "label": "Workshops, Events, and Bootcamps",
+          "desc": "Get free access to a wide range of workshops, events, bootcamps, and networking meetings, designed to enhance your skills and expand your professional network."
+        }
+      ]
+    },
+    "faculty": [
+      {
+        "name": "Sweta A. Gorania",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/7564953381703873617.jpg"
+      },
+      {
+        "name": "VARNICA KOTNALA",
+        "title": "Clinical Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/16451453501691141457.jpg"
+      },
+      {
+        "name": "Shreosi Mondal",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-08-21 at 6.49.35 PM_1792838764.png"
+      },
+      {
+        "name": "Snigdha Maitra",
+        "title": "Counsellor",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-09 at 2.49.39 PM_1792841807.png"
+      },
+      {
+        "name": "Bobby Thakur",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/Screenshot 2026-10-26 at 7.27.59 PM_1793023273.png"
+      },
+      {
+        "name": "Nazima Sayyed",
+        "title": "Psychologist",
+        "image": "https://prod-s3.counselindia.com/counsellor/2906292291693329244.jpg"
+      }
+    ],
+    "referEarn": {
+      "title": "Refer someone and Earn upto INR 12,000 Cashback/Vouchers, on every successful enrollment",
+      "subtitle": "Your friend also gets an instant scholarship!",
+      "buttonText": "Start Referring",
+      "buttonLink": "/refer-and-earn?course_id=11"
+    },
+    "reviews": [
+      {
+        "quote": "Counsel India is a good organization and they helped us in every part of life. They helped me to remove my confusion about the counselling profession because I was misguided about this field. The course they offer is really helpful and inspiring.",
+        "name": "Suhani Batra",
+        "city": "Noida",
+        "image": "https://prod-s3.counselindia.com/success_stories/suhani-batra.jpg"
+      },
+      {
+        "quote": "Understanding background of the child psychology was an excellent experience, Treating children with love and care.Accepting children as they are. Providing an atmosphere suitable to them is something that I learnt from this course.",
+        "name": "Kritika Raut",
+        "city": "Bhopal",
+        "image": "https://prod-s3.counselindia.com/success_stories/kritika-raut.jpg"
+      },
+      {
+        "quote": "I am a mental health practitioner working as a counselling psychologist this course has helpful develop my knowledge in such a good direction and by this, I am doing very well in my professional practice. The trainers at Counsel India are very knowledgeable, professional, and helpful. They shape the course according to the trainee.",
+        "name": "Dr. Hiteshi",
+        "city": "Gwalior",
+        "image": "https://prod-s3.counselindia.com/success_stories/dr-hiteshi.jpg"
+      },
+      {
+        "quote": "I have learned a lot from their course. Yet to be incorporated/utilized in my career. But I am very sure that these sessions will definitely come in handy in enhancing my career.",
+        "name": "Shruti K",
+        "city": "Pune",
+        "image": "https://prod-s3.counselindia.com/success_stories/shruti-k.jpg"
+      },
+      {
+        "quote": "I took up Therapy Masters Course and learnt so many therapies. It was interesting to interact with a new bunch of people from various backgrounds and the trainers explained it well. Thank you Counsel India.",
+        "name": "Archana Raghav",
+        "city": "Madurai",
+        "image": "https://prod-s3.counselindia.com/success_stories/archana-raghav.jpg"
+      },
+      {
+        "quote": "The therapy master class was good. It gave a decent overview of each therapy. Practical exposure was also very useful.",
+        "name": "Puneet Singh",
+        "city": "Delhi",
+        "image": "https://prod-s3.counselindia.com/success_stories/puneet-singh.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the duration of the Therapy Master Course?",
+        "answer": [
+          "The Therapy Master Course typically lasts for 6 months, depending on the pace of learning and course format."
+        ]
+      },
+      {
+        "question": "Is it mandatory to complete the Psychology Foundation Course, and what are the details?",
+        "answer": [
+          "Yes, completing the Psychology Foundation Course is mandatory and complimentary for all enrolled learners. This foundational course must be completed within 3 months to qualify for the final certificate. It is designed to strengthen your basics in psychology, ensuring you have a solid understanding to excel in advanced modules of the program."
+        ]
+      },
+      {
+        "question": "Will I receive a certification upon completion?",
+        "answer": [
+          "Yes, absolutely! Upon the successful completion of our enriching bootcamp, each attendee will be presented with a prestigious certification of completion. This certificate serves as an acknowledgment of your dedicated participation and the mastery you've achieved in honing your counselling skills throughout the session."
+        ]
+      },
+      {
+        "question": "Is the course suitable for beginners in psychology or therapy?",
+        "answer": [
+          "Absolutely. The Therapy Master Course is designed for both beginners and professionals, providing foundational and advanced knowledge in therapy practices."
+        ]
+      },
+      {
+        "question": "What practical experience will I gain during the course?",
+        "answer": [
+          "The course includes hands-on training, case studies, and supervised practice sessions to ensure you are well-prepared for real-world therapy settings."
+        ]
+      }
+    ],
+    "learnersWorkAt": [
+      "https://www.counselindia.com/assets/images/partners-logo/partner1.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner2.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner3.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner4.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner5.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner6.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner7.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner8.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner9.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner10.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner11.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner12.jpg",
+      "https://www.counselindia.com/assets/images/partners-logo/partner13.jpg"
+    ],
+    "enrolment": "25"
   },
   {
     "id": "cmv51qr6w000eyl92ojxmj2zi",

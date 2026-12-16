@@ -169,6 +169,12 @@ async function seedCourses(prismaInstance) {
         learnData: c.learnData || c.learnItems || [],
         credentialData: c.credentialData || c.credentialItems || [],
         curriculumData: c.curriculumData || c.curriculumItems || [],
+        scholarship: c.scholarship || undefined,
+        faculty: c.faculty || undefined,
+        referEarn: c.referEarn || undefined,
+        reviews: c.reviews || undefined,
+        faqs: c.faqs || undefined,
+        learnersWorkAt: c.learnersWorkAt || undefined,
       },
     });
   }

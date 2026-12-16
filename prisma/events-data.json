@@ -1411,10 +1411,10 @@
     "banner": "/events/counselor-se-charcha-1675833891.jpg",
     "date": "19th Feb 2023",
     "time": "11:00 am - 1:30 pm",
-    "type": "Online",
+    "type": "Offline",
     "address": "C-106, Sector 2, Noida (UP)",
-    "price": 0,
-    "seats": null,
+    "price": 249,
+    "seats": "50",
     "paymentLink": null,
     "about": [
       "Its said that “Your NETWORK is your NETWORTH”, Counsel India is coming up with our first event as Counsellors sey Charcha where you will get multiple benefits to connect with other like minded Counsellors.",
@@ -1437,14 +1437,19 @@
     "keyFeatures": null,
     "speakers": [
       {
-        "name": "Dr. Dipender Chauhan",
+        "name": "Deepender Chauhan",
         "designation": "",
-        "image": "/events/e9aqvvr2cv.jpg"
+        "image": "https://www.counselindia.com/assets/images/speaker/deepender.jpg"
+      },
+      {
+        "name": "Shivam Dixit",
+        "designation": "",
+        "image": "https://www.counselindia.com/assets/images/speaker/shivam.jpg"
       },
       {
         "name": "Bobby",
         "designation": "",
-        "image": "/events/3irs8nk3zz.jpg"
+        "image": "https://www.counselindia.com/assets/images/speaker/bobby.jpg"
       }
     ],
     "faqs": [
