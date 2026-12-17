@@ -10,7 +10,9 @@ import { MEDIA_BASE_URL, MEDIA_UPLOAD_PREFIX, isLocalMediaUrl } from "@/lib/medi
  *   NEXT_PUBLIC_MEDIA_BASE_URL=https://prod-s3.counselindia.com  (also used in the browser)
  *
  * Files land in  <MEDIA_ROOT>/uploads/<folder>/<yyyy>/<mm>/<uuid>-<name>.<ext>
- * When MEDIA_ROOT is not set, /api/upload keeps using Cloudinary (local dev).
+ * This is the only upload target: when MEDIA_ROOT is not set, /api/upload refuses uploads.
+ * Local dev: MEDIA_ROOT=./public and NEXT_PUBLIC_MEDIA_BASE_URL=http://localhost:3001
+ * (Next serves public/uploads/… itself).
  */
 const MEDIA_ROOT = process.env.MEDIA_ROOT ? path.resolve(process.env.MEDIA_ROOT) : "";
 const UPLOAD_ROOT = MEDIA_ROOT ? path.join(MEDIA_ROOT, MEDIA_UPLOAD_PREFIX) : "";
@@ -82,7 +84,7 @@ export async function saveUploadedFile(file: File, folder: string): Promise<Save
     MEDIA_UPLOAD_PREFIX,
     safeFolder(folder),
     String(now.getFullYear()),
-    String(now.getMonth() + 1).padStart(2, "0"),
+    String(now.getMonth() + 1).padStart(2, "0")
   );
   const base = slugify(path.basename(originalName, path.extname(originalName)), "file");
   const fileName = `${randomUUID().slice(0, 8)}-${base}.${ext}`;

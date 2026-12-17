@@ -22,6 +22,9 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
+# locally uploaded media (dev)
+/public/uploads/
+
 # local env files
 .env*.local
 .env

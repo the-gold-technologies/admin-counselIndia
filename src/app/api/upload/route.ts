@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { cloudinary, deleteCloudinaryFileByUrl } from "@/lib/cloudinary";
+import { deleteCloudinaryFileByUrl } from "@/lib/cloudinary";
 import { isManagedMediaUrl } from "@/lib/mediaUrl";
 import { isLocalStorageEnabled, saveUploadedFile } from "@/lib/mediaStorage";
 
@@ -14,27 +14,19 @@ export async function POST(request: Request) {
       return NextResponse.json({ success: false, error: "No file uploaded" }, { status: 400 });
     }
 
-    let url: string;
-    let publicId: string;
-
-    if (isLocalStorageEnabled()) {
-      // Production: store on our own media server (prod-s3.counselindia.com)
-      const saved = await saveUploadedFile(file, folder);
-      url = saved.url;
-      publicId = saved.publicId;
-    } else {
-      // Local development fallback: Cloudinary
-      const buffer = Buffer.from(await file.arrayBuffer());
-      const result = await new Promise<any>((resolve, reject) => {
-        const uploadStream = cloudinary.uploader.upload_stream(
-          { folder, resource_type: "auto" },
-          (error, result) => (error ? reject(error) : resolve(result))
-        );
-        uploadStream.end(buffer);
-      });
-      url = result.secure_url;
-      publicId = result.public_id;
+    // All uploads (images, PDFs, videos) are stored on our own server, never on Cloudinary.
+    if (!isLocalStorageEnabled()) {
+      console.error("[Upload API] MEDIA_ROOT / NEXT_PUBLIC_MEDIA_BASE_URL are not set");
+      return NextResponse.json(
+        {
+          success: false,
+          error: "File storage is not configured (set MEDIA_ROOT and NEXT_PUBLIC_MEDIA_BASE_URL)",
+        },
+        { status: 500 }
+      );
     }
+
+    const { url, publicId } = await saveUploadedFile(file, folder);
 
     // Only remove the file being replaced once the new one is safely stored, so a failed
     // upload never leaves the form pointing at a deleted file.
