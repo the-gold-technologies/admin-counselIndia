@@ -41,7 +41,8 @@ interface UploadLeadCsvModalProps {
   onClose: () => void;
   defaultCategory: string;
   accentColor?: string;
-  onSuccess: () => void;
+  /** Called with the lead list the rows were uploaded into */
+  onSuccess: (category: string) => void;
 }
 
 export default function UploadLeadCsvModal({
@@ -156,7 +157,7 @@ export default function UploadLeadCsvModal({
           message: data.message || `Successfully imported ${data.count} leads!`,
           count: data.count,
         });
-        onSuccess();
+        onSuccess(selectedCategory);
       } else {
         setUploadResult({
           success: false,

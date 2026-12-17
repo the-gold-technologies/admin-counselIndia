@@ -17,7 +17,20 @@ import {
   Newspaper,
 } from "lucide-react";
 import { useAdminAccess } from "@/hooks/useAdminAccess";
+import { useLeadNotifications } from "@/hooks/useLeadNotifications";
+import { LEAD_FEED_BY_KEY } from "@/lib/leadFeeds";
 import { useRouter } from "next/navigation";
+
+function timeAgo(iso: string) {
+  const s = Math.max(0, Math.floor((Date.now() - new Date(iso).getTime()) / 1000));
+  if (s < 60) return "just now";
+  const m = Math.floor(s / 60);
+  if (m < 60) return `${m}m ago`;
+  const h = Math.floor(m / 60);
+  if (h < 24) return `${h}h ago`;
+  const d = Math.floor(h / 24);
+  return d < 30 ? `${d}d ago` : new Date(iso).toLocaleDateString();
+}
 
 interface SearchItem {
   title: string;
@@ -110,20 +123,18 @@ const STATIC_SEARCH_ITEMS: SearchItem[] = [
 interface AdminHeaderProps {
   onRefresh?: () => void;
   userName?: string;
-  notificationsCount?: number;
 }
 
-export function AdminHeader({
-  onRefresh,
-  userName = "Superadmin",
-  notificationsCount = 0,
-}: AdminHeaderProps) {
+export function AdminHeader({ onRefresh, userName = "Superadmin" }: AdminHeaderProps) {
   const router = useRouter();
   const [searchQuery, setSearchQuery] = useState("");
   const [results, setResults] = useState<SearchItem[]>([]);
   const [isOpen, setIsOpen] = useState(false);
   const searchRef = useRef<HTMLDivElement>(null);
   const { access, canOpen } = useAdminAccess();
+  const { total, counts, recent, markAllSeen, refresh } = useLeadNotifications();
+  const [bellOpen, setBellOpen] = useState(false);
+  const bellRef = useRef<HTMLDivElement>(null);
 
   const userInitials = (userName || "Admin")
     .split(" ")
@@ -153,6 +164,9 @@ export function AdminHeader({
       if (searchRef.current && !searchRef.current.contains(event.target as Node)) {
         setIsOpen(false);
       }
+      if (bellRef.current && !bellRef.current.contains(event.target as Node)) {
+        setBellOpen(false);
+      }
     }
     document.addEventListener("mousedown", handleClickOutside);
     return () => document.removeEventListener("mousedown", handleClickOutside);
@@ -177,14 +191,100 @@ export function AdminHeader({
             </button>
           )}
 
-          <div className="relative">
-            <div className="p-2.5 rounded-full bg-white border border-gray-100 text-gray-600 hover:bg-gray-50 shadow-sm cursor-pointer">
+          <div className="relative" ref={bellRef}>
+            <button
+              type="button"
+              title="New leads"
+              onClick={() => {
+                if (!bellOpen) refresh();
+                setBellOpen((o) => !o);
+              }}
+              className="p-2.5 rounded-full bg-white border border-gray-100 text-gray-600 hover:bg-gray-50 shadow-sm cursor-pointer"
+            >
               <Bell className="w-4 h-4" />
-            </div>
-            {notificationsCount > 0 && (
-              <span className="absolute -top-1 -right-1 bg-rose-500 text-white font-bold text-[9px] px-1.5 py-0.2 rounded-full border border-white">
-                {notificationsCount > 99 ? "99+" : notificationsCount}
+            </button>
+            {total > 0 && (
+              <span className="absolute -top-1 -right-1 bg-rose-500 text-white font-bold text-[9px] px-1.5 py-0.2 rounded-full border border-white pointer-events-none">
+                {total > 99 ? "99+" : total}
               </span>
+            )}
+
+            {bellOpen && (
+              <div className="absolute right-0 mt-2 w-[360px] bg-white rounded-3xl shadow-xl ring-1 ring-black/5 overflow-hidden z-50">
+                <div className="flex items-center justify-between px-5 py-3.5 border-b border-gray-100">
+                  <div>
+                    <p className="text-sm font-bold text-[#0B0F29]">New leads</p>
+                    <p className="text-[11px] text-gray-400 font-medium">
+                      {total ? `${total} you haven't seen yet` : "You're all caught up"}
+                    </p>
+                  </div>
+                  {total > 0 && (
+                    <button
+                      type="button"
+                      onClick={markAllSeen}
+                      className="text-[11px] font-bold text-[#09A64A] hover:underline cursor-pointer"
+                    >
+                      Mark all as seen
+                    </button>
+                  )}
+                </div>
+
+                <div className="max-h-[360px] overflow-y-auto py-1">
+                  {recent.length === 0 ? (
+                    <div className="px-5 py-8 text-center text-xs text-gray-400 font-medium">
+                      New leads from the website will show up here.
+                    </div>
+                  ) : (
+                    recent.map((n) => (
+                      <button
+                        key={`${n.feed}-${n.id}`}
+                        type="button"
+                        onClick={() => {
+                          setBellOpen(false);
+                          router.push(n.href);
+                        }}
+                        className="w-full text-left px-5 py-2.5 hover:bg-gray-50 flex items-start gap-3 cursor-pointer"
+                      >
+                        <span className="mt-1.5 h-2 w-2 rounded-full bg-[#09A64A] shrink-0" />
+                        <span className="min-w-0 flex-1">
+                          <span className="block text-[13px] font-bold text-[#0B0F29] truncate">
+                            {n.name}
+                          </span>
+                          <span className="block text-[11px] text-gray-500 font-medium truncate">
+                            {n.feedLabel}
+                            {n.detail ? ` · ${n.detail}` : ""}
+                          </span>
+                        </span>
+                        <span className="text-[10px] text-gray-400 font-semibold whitespace-nowrap mt-0.5">
+                          {timeAgo(n.createdAt)}
+                        </span>
+                      </button>
+                    ))
+                  )}
+                </div>
+
+                {total > recent.length && (
+                  <div className="border-t border-gray-100 px-5 py-3 flex flex-wrap gap-1.5">
+                    {Object.entries(counts).map(([feed, count]) => {
+                      const info = LEAD_FEED_BY_KEY.get(feed);
+                      if (!info) return null;
+                      return (
+                        <button
+                          key={feed}
+                          type="button"
+                          onClick={() => {
+                            setBellOpen(false);
+                            router.push(info.href);
+                          }}
+                          className="text-[11px] font-bold px-2.5 py-1 rounded-full bg-emerald-50 text-[#09A64A] hover:bg-emerald-100 cursor-pointer"
+                        >
+                          {info.label} · {count}
+                        </button>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
             )}
           </div>
 

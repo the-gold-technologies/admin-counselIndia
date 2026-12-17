@@ -328,8 +328,21 @@ model User {
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
+  leadSeen LeadSeen[]
+
   @@index([email])
   @@index([roleId])
+}
+
+// When each admin last opened each lead list (feed = InquiryLead.category, or "course-leads").
+// Leads created after seenAt count as unseen in the bell and the sidebar badges.
+model LeadSeen {
+  userId String
+  feed   String
+  seenAt DateTime @default(now())
+  user   User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, feed])
 }
 
 // Staff access role: a name + the admin sections it can open (see src/lib/permissions.ts).

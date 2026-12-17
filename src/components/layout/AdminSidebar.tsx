@@ -29,6 +29,24 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useAdminAccess } from "@/hooks/useAdminAccess";
+import { useLeadNotifications } from "@/hooks/useLeadNotifications";
+import { LEAD_FEEDS } from "@/lib/leadFeeds";
+
+const FEED_BY_HREF = new Map(LEAD_FEEDS.map((f) => [f.href, f.key]));
+
+function CountBadge({ count, muted }: { count: number; muted?: boolean }) {
+  if (!count) return null;
+  return (
+    <span
+      className={cn(
+        "ml-auto shrink-0 min-w-[20px] h-5 px-1.5 rounded-full text-[10px] font-bold flex items-center justify-center",
+        muted ? "bg-white text-[#09A64A]" : "bg-rose-500 text-white"
+      )}
+    >
+      {count > 99 ? "99+" : count}
+    </span>
+  );
+}
 
 interface SidebarItem {
   title: string;
@@ -220,6 +238,11 @@ export function AdminSidebar() {
   const router = useRouter();
 
   const { canOpen } = useAdminAccess();
+  const { counts } = useLeadNotifications();
+  const unseenFor = (href?: string) => {
+    const feed = href ? FEED_BY_HREF.get(href) : undefined;
+    return feed ? counts[feed] || 0 : 0;
+  };
   const [isLoggingOut, setIsLoggingOut] = useState(false);
 
   // Only show the sections this user's role allows (Super Admin sees everything)
@@ -352,6 +375,11 @@ export function AdminSidebar() {
                       />
                       <span>{item.title}</span>
                     </div>
+                    <span className="ml-auto mr-2 flex">
+                      <CountBadge
+                        count={item.sublinks.reduce((n, l) => n + unseenFor(l.href), 0)}
+                      />
+                    </span>
                     <ChevronDown
                       className={cn(
                         "w-4 h-4 transition-transform shrink-0",
@@ -388,6 +416,7 @@ export function AdminSidebar() {
                               />
                             )}
                             <span className="truncate">{sublink.title}</span>
+                            <CountBadge count={unseenFor(sublink.href)} muted={isSubActive} />
                           </Link>
                         );
                       })}
@@ -416,6 +445,7 @@ export function AdminSidebar() {
                   />
                   <span className="whitespace-nowrap">{item.title}</span>
                 </div>
+                <CountBadge count={unseenFor(item.href)} muted={isActive} />
                 {item.badge && (
                   <div
                     className={cn(

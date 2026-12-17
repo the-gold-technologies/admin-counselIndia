@@ -55,16 +55,10 @@ export default function DashboardHomePage() {
     return timeB - timeA;
   });
 
-  const todayCount = (stats?.todayAdmissions || 0) + (stats?.todayInquiries || 0);
-
   return (
     <div className="flex flex-col gap-6 w-full max-w-7xl mx-auto pb-10">
       {/* Top Header with Interactive Pill Search & Profile */}
-      <AdminHeader
-        userName={user?.name || "Admin"}
-        notificationsCount={todayCount}
-        onRefresh={fetchDashboardData}
-      />
+      <AdminHeader userName={user?.name || "Admin"} onRefresh={fetchDashboardData} />
 
       {/* Main Grid matching Jaideva CMS layout: 8 Cols Left, 4 Cols Right */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">

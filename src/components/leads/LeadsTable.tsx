@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useCallback } from "react";
 import UploadLeadCsvModal from "./UploadLeadCsvModal";
 import { formatLeadMobile } from "@/lib/leadFormatting";
+import { useLeadNotifications } from "@/hooks/useLeadNotifications";
 import {
   Search,
   X,
@@ -273,6 +274,7 @@ export default function LeadsTable({
   columns,
   accentColor = "#10b981",
 }: LeadsTableProps) {
+  const { markSeen } = useLeadNotifications();
   const [leads, setLeads] = useState<any[]>([]);
   const [totalCount, setTotalCount] = useState(0);
   const [currentPage, setCurrentPage] = useState(1);
@@ -732,8 +734,10 @@ export default function LeadsTable({
         onClose={() => setIsImportModalOpen(false)}
         defaultCategory={category}
         accentColor={accentColor}
-        onSuccess={() => {
+        onSuccess={(uploadedCategory) => {
           fetchLeads();
+          // Rows you just uploaded aren't "new leads" for you
+          markSeen(uploadedCategory);
         }}
       />
     </div>
