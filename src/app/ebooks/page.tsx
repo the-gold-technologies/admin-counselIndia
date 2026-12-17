@@ -21,6 +21,7 @@ import { ImageUploadField } from "@/components/ui/ImageUploadField";
 import { CustomSelect } from "@/components/ui/CustomSelect";
 
 import { toast } from "@/components/ui/Toaster";
+import { isManagedMediaUrl } from "@/lib/mediaUrl";
 export interface EbookItem {
   id: string;
   name: string;
@@ -79,7 +80,7 @@ function PdfField({ value, onChange }: { value: string; onChange: (url: string) 
       const body = new FormData();
       body.append("file", file);
       body.append("folder", "counselindia/ebooks");
-      if (value.includes("cloudinary.com")) body.append("oldUrl", value);
+      if (isManagedMediaUrl(value)) body.append("oldUrl", value);
       const res = await fetch("/api/upload", { method: "POST", body });
       const json = await res.json().catch(() => ({}));
       if (!res.ok || !json.success || !json.url) {

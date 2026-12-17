@@ -1,4 +1,6 @@
 import { v2 as cloudinary } from "cloudinary";
+import { MEDIA_BASE_URL, MEDIA_UPLOAD_PREFIX, isLocalMediaUrl } from "@/lib/mediaUrl";
+import { deleteLocalFileByUrl } from "@/lib/mediaStorage";
 
 cloudinary.config({
   cloud_name: process.env.CLOUDINARY_CLOUD_NAME,
@@ -92,14 +94,24 @@ export function parseCloudinaryUrl(url: string): CloudinaryUrlInfo | null {
  */
 export function extractCloudinaryUrls(data: any): string[] {
   const urls = new Set<string>();
-  const urlRegex = /https?:\/\/[a-zA-Z0-9.-]*cloudinary\.com\/[^\s"'<>)]+/g;
+  const cloudinaryRegex = /https?:\/\/[a-zA-Z0-9.-]*cloudinary\.com\/[^\s"'<>)]+/g;
+  // Files uploaded to our own media server (only /uploads/, never the migrated S3 files)
+  const localRegex = MEDIA_BASE_URL
+    ? new RegExp(
+        `${MEDIA_BASE_URL.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}/${MEDIA_UPLOAD_PREFIX}/[^\\s"'<>)]+`,
+        "g"
+      )
+    : null;
 
   function traverse(item: any) {
     if (!item) return;
 
     if (typeof item === "string") {
-      const matches = item.match(urlRegex);
-      if (matches) {
+      const matches = [
+        ...(item.match(cloudinaryRegex) || []),
+        ...(localRegex ? item.match(localRegex) || [] : []),
+      ];
+      if (matches.length) {
         for (const u of matches) {
           const cleanUrl = u.replace(/[.,;:]+$/, "");
           urls.add(cleanUrl);
@@ -130,6 +142,8 @@ export function extractCloudinaryUrls(data: any): string[] {
  * Deletes a single file from Cloudinary by its full URL.
  */
 export async function deleteCloudinaryFileByUrl(url: string): Promise<boolean> {
+  if (isLocalMediaUrl(url)) return deleteLocalFileByUrl(url);
+
   const info = parseCloudinaryUrl(url);
   if (!info) return false;
 

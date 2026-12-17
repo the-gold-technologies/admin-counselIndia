@@ -1,5 +1,7 @@
 import { NextResponse } from "next/server";
 import { cloudinary, deleteCloudinaryFileByUrl } from "@/lib/cloudinary";
+import { isManagedMediaUrl } from "@/lib/mediaUrl";
+import { isLocalStorageEnabled, saveUploadedFile } from "@/lib/mediaStorage";
 
 export async function POST(request: Request) {
   try {
@@ -12,26 +14,31 @@ export async function POST(request: Request) {
       return NextResponse.json({ success: false, error: "No file uploaded" }, { status: 400 });
     }
 
-    const bytes = await file.arrayBuffer();
-    const buffer = Buffer.from(bytes);
+    let url: string;
+    let publicId: string;
 
-    const result = await new Promise<any>((resolve, reject) => {
-      const uploadStream = cloudinary.uploader.upload_stream(
-        {
-          folder,
-          resource_type: "auto",
-        },
-        (error, result) => {
-          if (error) reject(error);
-          else resolve(result);
-        }
-      );
-      uploadStream.end(buffer);
-    });
+    if (isLocalStorageEnabled()) {
+      // Production: store on our own media server (prod-s3.counselindia.com)
+      const saved = await saveUploadedFile(file, folder);
+      url = saved.url;
+      publicId = saved.publicId;
+    } else {
+      // Local development fallback: Cloudinary
+      const buffer = Buffer.from(await file.arrayBuffer());
+      const result = await new Promise<any>((resolve, reject) => {
+        const uploadStream = cloudinary.uploader.upload_stream(
+          { folder, resource_type: "auto" },
+          (error, result) => (error ? reject(error) : resolve(result))
+        );
+        uploadStream.end(buffer);
+      });
+      url = result.secure_url;
+      publicId = result.public_id;
+    }
 
     // Only remove the file being replaced once the new one is safely stored, so a failed
     // upload never leaves the form pointing at a deleted file.
-    if (oldUrl && typeof oldUrl === "string" && oldUrl.includes("cloudinary.com")) {
+    if (isManagedMediaUrl(oldUrl)) {
       try {
         await deleteCloudinaryFileByUrl(oldUrl);
       } catch (err) {
@@ -41,16 +48,16 @@ export async function POST(request: Request) {
 
     return NextResponse.json({
       success: true,
-      url: result.secure_url,
-      publicId: result.public_id,
+      url,
+      publicId,
       name: file.name,
       size: file.size,
     });
   } catch (error: any) {
-    console.error("Cloudinary upload error:", error);
+    console.error("Upload error:", error);
     return NextResponse.json(
       { success: false, error: error?.message || "Upload failed" },
-      { status: 500 }
+      { status: /too large|not allowed|does not match/i.test(error?.message || "") ? 400 : 500 }
     );
   }
 }
@@ -79,7 +86,7 @@ export async function DELETE(request: Request) {
       url,
     });
   } catch (error: any) {
-    console.error("Cloudinary delete error:", error);
+    console.error("Delete error:", error);
     return NextResponse.json(
       { success: false, error: error?.message || "Delete failed" },
       { status: 500 }

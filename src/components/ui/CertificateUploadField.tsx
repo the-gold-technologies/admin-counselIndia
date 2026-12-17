@@ -2,6 +2,7 @@
 
 import React, { useRef, useState } from "react";
 import { FileText, CloudUpload, X, Eye, Loader2, CheckCircle2 } from "lucide-react";
+import { isManagedMediaUrl } from "@/lib/mediaUrl";
 
 interface CertificateUploadFieldProps {
   label?: string;
@@ -30,7 +31,7 @@ export const CertificateUploadField: React.FC<CertificateUploadFieldProps> = ({
     try {
       const formData = new FormData();
       formData.append("file", file);
-      if (value && typeof value === "string" && value.includes("cloudinary.com")) {
+      if (isManagedMediaUrl(value)) {
         formData.append("oldUrl", value);
       }
 
@@ -66,7 +67,7 @@ export const CertificateUploadField: React.FC<CertificateUploadFieldProps> = ({
   };
 
   const handleClear = () => {
-    if (value && typeof value === "string" && value.includes("cloudinary.com")) {
+    if (isManagedMediaUrl(value)) {
       fetch("/api/upload", {
         method: "DELETE",
         headers: { "Content-Type": "application/json" },

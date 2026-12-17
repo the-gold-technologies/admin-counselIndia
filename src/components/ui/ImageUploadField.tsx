@@ -2,6 +2,7 @@
 
 import React, { useRef, useState } from "react";
 import { CloudUpload, X, Eye, Loader2, RefreshCw } from "lucide-react";
+import { isManagedMediaUrl } from "@/lib/mediaUrl";
 
 interface ImageUploadFieldProps {
   label?: string;
@@ -34,7 +35,7 @@ export const ImageUploadField: React.FC<ImageUploadFieldProps> = ({
     try {
       const formData = new FormData();
       formData.append("file", file);
-      if (value && typeof value === "string" && value.includes("cloudinary.com")) {
+      if (isManagedMediaUrl(value)) {
         formData.append("oldUrl", value);
       }
 
@@ -70,7 +71,7 @@ export const ImageUploadField: React.FC<ImageUploadFieldProps> = ({
   };
 
   const handleClear = () => {
-    if (value && typeof value === "string" && value.includes("cloudinary.com")) {
+    if (isManagedMediaUrl(value)) {
       fetch("/api/upload", {
         method: "DELETE",
         headers: { "Content-Type": "application/json" },

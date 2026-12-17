@@ -32,6 +32,7 @@ import {
 } from "lucide-react";
 import { ImageUploadField } from "@/components/ui/ImageUploadField";
 import { formatEventDate, formatEventTime, parseEventDate, parseEventTime } from "@/lib/eventDates";
+import { isManagedMediaUrl } from "@/lib/mediaUrl";
 
 interface Speaker {
   name: string;
@@ -259,7 +260,7 @@ function SpeakerPhoto({
       const body = new FormData();
       body.append("file", file);
       body.append("folder", "counselindia/events");
-      if (value.includes("cloudinary.com")) body.append("oldUrl", value);
+      if (isManagedMediaUrl(value)) body.append("oldUrl", value);
       const res = await fetch("/api/upload", { method: "POST", body });
       const json = await res.json().catch(() => ({}));
       if (!res.ok || !json.success || !json.url) throw new Error(json.error || "Upload failed");
