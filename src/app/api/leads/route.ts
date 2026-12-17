@@ -2,6 +2,12 @@ import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { corsHeaders } from "@/lib/cors";
 import { jsonWithinLimit } from "@/lib/writableFields";
+import {
+  formatLeadMobile,
+  normalizeLeadCity,
+  normalizeLeadCountryCode,
+  normalizeLeadState,
+} from "@/lib/leadFormatting";
 
 export async function OPTIONS() {
   return NextResponse.json({}, { headers: corsHeaders });
@@ -76,10 +82,21 @@ export async function GET(request: Request) {
       categoryCounts[c.category] = c._count._all;
     });
 
+    const normalizedLeads = leads.map((lead) => {
+      const mobileInfo = formatLeadMobile(lead.mobile, lead.countryCode);
+      return {
+        ...lead,
+        mobile: mobileInfo.cleanNumber || lead.mobile,
+        countryCode: mobileInfo.dialCode || lead.countryCode,
+        state: normalizeLeadState(lead.state) || lead.state,
+        city: normalizeLeadCity(lead.city) || lead.city,
+      };
+    });
+
     return NextResponse.json(
       {
         success: true,
-        data: leads,
+        data: normalizedLeads,
         pagination: {
           total,
           page,
@@ -129,16 +146,22 @@ export async function POST(request: Request) {
     });
     const nextSNo = (lastLead?.sNo ?? 0) + 1;
 
+    const mobileInfo = formatLeadMobile(body.mobile, body.countryCode);
+    const cleanState = normalizeLeadState(body.state) || null;
+    const cleanCity = normalizeLeadCity(body.city) || null;
+    const cleanCountryCode =
+      mobileInfo.dialCode || normalizeLeadCountryCode(body.countryCode) || null;
+
     const newLead = await prisma.inquiryLead.create({
       data: {
         sNo: nextSNo,
         category,
         name: body.name?.trim() || null,
         email: body.email?.trim() || null,
-        mobile: body.mobile?.trim() || null,
-        countryCode: body.countryCode?.trim() || null,
-        state: body.state?.trim() || null,
-        city: body.city?.trim() || null,
+        mobile: mobileInfo.cleanNumber || null,
+        countryCode: cleanCountryCode,
+        state: cleanState,
+        city: cleanCity,
         medium: body.medium?.trim() || "Website",
         source: body.source?.trim() || "Counsel India Website",
         content: body.content?.trim() || null,

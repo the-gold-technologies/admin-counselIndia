@@ -3,6 +3,11 @@
 import React, { useState, useEffect, useCallback } from "react";
 import UploadLeadCsvModal from "./UploadLeadCsvModal";
 import {
+  formatLeadMobile,
+  normalizeLeadCity,
+  normalizeLeadState,
+} from "@/lib/leadFormatting";
+import {
   Search,
   X,
   RefreshCw,
@@ -148,9 +153,11 @@ function renderCell(lead: any, col: ColDef, index: number, currentPage: number, 
     } else if (key === "leadName") {
       value = lead.extraData?.leadName ?? lead.extraData?.referredName ?? lead.name;
     } else if (key === "state") {
-      value = lead.state ?? lead.extraData?.state ?? lead.extraData?.stateName;
+      const rawState = lead.state ?? lead.extraData?.state ?? lead.extraData?.stateName;
+      value = normalizeLeadState(rawState);
     } else if (key === "city") {
-      value = lead.city ?? lead.extraData?.city ?? lead.extraData?.cityName;
+      const rawCity = lead.city ?? lead.extraData?.city ?? lead.extraData?.cityName;
+      value = normalizeLeadCity(rawCity);
     } else if (key === "medium") {
       value =
         lead.medium ??
@@ -227,39 +234,13 @@ function renderCell(lead: any, col: ColDef, index: number, currentPage: number, 
   }
 
   if (key === "mobile") {
-    const rawVal = String(value).trim();
-    // Clean any embedded "(Country (+XX))" prefix stored by older website forms
-    const embeddedPrefixMatch = rawVal.match(/^\(([^)]*\(\+(\d+)\))\)\s*(.+)$/);
-    const cleanNumber = embeddedPrefixMatch ? embeddedPrefixMatch[3].trim() : rawVal;
-
-    // Extract clean dial code (e.g. "India (+91)" -> "+91", "91" -> "+91")
-    let dialCode = "";
-    if (lead.countryCode) {
-      const cc = String(lead.countryCode).trim();
-      const parenMatch = cc.match(/\(\+?(\d+)\)/);
-      if (parenMatch) {
-        dialCode = `+${parenMatch[1]}`;
-      } else if (/^\+?\d+$/.test(cc)) {
-        dialCode = cc.startsWith("+") ? cc : `+${cc}`;
-      } else {
-        dialCode = cc;
-      }
-    } else if (embeddedPrefixMatch) {
-      dialCode = `+${embeddedPrefixMatch[2]}`;
-    }
-
-    let full = cleanNumber;
-    if (dialCode && !cleanNumber.startsWith("+") && !cleanNumber.startsWith(dialCode)) {
-      full = `${dialCode} ${cleanNumber}`;
-    }
-
-    const telHref = full.replace(/[^\d+]/g, "");
+    const { display, tel } = formatLeadMobile(String(value), lead.countryCode);
     return (
       <a
-        href={`tel:${telHref}`}
+        href={`tel:${tel}`}
         className="text-gray-800 hover:text-emerald-600 font-mono transition-colors whitespace-nowrap"
       >
-        {full}
+        {display}
       </a>
     );
   }
@@ -443,6 +424,12 @@ export default function LeadsTable({
             const k = col.key;
             let v: any;
             if (k === "addedOn") v = row.addedOn || formatDate(row.createdAt);
+            else if (k === "state")
+              v = normalizeLeadState(row.state ?? row.extraData?.state ?? row.extraData?.stateName);
+            else if (k === "city")
+              v = normalizeLeadCity(row.city ?? row.extraData?.city ?? row.extraData?.cityName);
+            else if (k === "mobile")
+              v = formatLeadMobile(row.mobile, row.countryCode).display;
             else if (EXTRA_KEYS.includes(k)) v = row.extraData?.[k] ?? "";
             else v = row[k] ?? "";
             return `"${String(v).replace(/"/g, '""')}"`;

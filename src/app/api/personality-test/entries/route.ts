@@ -3,6 +3,12 @@ import { prisma } from "@/lib/prisma";
 import { corsHeaders } from "@/lib/cors";
 import { isAdminRequest } from "@/lib/auth";
 import { jsonWithinLimit } from "@/lib/writableFields";
+import {
+  formatLeadMobile,
+  normalizeLeadCity,
+  normalizeLeadCountryCode,
+  normalizeLeadState,
+} from "@/lib/leadFormatting";
 
 const CATEGORY = "personality-test";
 
@@ -50,7 +56,7 @@ export async function GET(request: Request) {
               sNo: lead.sNo,
               liveId: lead.liveId || String(lead.sNo),
               name: lead.name || "",
-              state: lead.state || "",
+              state: normalizeLeadState(lead.state),
               result: extra.result || "",
             },
           },
@@ -67,12 +73,12 @@ export async function GET(request: Request) {
             liveId: lead.liveId || String(lead.sNo),
             name: lead.name || "",
             email: lead.email || "",
-            mobile: lead.mobile || "",
+            mobile: formatLeadMobile(lead.mobile, lead.countryCode).display,
             gender: extra.gender || "",
             age: extra.age || "",
             proBackground: extra.proBackground || "",
             purposeGiveTest: extra.purposeGiveTest || "",
-            state: lead.state || "",
+            state: normalizeLeadState(lead.state),
             date: lead.addedOn || lead.createdAt.toISOString().slice(0, 19).replace("T", " "),
             result: extra.result || "",
             hereFrom: lead.hearFrom || "",
@@ -115,12 +121,12 @@ export async function GET(request: Request) {
         liveId: l.liveId || String(l.sNo || skip + idx + 1),
         name: l.name || "-",
         email: l.email || "-",
-        mobile: l.mobile || "-",
+        mobile: formatLeadMobile(l.mobile, l.countryCode).display || "-",
         gender: extra.gender || "-",
         age: extra.age || "-",
         proBackground: extra.proBackground || "-",
         purposeGiveTest: extra.purposeGiveTest || "-",
-        state: l.state || "-",
+        state: normalizeLeadState(l.state) || "-",
         date: l.addedOn || l.createdAt.toISOString().slice(0, 19).replace("T", " "),
         result: extra.result || "0",
         hereFrom: l.hearFrom || "-",
@@ -177,16 +183,21 @@ export async function POST(request: Request) {
       answers: body.answers || {},
     };
 
+    const mobileInfo = formatLeadMobile(body.mobile, body.countryCode || body.country);
+
     const newLead = await prisma.inquiryLead.create({
       data: {
         sNo: nextSNo,
         category,
         name: body.name?.trim() || null,
         email: body.email?.trim() || null,
-        mobile: body.mobile?.trim() || null,
-        countryCode: body.countryCode || body.country || null,
-        state: body.state || null,
-        city: body.city || null,
+        mobile: mobileInfo.cleanNumber || null,
+        countryCode:
+          mobileInfo.dialCode ||
+          normalizeLeadCountryCode(body.countryCode || body.country) ||
+          null,
+        state: normalizeLeadState(body.state) || null,
+        city: normalizeLeadCity(body.city) || null,
         medium: body.medium || "Website Personality Test",
         source: body.source || "Eligibility Test",
         content:
