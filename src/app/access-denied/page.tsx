@@ -5,8 +5,8 @@ import { ErrorState } from "@/components/layout/ErrorState";
 
 export const metadata: Metadata = { title: "Access denied | Counsel India Admin" };
 
-// Shown (with HTTP 403) when a staff member opens a section their role doesn't include.
-// src/proxy.ts serves this page in place of the requested one; the address bar is unchanged.
+// Shown when a staff member opens a section their role doesn't include.
+// src/proxy.ts redirects here (?from=<the page they tried>) instead of rendering that page.
 export default function AccessDeniedPage() {
   return (
     <ErrorState

@@ -136,11 +136,14 @@ export async function proxy(request: NextRequest) {
         { status: 403, headers: corsHeaders }
       );
     }
-    // Show the "Access denied" page at the same address (HTTP 403) — the restricted page is never rendered
+    // Send them to the "Access denied" page — the restricted page is never rendered.
+    // A redirect (not a rewrite with status 403): the rewrite answered "Internal Server Error"
+    // on the production server, while redirects (like the login one above) work there.
     const deniedUrl = request.nextUrl.clone();
     deniedUrl.pathname = "/access-denied";
     deniedUrl.search = "";
-    return NextResponse.rewrite(deniedUrl, { status: 403 });
+    deniedUrl.searchParams.set("from", pathname);
+    return NextResponse.redirect(deniedUrl);
   }
 
   return NextResponse.next();
