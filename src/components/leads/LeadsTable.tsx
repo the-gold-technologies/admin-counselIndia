@@ -227,24 +227,39 @@ function renderCell(lead: any, col: ColDef, index: number, currentPage: number, 
   }
 
   if (key === "mobile") {
-    const rawVal = String(value);
-    let full = rawVal;
-    if (
-      lead.countryCode &&
-      !rawVal.startsWith("+") &&
-      !rawVal.startsWith(String(lead.countryCode))
-    ) {
-      const code = String(lead.countryCode).startsWith("+")
-        ? lead.countryCode
-        : `+${lead.countryCode}`;
-      full = `${code} ${rawVal}`;
+    const rawVal = String(value).trim();
+    // Clean any embedded "(Country (+XX))" prefix stored by older website forms
+    const embeddedPrefixMatch = rawVal.match(/^\(([^)]*\(\+(\d+)\))\)\s*(.+)$/);
+    const cleanNumber = embeddedPrefixMatch ? embeddedPrefixMatch[3].trim() : rawVal;
+
+    // Extract clean dial code (e.g. "India (+91)" -> "+91", "91" -> "+91")
+    let dialCode = "";
+    if (lead.countryCode) {
+      const cc = String(lead.countryCode).trim();
+      const parenMatch = cc.match(/\(\+?(\d+)\)/);
+      if (parenMatch) {
+        dialCode = `+${parenMatch[1]}`;
+      } else if (/^\+?\d+$/.test(cc)) {
+        dialCode = cc.startsWith("+") ? cc : `+${cc}`;
+      } else {
+        dialCode = cc;
+      }
+    } else if (embeddedPrefixMatch) {
+      dialCode = `+${embeddedPrefixMatch[2]}`;
     }
+
+    let full = cleanNumber;
+    if (dialCode && !cleanNumber.startsWith("+") && !cleanNumber.startsWith(dialCode)) {
+      full = `${dialCode} ${cleanNumber}`;
+    }
+
+    const telHref = full.replace(/[^\d+]/g, "");
     return (
       <a
-        href={`tel:${rawVal}`}
-        className="text-gray-800 hover:text-emerald-600 font-mono transition-colors"
+        href={`tel:${telHref}`}
+        className="text-gray-800 hover:text-emerald-600 font-mono transition-colors whitespace-nowrap"
       >
-        {String(full)}
+        {full}
       </a>
     );
   }

@@ -14,6 +14,8 @@ import {
   AlertCircle,
   Download,
   Printer,
+  Eye,
+  EyeOff,
 } from "lucide-react";
 import { ADMIN_SECTIONS } from "@/lib/permissions";
 import { SearchableSelect } from "@/components/ui/SearchableSelect";
@@ -87,6 +89,7 @@ export default function StaffPage() {
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState("");
   const [form, setForm] = useState<FormState | null>(null);
+  const [showPassword, setShowPassword] = useState(false);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -157,6 +160,7 @@ export default function StaffPage() {
       const json = await res.json();
       if (!json.success) throw new Error(json.error || "Could not save");
       setForm(null);
+      setShowPassword(false);
       await load();
     } catch (err: any) {
       setError(err.message);
@@ -502,16 +506,27 @@ export default function StaffPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className={labelCls}>{form.id ? "New password" : "Password *"}</label>
-                  <input
-                    type="password"
-                    autoComplete="new-password"
-                    className={inputCls}
-                    value={form.password}
-                    onChange={(e) => setForm({ ...form, password: e.target.value })}
-                    placeholder={
-                      form.id ? "Leave empty to keep" : "Min 10 chars, letters + numbers"
-                    }
-                  />
+                  <div className="relative">
+                    <input
+                      type={showPassword ? "text" : "password"}
+                      autoComplete="new-password"
+                      className={`${inputCls} pr-10`}
+                      value={form.password}
+                      onChange={(e) => setForm({ ...form, password: e.target.value })}
+                      placeholder={
+                        form.id ? "Leave empty to keep" : "Min 10 chars, letters + numbers"
+                      }
+                    />
+                    <button
+                      type="button"
+                      onClick={() => setShowPassword((prev) => !prev)}
+                      aria-label={showPassword ? "Hide password" : "Show password"}
+                      title={showPassword ? "Hide password" : "Show password"}
+                      className="absolute inset-y-0 right-0 flex items-center pr-3 text-gray-400 hover:text-gray-600 cursor-pointer"
+                    >
+                      {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                    </button>
+                  </div>
                 </div>
                 <div>
                   <label className={labelCls}>Status</label>
