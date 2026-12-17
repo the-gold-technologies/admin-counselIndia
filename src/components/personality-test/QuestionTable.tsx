@@ -190,7 +190,7 @@ export default function QuestionTable() {
                       className="hover:bg-gray-50/70 transition-colors duration-150"
                     >
                       <td className="py-4.5 px-6 text-center font-bold text-gray-500 text-[14px]">
-                        {item.liveId || displayIndex}
+                        {displayIndex}
                       </td>
                       <td className="py-4.5 px-6 font-bold text-gray-900 text-[14.5px] leading-snug">
                         {item.question}

@@ -82,21 +82,10 @@ export async function GET(request: Request) {
       categoryCounts[c.category] = c._count._all;
     });
 
-    const normalizedLeads = leads.map((lead) => {
-      const mobileInfo = formatLeadMobile(lead.mobile, lead.countryCode);
-      return {
-        ...lead,
-        mobile: mobileInfo.cleanNumber || lead.mobile,
-        countryCode: mobileInfo.dialCode || lead.countryCode,
-        state: normalizeLeadState(lead.state) || lead.state,
-        city: normalizeLeadCity(lead.city) || lead.city,
-      };
-    });
-
     return NextResponse.json(
       {
         success: true,
-        data: normalizedLeads,
+        data: leads,
         pagination: {
           total,
           page,

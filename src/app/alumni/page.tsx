@@ -107,7 +107,7 @@ export default function AlumniPage() {
 
     const rowsHtml = alumni
       .map((item, idx) => {
-        const sNo = item.sNo || idx + 1;
+        const sNo = idx + 1;
         const addedOn = formatPrintDate(item.createdAt);
         const updatedOn = formatPrintDate(item.updatedAt);
         const details = `Name:${item.name} Email:${item.email} Mobile:${item.mobile} Added On:${addedOn} Updated On:${updatedOn}`;
@@ -211,7 +211,7 @@ export default function AlumniPage() {
     );
 
     const rows = alumni.map((a, i) => {
-      const sNo = a.sNo || i + 1;
+      const sNo = i + 1;
       const addedOn = formatCsvDate(a.createdAt);
       const updatedOn = formatCsvDate(a.updatedAt);
       const isApproved = a.isApproved ? "Yes" : "No";

@@ -191,7 +191,7 @@ function CounsellorsContent() {
 
       const rows = exportList.map((c, i) => {
         return [
-          c.sNo || i + 1,
+          i + 1,
           `"${(c.name || "").replace(/"/g, '""')}"`,
           `"${c.email || ""}"`,
           `"${c.mobile || ""}"`,
@@ -270,7 +270,7 @@ function CounsellorsContent() {
 
       const rowsHtml = exportList
         .map((item, idx) => {
-          const sNo = item.sNo || idx + 1;
+          const sNo = idx + 1;
           const isApprovedText = item.isApproved !== false ? "Yes" : "Pending";
           const specialtyText = item.specialty || item.designation || "-";
           const addedOnText = item.addedOn || "-";

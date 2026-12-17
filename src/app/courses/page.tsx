@@ -162,7 +162,7 @@ function CoursesContent() {
 
       const rows = exportList.map((c, i) => {
         return [
-          c.sNo || i + 1,
+          i + 1,
           `"${(c.name || "").replace(/"/g, '""')}"`,
           `"${(c.category || "").replace(/"/g, '""')}"`,
           c.position || 1,
@@ -242,7 +242,7 @@ function CoursesContent() {
 
       const rowsHtml = exportList
         .map((item, idx) => {
-          const sNo = item.sNo || idx + 1;
+          const sNo = idx + 1;
           const details =
             `Name:${escapeHtml(item.name)} ` +
             `Category:${escapeHtml(item.category || "-")} ` +

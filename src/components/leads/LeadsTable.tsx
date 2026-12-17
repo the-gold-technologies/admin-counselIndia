@@ -2,11 +2,7 @@
 
 import React, { useState, useEffect, useCallback } from "react";
 import UploadLeadCsvModal from "./UploadLeadCsvModal";
-import {
-  formatLeadMobile,
-  normalizeLeadCity,
-  normalizeLeadState,
-} from "@/lib/leadFormatting";
+import { formatLeadMobile } from "@/lib/leadFormatting";
 import {
   Search,
   X,
@@ -57,21 +53,10 @@ function formatDate(d: string | Date | null | undefined): string {
 }
 
 function renderCell(lead: any, col: ColDef, index: number, currentPage: number, pageSize: number) {
-  const { key, label } = col;
+  const { key } = col;
 
   if (key === "sNo" || key === "id" || key === "liveId") {
-    const isIdCol =
-      key === "id" ||
-      key === "liveId" ||
-      (Boolean(label) && (/#?id\b/i.test(label!.trim()) || label!.toLowerCase().endsWith("id")));
-
-    if (isIdCol) {
-      // If it is ID, show that particular ID only
-      const idVal = lead.liveId ?? lead.sNo ?? lead.id ?? (currentPage - 1) * pageSize + index + 1;
-      return <span className="font-semibold text-gray-700 font-mono text-[11px]">{idVal}</span>;
-    }
-
-    // If it is SN number, start from 1, 2, ...
+    // Row number in the list as shown: 1, 2, 3 … continuing across pages
     const displayVal = (currentPage - 1) * pageSize + index + 1;
     return <span className="font-semibold text-gray-500 font-mono text-[11px]">{displayVal}</span>;
   }
@@ -153,11 +138,9 @@ function renderCell(lead: any, col: ColDef, index: number, currentPage: number, 
     } else if (key === "leadName") {
       value = lead.extraData?.leadName ?? lead.extraData?.referredName ?? lead.name;
     } else if (key === "state") {
-      const rawState = lead.state ?? lead.extraData?.state ?? lead.extraData?.stateName;
-      value = normalizeLeadState(rawState);
+      value = lead.state ?? lead.extraData?.state ?? lead.extraData?.stateName;
     } else if (key === "city") {
-      const rawCity = lead.city ?? lead.extraData?.city ?? lead.extraData?.cityName;
-      value = normalizeLeadCity(rawCity);
+      value = lead.city ?? lead.extraData?.city ?? lead.extraData?.cityName;
     } else if (key === "medium") {
       value =
         lead.medium ??
@@ -400,34 +383,20 @@ export default function LeadsTable({
 
       const rows = json.data;
       const exportCols = columns.slice(1);
-      const firstCol = columns[0];
-      const isFirstColId =
-        firstCol &&
-        (firstCol.key === "id" ||
-          firstCol.key === "liveId" ||
-          (Boolean(firstCol.label) &&
-            (/#?id\b/i.test(firstCol.label!.trim()) ||
-              firstCol.label!.toLowerCase().endsWith("id"))));
-
-      const firstHeaderLabel = isFirstColId ? firstCol.label || "Id" : "S.No";
       const headers = [
-        firstHeaderLabel,
+        columns[0]?.label || "S.No",
         ...exportCols.map((c) => (c.key === "mobile" ? "Phone Number" : c.label)),
       ];
       const csvRows = [headers.join(",")];
 
       rows.forEach((row: any, idx: number) => {
-        const idVal = isFirstColId ? (row.liveId ?? row.sNo ?? idx + 1) : idx + 1;
+        const idVal = idx + 1;
         const cells = [
           `"${String(idVal).replace(/"/g, '""')}"`,
           ...exportCols.map((col) => {
             const k = col.key;
             let v: any;
             if (k === "addedOn") v = row.addedOn || formatDate(row.createdAt);
-            else if (k === "state")
-              v = normalizeLeadState(row.state ?? row.extraData?.state ?? row.extraData?.stateName);
-            else if (k === "city")
-              v = normalizeLeadCity(row.city ?? row.extraData?.city ?? row.extraData?.cityName);
             else if (k === "mobile")
               v = formatLeadMobile(row.mobile, row.countryCode).display;
             else if (EXTRA_KEYS.includes(k)) v = row.extraData?.[k] ?? "";

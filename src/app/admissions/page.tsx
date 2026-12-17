@@ -34,7 +34,7 @@ export default function AdmissionsPage() {
   const handleExportCSV = () => {
     const headers = ["S.No", "Name", "Email", "Mobile", "Course Name", "Date"];
     const rows = admissions.map((a, i) => [
-      a.sNo || i + 1,
+      i + 1,
       '"' + a.name + '"',
       a.email,
       a.mobile,

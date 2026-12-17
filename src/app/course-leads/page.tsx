@@ -196,7 +196,7 @@ function CourseLeadsContent() {
 
       const rows = exportList.map((l, i) => {
         return [
-          l.sNo || i + 1,
+          i + 1,
           `"${(l.name || "").replace(/"/g, '""')}"`,
           `"${l.email || ""}"`,
           `"${l.mobile || ""}"`,
@@ -274,7 +274,7 @@ function CourseLeadsContent() {
 
       const rowsHtml = exportList
         .map((item, idx) => {
-          const sNo = item.sNo || idx + 1;
+          const sNo = idx + 1;
           const details =
             `Name:${escapeHtml(item.name)} ` +
             `Email:${escapeHtml(item.email)} ` +

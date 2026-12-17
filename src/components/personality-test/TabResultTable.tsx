@@ -110,7 +110,7 @@ export default function TabResultTable() {
     try {
       const headers = ["#ID,Name,Description,Points,Status"];
       const rows = filtered.map((item, idx) => {
-        const id = item.liveId || idx + 1;
+        const id = idx + 1;
         const name = `"${(item.name || "").replace(/"/g, '""')}" `;
         const desc = `"${(item.description || "").replace(/"/g, '""')}" `;
         const pts = `"${(item.points || "").replace(/"/g, '""')}" `;
@@ -143,7 +143,7 @@ export default function TabResultTable() {
       .map(
         (item, idx) => `
         <tr>
-          <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">${item.liveId || idx + 1}</td>
+          <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">${idx + 1}</td>
           <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold;">${item.name}</td>
           <td style="padding: 10px; border: 1px solid #ddd;">${item.description}</td>
           <td style="padding: 10px; border: 1px solid #ddd; text-align: center;">${item.points}</td>
@@ -317,7 +317,7 @@ export default function TabResultTable() {
                       className="hover:bg-gray-50/70 transition-colors duration-150"
                     >
                       <td className="py-4.5 px-6 text-center font-bold text-gray-500 text-[14px]">
-                        {item.liveId || displayIndex}
+                        {displayIndex}
                       </td>
                       <td className="py-4.5 px-6 font-bold text-gray-900 text-[14.5px]">
                         {item.name}
