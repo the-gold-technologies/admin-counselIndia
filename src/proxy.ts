@@ -64,7 +64,11 @@ export async function proxy(request: NextRequest) {
     /^\/api\/locations\/countries\/\d+\/states$/,
     /^\/api\/locations\/states\/\d+\/cities$/,
   ];
-  const PUBLIC_POST: RegExp[] = [/^\/api\/leads$/, /^\/api\/personality-test\/entries$/];
+  const PUBLIC_POST: RegExp[] = [
+    /^\/api\/leads$/,
+    /^\/api\/personality-test\/entries$/,
+    /^\/api\/admissions\/apply$/,
+  ];
   const PUBLIC_PATCH: RegExp[] = [/^\/api\/personality-test\/entries$/];
 
   const matches = (list: RegExp[]) => list.some((re) => re.test(path));

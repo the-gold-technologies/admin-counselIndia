@@ -46,27 +46,41 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
     }
 
     // If personalDetails or address are separate columns in Prisma vs nested in initialData
+    // Empty values stay empty: the page shows "—" rather than made-up sample data.
     const personalDetails = admission.personalDetails || {
-      dob: admission.dob || "1989-02-08",
-      age: admission.age || 37,
-      gender: admission.gender || "Female",
-      maritalStatus: admission.maritalStatus || "Single",
-      nationality: admission.nationality || "Indian",
-      aadharNumber: admission.aadharNumber || "XXXX-XXXX-4589",
-      panNumber: admission.panNumber || "XXXXX8901F",
-      category: admission.category || "General",
-      fatherName: admission.fatherName || "Devdas Shetty",
-      fatherMobile: admission.fatherMobile || "9845012345",
+      dob: admission.dob || "",
+      age: admission.age || "",
+      gender: admission.gender || "",
+      maritalStatus: admission.maritalStatus || "",
+      nationality: admission.nationality || "",
+      aadharNumber: admission.aadharNumber || "",
+      panNumber: admission.panNumber || "",
+      category: admission.category || "",
+      occupation: admission.occupation || "",
+      fatherName: admission.fatherName || "",
+      fatherMobile: admission.fatherMobile || "",
+      motherName: admission.motherName || "",
     };
 
     const address = admission.address || {
-      permanent: admission.permanentAddress || "Flat 402, Green Meadows, 5th Main, Indiranagar",
-      correspondence:
-        admission.correspondenceAddress || "Flat 402, Green Meadows, 5th Main, Indiranagar",
-      city: admission.city || "Bengaluru",
-      state: admission.state || "Karnataka",
-      pincode: admission.pincode || "560038",
+      permanent: admission.permanentAddress || "",
+      correspondence: admission.correspondenceAddress || "",
+      city: admission.city || "",
+      district: admission.district || "",
+      state: admission.state || "",
+      pincode: admission.pincode || "",
+      countryCode: admission.countryCode || "",
     };
+
+    let documents: Record<string, string> = {};
+    try {
+      documents =
+        typeof admission.documents === "string"
+          ? JSON.parse(admission.documents)
+          : admission.documents || {};
+    } catch {
+      documents = {};
+    }
 
     const normalized = {
       ...admission,
@@ -74,6 +88,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
       address,
       courseExpectations,
       educationHistory,
+      documents,
     };
 
     return NextResponse.json({ success: true, data: normalized });

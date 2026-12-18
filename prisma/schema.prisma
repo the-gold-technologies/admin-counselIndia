@@ -35,6 +35,13 @@ model Admission {
   pincode               String?
   courseExpectations    String? // JSON string
   educationHistory      String? // JSON string
+  // Filled by the website admission form (/admissionformcommon)
+  motherName            String?
+  occupation            String?
+  district              String?
+  countryCode           String? // dial code, e.g. "+91"
+  documents             String? // JSON string: { passportPhoto, aadharCard, ..., signature } → file URLs
+  source                String? // "Website Admission Form" for website submissions
   feeAmount             Float?   @default(0)
   paymentStatus         String?  @default("Paid") // Paid, Partial, Pending
   batchName             String?

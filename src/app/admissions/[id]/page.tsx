@@ -24,9 +24,9 @@ export default function LearnerDetailPage() {
   const [learner, setLearner] = useState<any>(null);
   const [loading, setLoading] = useState(true);
   const [downloading, setDownloading] = useState(false);
-  const [activeTab, setActiveTab] = useState<"personal" | "address" | "expectations" | "academic">(
-    "personal"
-  );
+  const [activeTab, setActiveTab] = useState<
+    "personal" | "address" | "expectations" | "academic" | "documents"
+  >("personal");
 
   useEffect(() => {
     async function loadData() {
@@ -96,6 +96,16 @@ export default function LearnerDetailPage() {
     ? learner.courseExpectations
     : [];
   const education: any[] = Array.isArray(learner.educationHistory) ? learner.educationHistory : [];
+  const documents: Record<string, string> =
+    learner.documents && typeof learner.documents === "object" ? learner.documents : {};
+  const DOCUMENT_LABELS: [string, string][] = [
+    ["passportPhoto", "Passport Size Photograph"],
+    ["aadharCard", "Aadhar Card"],
+    ["graduationMarksheet", "Graduation Marksheet"],
+    ["diplomaOr12thMarksheet", "Diploma / 12th Marksheet"],
+    ["tenthMarksheet", "10th Marksheet"],
+    ["signature", "Signature"],
+  ];
 
   return (
     <div className="flex flex-col gap-7 w-full max-w-6xl mx-auto pb-16 pt-2">
@@ -240,6 +250,17 @@ export default function LearnerDetailPage() {
             >
               Academic Details
             </button>
+
+            <button
+              onClick={() => setActiveTab("documents")}
+              className={`pb-3 text-[14px] font-bold transition-all cursor-pointer shrink-0 border-b-2 relative ${
+                activeTab === "documents"
+                  ? "text-[#09A64A] border-[#09A64A]"
+                  : "text-gray-500 hover:text-gray-900 border-transparent"
+              }`}
+            >
+              Documents
+            </button>
           </div>
         </div>
       </div>
@@ -256,16 +277,14 @@ export default function LearnerDetailPage() {
               <span className="font-bold text-gray-500 text-[13px] uppercase tracking-wide">
                 DOB :
               </span>
-              <span className="font-semibold text-gray-900 text-[14.5px]">
-                {p.dob || "1989-02-08"}
-              </span>
+              <span className="font-semibold text-gray-900 text-[14.5px]">{p.dob || "—"}</span>
             </div>
 
             <div className="flex items-center justify-between py-3 border-b border-gray-100">
               <span className="font-bold text-gray-500 text-[13px] uppercase tracking-wide">
                 Age :
               </span>
-              <span className="font-semibold text-gray-900 text-[14.5px]">{p.age || 37}</span>
+              <span className="font-semibold text-gray-900 text-[14.5px]">{p.age || "—"}</span>
             </div>
 
             <div className="flex items-center justify-between py-3 border-b border-gray-100">
@@ -273,7 +292,7 @@ export default function LearnerDetailPage() {
                 Academic Counselor Name :
               </span>
               <span className="font-bold text-[#09A64A] text-[14.5px]">
-                {learner.academicCounselor || "Anand Prakash"}
+                {learner.academicCounselor || "—"}
               </span>
             </div>
 
@@ -281,9 +300,7 @@ export default function LearnerDetailPage() {
               <span className="font-bold text-gray-500 text-[13px] uppercase tracking-wide">
                 Gender :
               </span>
-              <span className="font-semibold text-gray-900 text-[14.5px]">
-                {p.gender || "Female"}
-              </span>
+              <span className="font-semibold text-gray-900 text-[14.5px]">{p.gender || "—"}</span>
             </div>
 
             <div className="flex items-center justify-between py-3 border-b border-gray-100">
@@ -291,7 +308,7 @@ export default function LearnerDetailPage() {
                 Marital Status :
               </span>
               <span className="font-semibold text-gray-900 text-[14.5px]">
-                {p.maritalStatus || "Married"}
+                {p.maritalStatus || "—"}
               </span>
             </div>
 
@@ -300,7 +317,7 @@ export default function LearnerDetailPage() {
                 Nationality :
               </span>
               <span className="font-semibold text-gray-900 text-[14.5px]">
-                {p.nationality || "Indian"}
+                {p.nationality || "—"}
               </span>
             </div>
 
@@ -309,7 +326,7 @@ export default function LearnerDetailPage() {
                 Aadhar Number :
               </span>
               <span className="font-mono font-semibold text-gray-900 text-[14.5px]">
-                {p.aadharNumber || "9422-4733-8489"}
+                {p.aadharNumber || "—"}
               </span>
             </div>
 
@@ -318,7 +335,7 @@ export default function LearnerDetailPage() {
                 PAN Number :
               </span>
               <span className="font-mono font-semibold text-gray-900 text-[14.5px]">
-                {p.panNumber || "ABCPS8912K"}
+                {p.panNumber || "—"}
               </span>
             </div>
 
@@ -326,9 +343,7 @@ export default function LearnerDetailPage() {
               <span className="font-bold text-gray-500 text-[13px] uppercase tracking-wide">
                 Category :
               </span>
-              <span className="font-semibold text-gray-900 text-[14.5px]">
-                {p.category || "General"}
-              </span>
+              <span className="font-semibold text-gray-900 text-[14.5px]">{p.category || "—"}</span>
             </div>
 
             <div className="flex items-center justify-between py-3 border-b border-gray-100">
@@ -336,7 +351,7 @@ export default function LearnerDetailPage() {
                 Father&apos;s Name :
               </span>
               <span className="font-semibold text-gray-900 text-[14.5px]">
-                {p.fatherName || "S K Dayananda Shetty"}
+                {p.fatherName || "—"}
               </span>
             </div>
 
@@ -345,7 +360,25 @@ export default function LearnerDetailPage() {
                 Father&apos;s Mobile :
               </span>
               <span className="font-semibold text-gray-900 text-[14.5px]">
-                {p.fatherMobile || "9448123990"}
+                {p.fatherMobile || "—"}
+              </span>
+            </div>
+
+            <div className="flex items-center justify-between py-3 border-b border-gray-100">
+              <span className="font-bold text-gray-500 text-[13px] uppercase tracking-wide">
+                Mother&apos;s Name :
+              </span>
+              <span className="font-semibold text-gray-900 text-[14.5px]">
+                {p.motherName || "—"}
+              </span>
+            </div>
+
+            <div className="flex items-center justify-between py-3 border-b border-gray-100">
+              <span className="font-bold text-gray-500 text-[13px] uppercase tracking-wide">
+                Occupation :
+              </span>
+              <span className="font-semibold text-gray-900 text-[14.5px]">
+                {p.occupation || "—"}
               </span>
             </div>
           </div>
@@ -367,27 +400,28 @@ export default function LearnerDetailPage() {
                   Address Line
                 </span>
                 <p className="font-semibold text-gray-800 text-[14.5px] leading-relaxed">
-                  {addr.permanent ||
-                    "Asha Nilaya Village Keyyuru Post Madavu, Near Merla Bus Stand"}
+                  {addr.permanent || "—"}
                 </p>
               </div>
               <div className="grid grid-cols-3 gap-3 pt-3">
                 <div className="p-3.5 bg-gray-50 rounded-xl">
-                  <span className="font-bold text-gray-400 text-xs uppercase block">City</span>
+                  <span className="font-bold text-gray-400 text-xs uppercase block">
+                    {addr.district ? "District" : "City"}
+                  </span>
                   <span className="font-bold text-gray-900 text-sm mt-1 block">
-                    {addr.city || "Dakshina Kannada"}
+                    {addr.district || addr.city || "—"}
                   </span>
                 </div>
                 <div className="p-3.5 bg-gray-50 rounded-xl">
                   <span className="font-bold text-gray-400 text-xs uppercase block">State</span>
                   <span className="font-bold text-gray-900 text-sm mt-1 block">
-                    {addr.state || "Karnataka"}
+                    {addr.state || "—"}
                   </span>
                 </div>
                 <div className="p-3.5 bg-gray-50 rounded-xl">
                   <span className="font-bold text-gray-400 text-xs uppercase block">Pincode</span>
                   <span className="font-bold text-gray-900 text-sm mt-1 block">
-                    {addr.pincode || "574210"}
+                    {addr.pincode || "—"}
                   </span>
                 </div>
               </div>
@@ -406,26 +440,26 @@ export default function LearnerDetailPage() {
                   Address Line
                 </span>
                 <p className="font-semibold text-gray-800 text-[14.5px] leading-relaxed">
-                  {addr.correspondence || "Sector 62, Noida, Uttar Pradesh"}
+                  {addr.correspondence || "—"}
                 </p>
               </div>
               <div className="grid grid-cols-3 gap-3 pt-3">
                 <div className="p-3.5 bg-gray-50 rounded-xl">
                   <span className="font-bold text-gray-400 text-xs uppercase block">City</span>
                   <span className="font-bold text-gray-900 text-sm mt-1 block">
-                    {addr.city || "Noida"}
+                    {addr.city || "—"}
                   </span>
                 </div>
                 <div className="p-3.5 bg-gray-50 rounded-xl">
                   <span className="font-bold text-gray-400 text-xs uppercase block">State</span>
                   <span className="font-bold text-gray-900 text-sm mt-1 block">
-                    {addr.state || "Uttar Pradesh"}
+                    {addr.state || "—"}
                   </span>
                 </div>
                 <div className="p-3.5 bg-gray-50 rounded-xl">
                   <span className="font-bold text-gray-400 text-xs uppercase block">Pincode</span>
                   <span className="font-bold text-gray-900 text-sm mt-1 block">
-                    {addr.pincode || "201309"}
+                    {addr.pincode || "—"}
                   </span>
                 </div>
               </div>
@@ -520,6 +554,40 @@ export default function LearnerDetailPage() {
               </tbody>
             </table>
           </div>
+        </div>
+      )}
+
+      {/* Tab 5: Documents uploaded with the website admission form */}
+      {activeTab === "documents" && (
+        <div className="bg-white rounded-2xl border border-gray-200/80 shadow-xs p-7 sm:p-9">
+          <h3 className="text-lg font-bold text-gray-900 mb-5 pb-3 border-b border-gray-100">
+            Documents
+          </h3>
+          {Object.keys(documents).length === 0 ? (
+            <div className="p-6 text-center text-gray-400 text-sm">No documents uploaded.</div>
+          ) : (
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-5">
+              {DOCUMENT_LABELS.map(([key, label]) => (
+                <div key={key} className="rounded-xl border border-gray-100 bg-gray-50 p-3">
+                  <span className="font-bold text-gray-500 text-xs uppercase block mb-2">
+                    {label}
+                  </span>
+                  {documents[key] ? (
+                    <a href={documents[key]} target="_blank" rel="noopener noreferrer">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={documents[key]}
+                        alt={label}
+                        className="w-full h-40 object-contain bg-white rounded-lg border border-gray-200"
+                      />
+                    </a>
+                  ) : (
+                    <span className="text-sm text-gray-400">Not uploaded</span>
+                  )}
+                </div>
+              ))}
+            </div>
+          )}
         </div>
       )}
     </div>
