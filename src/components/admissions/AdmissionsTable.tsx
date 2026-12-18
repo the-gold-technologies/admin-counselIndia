@@ -20,6 +20,15 @@ interface AdmissionsTableProps {
   admissions: AdmissionRow[];
 }
 
+const PAGE_KEY = "admissions:page";
+const PAGE_SIZE_KEY = "admissions:pageSize";
+
+function readStoredNumber(key: string, fallback: number): number {
+  if (typeof window === "undefined") return fallback;
+  const n = Number(sessionStorage.getItem(key));
+  return Number.isInteger(n) && n > 0 ? n : fallback;
+}
+
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 export function splitAdmissionDateTime(dateStr?: string | Date | null): {
@@ -66,12 +75,15 @@ export function formatAdmissionDateTime(dateStr?: string | Date | null): string 
 }
 
 export default function AdmissionsTable({ admissions }: AdmissionsTableProps) {
-  const [currentPage, setCurrentPage] = useState(1);
-  const [pageSize, setPageSize] = useState(10);
+  // Page and page size survive a trip to a learner's details page and back
+  // (via the browser back button or the "Back to Learner List" link).
+  const [currentPage, setCurrentPage] = useState(() => readStoredNumber(PAGE_KEY, 1));
+  const [pageSize, setPageSize] = useState(() => readStoredNumber(PAGE_SIZE_KEY, 10));
 
   useEffect(() => {
-    setCurrentPage(1);
-  }, [admissions.length]);
+    sessionStorage.setItem(PAGE_KEY, String(currentPage));
+    sessionStorage.setItem(PAGE_SIZE_KEY, String(pageSize));
+  }, [currentPage, pageSize]);
 
   const totalItems = admissions.length;
   const totalPages = Math.ceil(totalItems / pageSize) || 1;

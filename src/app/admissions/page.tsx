@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { Download } from "lucide-react";
+import { Download, Loader2 } from "lucide-react";
 import AdmissionsTable, { formatAdmissionDateTime } from "@/components/admissions/AdmissionsTable";
 import { INITIAL_ADMISSIONS } from "@/lib/initialData";
 
@@ -75,7 +75,14 @@ export default function AdmissionsPage() {
       </div>
 
       {/* Main Table: S.No, Name, Email, Mobile, Course Name, Date with Time, Action */}
-      <AdmissionsTable admissions={admissions} />
+      {loading ? (
+        <div className="bg-white rounded-2xl border border-gray-200/80 shadow-xs py-24 text-center">
+          <Loader2 className="w-8 h-8 text-[#09A64A] animate-spin mx-auto mb-3" />
+          <p className="text-sm text-gray-500 font-medium">Loading learners...</p>
+        </div>
+      ) : (
+        <AdmissionsTable admissions={admissions} />
+      )}
     </div>
   );
 }
