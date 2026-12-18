@@ -45,6 +45,9 @@ const URL_PREFIX = "/api/admissions/documents/learner/";
 // A folder's upload time and the admission date must be this close to pick between
 // several admissions with the same name.
 const MAX_DAYS_APART = 60;
+// When different people with one name share a folder, a file goes to the admission made
+// within this many days of the upload.
+const SPLIT_DAYS = 3;
 
 const norm = (s) =>
   String(s || "")
@@ -191,6 +194,7 @@ async function main() {
       }
 
       let matches = [];
+      const filesFor = new Map(); // admission id → its files, when a folder is split
       if (manual.has(names[0])) {
         const ids = manual
           .get(names[0])
@@ -226,9 +230,32 @@ async function main() {
             matches = [ranked[0].a];
             row.note = `picked from ${candidates.length} with this name by date`;
           } else {
-            row.status = "ambiguous";
-            row.note = `${candidates.length} different people with this name: ${candidates.map((a) => `${a.id} (${day(a.admissionDate)})`).join(", ")}`;
-            continue;
+            // Different people sharing one folder: give each file to the admission made
+            // closest to the file's upload time (within SPLIT_DAYS, and clearly closest).
+            const owner = (f) => {
+              if (!f.time) return null;
+              const r = candidates
+                .map((a) => ({
+                  a,
+                  gap: Math.abs(new Date(a.admissionDate).getTime() - f.time) / 864e5,
+                }))
+                .sort((x, y) => x.gap - y.gap);
+              return r[0].gap <= SPLIT_DAYS && r[1].gap - r[0].gap >= 0.5 ? r[0].a : null;
+            };
+            for (const f of files) {
+              const a = owner(f);
+              if (!a) continue;
+              if (!filesFor.has(a.id)) filesFor.set(a.id, []);
+              filesFor.get(a.id).push(f);
+            }
+            matches = candidates.filter((a) => filesFor.has(a.id));
+            const left = files.length - [...filesFor.values()].reduce((n, l) => n + l.length, 0);
+            if (!matches.length) {
+              row.status = "ambiguous";
+              row.note = `${candidates.length} different people with this name: ${candidates.map((a) => `${a.id} (${day(a.admissionDate)})`).join(", ")}`;
+              continue;
+            }
+            row.note = `split by upload date: ${matches.map((a) => `${a.id} ${filesFor.get(a.id).length} files`).join(", ")}${left ? `; ${left} files not placed` : ""}`;
           }
         } else {
           row.status = "unmatched";
@@ -256,8 +283,7 @@ async function main() {
         row.note = `${clash.id} is already matched to folder "${taken.get(clash.id)}"`;
         continue;
       }
-      const documents = classify(files);
-      const json = JSON.stringify(documents);
+      const docsFor = (a) => classify(filesFor.get(a.id) || files);
       // Update an admission when it has no documents yet, or when its documents were all
       // set by an earlier run of this script and are now different (e.g. a merged folder).
       // Documents uploaded through the new website form are never replaced (unless --overwrite).
@@ -268,7 +294,10 @@ async function main() {
         } catch {}
         const urls = Object.values(existing);
         if (OVERWRITE || !urls.length) return true;
-        return urls.every((u) => String(u).startsWith(URL_PREFIX)) && a.documents !== json;
+        return (
+          urls.every((u) => String(u).startsWith(URL_PREFIX)) &&
+          a.documents !== JSON.stringify(docsFor(a))
+        );
       });
       matches.forEach((a) => taken.set(a.id, folder));
       if (!todo.length) {
@@ -276,7 +305,7 @@ async function main() {
         continue;
       }
       row.status = "matched";
-      for (const a of todo) updates.push({ id: a.id, documents });
+      for (const a of todo) updates.push({ id: a.id, documents: docsFor(a) });
     }
 
     const header = "folder,files,uploaded,status,admissionId,admissionName,admissionDate,note";
