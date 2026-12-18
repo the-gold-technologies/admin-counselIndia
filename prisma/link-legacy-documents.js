@@ -19,7 +19,8 @@
  * Report: legacy-documents-report.csv in the current folder, one row per learner/ folder,
  * with status matched / ambiguous / unmatched / has-documents / empty.
  *
- * Fixing the leftovers: make a CSV with two columns, folder,admissionId (for example
+ * Fixing the leftovers: make a CSV with two columns, folder,admissionId (several ids may be
+ * given separated by spaces, for one person with several admissions; for example
  *   NIKHIL RAJPUTHENPURAKKAL RAJAN,adm-1873 ) and pass it with --map. Those rows win over
  * the automatic match. Safe to run again: admissions that already have documents are skipped.
  */
@@ -65,14 +66,14 @@ const RULES = [
   ],
 ];
 
-function classify(folder, files) {
+function classify(files) {
   const docs = {};
   let n = 0;
   for (const f of files) {
     const base = path.basename(f.rel).replace(/_\d{9,11}(?=\.[^.]+$)/, "");
     const rule = RULES.find(([key, re]) => !docs[key] && re.test(base));
     const key = rule ? rule[0] : `document${++n}`;
-    docs[key] = URL_PREFIX + [folder, ...f.rel.split("/")].map(encodeURIComponent).join("/");
+    docs[key] = URL_PREFIX + f.rel.split("/").map(encodeURIComponent).join("/");
   }
   return docs;
 }
@@ -118,7 +119,14 @@ async function main() {
   const prisma = new PrismaClient();
   try {
     const admissions = await prisma.admission.findMany({
-      select: { id: true, name: true, admissionDate: true, documents: true },
+      select: {
+        id: true,
+        name: true,
+        email: true,
+        mobile: true,
+        admissionDate: true,
+        documents: true,
+      },
     });
     const byId = new Map(admissions.map((a) => [a.id, a]));
     const byName = new Map();
@@ -129,17 +137,42 @@ async function main() {
     }
     const manual = readMap(MAP_FILE);
 
+    // The old site sometimes made two folders for one learner that differ only in
+    // case or spacing (AbidaKhaliq / ABIDAKHALIQ): treat them as one.
+    const groups = new Map();
+    for (const e of fs.readdirSync(LEARNER_DIR, { withFileTypes: true })) {
+      if (!e.isDirectory()) continue;
+      const k = manual.has(e.name) ? `map:${e.name}` : norm(e.name) || `raw:${e.name}`;
+      if (!groups.has(k)) groups.set(k, []);
+      groups.get(k).push(e.name);
+    }
+
+    // Several admissions with one name and the same email or mobile are the same person
+    // (re-enrolment, a second course, or a duplicate row): they all get the documents.
+    const digits = (s) =>
+      String(s || "")
+        .replace(/\D/g, "")
+        .slice(-10);
+    const samePerson = (list) =>
+      list.length > 1 &&
+      (list.every(
+        (a) => a.email && a.email.trim().toLowerCase() === list[0].email.trim().toLowerCase()
+      ) ||
+        list.every(
+          (a) => digits(a.mobile).length === 10 && digits(a.mobile) === digits(list[0].mobile)
+        ));
+
     const rows = [];
     const taken = new Map(); // admission id → folder already linked to it
     const updates = [];
-    const folders = fs
-      .readdirSync(LEARNER_DIR, { withFileTypes: true })
-      .filter((e) => e.isDirectory())
-      .map((e) => e.name)
-      .sort();
 
-    for (const folder of folders) {
-      const files = listFiles(path.join(LEARNER_DIR, folder));
+    for (const names of [...groups.values()].sort((a, b) => a[0].localeCompare(b[0]))) {
+      const folder = names.sort().join(" + ");
+      const files = names
+        .flatMap((n) =>
+          listFiles(path.join(LEARNER_DIR, n)).map((f) => ({ ...f, rel: `${n}/${f.rel}` }))
+        )
+        .sort((a, b) => (a.time || 0) - (b.time || 0) || a.rel.localeCompare(b.rel));
       const times = files.map((f) => f.time).filter(Boolean);
       const uploaded = times.length ? Math.min(...times) : null;
       const row = {
@@ -147,7 +180,7 @@ async function main() {
         files: files.length,
         uploaded: day(uploaded),
         status: "",
-        admission: null,
+        admissions: [],
         note: "",
       };
       rows.push(row);
@@ -157,19 +190,26 @@ async function main() {
         continue;
       }
 
-      let match = null;
-      if (manual.has(folder)) {
-        match = byId.get(manual.get(folder));
-        if (!match) {
+      let matches = [];
+      if (manual.has(names[0])) {
+        const ids = manual
+          .get(names[0])
+          .split(/[\s;|]+/)
+          .filter(Boolean);
+        matches = ids.map((id) => byId.get(id)).filter(Boolean);
+        if (matches.length !== ids.length) {
           row.status = "unmatched";
-          row.note = `admissionId ${manual.get(folder)} from --map not found`;
+          row.note = `admissionId from --map not found: ${ids.filter((id) => !byId.has(id)).join(" ")}`;
           continue;
         }
         row.note = "from --map";
       } else {
-        const candidates = byName.get(norm(folder)) || [];
-        if (candidates.length === 1) match = candidates[0];
-        else if (candidates.length > 1) {
+        const candidates = byName.get(norm(names[0])) || [];
+        if (candidates.length === 1) matches = candidates;
+        else if (samePerson(candidates)) {
+          matches = candidates;
+          row.note = `same person, ${candidates.length} admissions`;
+        } else if (candidates.length > 1) {
           const ranked = uploaded
             ? candidates
                 .map((a) => ({
@@ -183,17 +223,17 @@ async function main() {
             ranked[0].gap <= MAX_DAYS_APART &&
             (ranked.length < 2 || ranked[1].gap > MAX_DAYS_APART)
           ) {
-            match = ranked[0].a;
+            matches = [ranked[0].a];
             row.note = `picked from ${candidates.length} with this name by date`;
           } else {
             row.status = "ambiguous";
-            row.note = `${candidates.length} admissions with this name: ${candidates.map((a) => `${a.id} (${day(a.admissionDate)})`).join(", ")}`;
+            row.note = `${candidates.length} different people with this name: ${candidates.map((a) => `${a.id} (${day(a.admissionDate)})`).join(", ")}`;
             continue;
           }
         } else {
           row.status = "unmatched";
           // Suggestions: same first name, admitted near the upload date
-          const first = norm(folder.split(/\s+|(?=[A-Z][a-z])/)[0]);
+          const first = norm(names[0].split(/\s+|(?=[A-Z][a-z])/)[0]);
           const near =
             first.length >= 3 && uploaded
               ? admissions.filter(
@@ -209,23 +249,34 @@ async function main() {
         }
       }
 
-      row.admission = match;
-      if (taken.has(match.id)) {
+      row.admissions = matches;
+      const clash = matches.find((a) => taken.has(a.id));
+      if (clash) {
         row.status = "ambiguous";
-        row.note = `${match.id} is already matched to folder "${taken.get(match.id)}"`;
+        row.note = `${clash.id} is already matched to folder "${taken.get(clash.id)}"`;
         continue;
       }
-      let existing = {};
-      try {
-        existing = match.documents ? JSON.parse(match.documents) : {};
-      } catch {}
-      if (Object.keys(existing).length && !OVERWRITE) {
+      const documents = classify(files);
+      const json = JSON.stringify(documents);
+      // Update an admission when it has no documents yet, or when its documents were all
+      // set by an earlier run of this script and are now different (e.g. a merged folder).
+      // Documents uploaded through the new website form are never replaced (unless --overwrite).
+      const todo = matches.filter((a) => {
+        let existing = {};
+        try {
+          existing = a.documents ? JSON.parse(a.documents) : {};
+        } catch {}
+        const urls = Object.values(existing);
+        if (OVERWRITE || !urls.length) return true;
+        return urls.every((u) => String(u).startsWith(URL_PREFIX)) && a.documents !== json;
+      });
+      matches.forEach((a) => taken.set(a.id, folder));
+      if (!todo.length) {
         row.status = "has-documents";
         continue;
       }
-      taken.set(match.id, folder);
       row.status = "matched";
-      updates.push({ id: match.id, documents: classify(folder, files) });
+      for (const a of todo) updates.push({ id: a.id, documents });
     }
 
     const header = "folder,files,uploaded,status,admissionId,admissionName,admissionDate,note";
@@ -235,9 +286,9 @@ async function main() {
         r.files,
         r.uploaded,
         r.status,
-        r.admission?.id,
-        r.admission?.name,
-        day(r.admission?.admissionDate),
+        r.admissions.map((a) => a.id).join(" "),
+        r.admissions[0]?.name,
+        r.admissions.map((a) => day(a.admissionDate)).join(" "),
         r.note,
       ]
         .map(csv)
