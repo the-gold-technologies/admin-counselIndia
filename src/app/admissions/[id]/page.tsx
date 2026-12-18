@@ -105,7 +105,19 @@ export default function LearnerDetailPage() {
     ["diplomaOr12thMarksheet", "Diploma / 12th Marksheet"],
     ["tenthMarksheet", "10th Marksheet"],
     ["signature", "Signature"],
+    ["panCard", "PAN Card"],
   ];
+  // Old-site admissions can carry extra files (document1, document2, ...) whose type the
+  // file name did not reveal: show them after the known ones.
+  const extraDocuments: [string, string][] = Object.keys(documents)
+    .filter((key) => documents[key] && !DOCUMENT_LABELS.some(([k]) => k === key))
+    .map((key) => [key, key.replace(/^document(\d+)$/, "Document $1")]);
+  const shownDocuments: [string, string][] = [
+    ...DOCUMENT_LABELS.filter(([key]) => key !== "panCard" || documents.panCard),
+    ...extraDocuments,
+  ];
+  const isImageUrl = (url: string) =>
+    /\.(jpe?g|jfif|png|webp|gif|avif)(\?|$)/i.test(decodeURIComponent(url));
 
   return (
     <div className="flex flex-col gap-7 w-full max-w-6xl mx-auto pb-16 pt-2">
@@ -567,12 +579,21 @@ export default function LearnerDetailPage() {
             <div className="p-6 text-center text-gray-400 text-sm">No documents uploaded.</div>
           ) : (
             <div className="grid grid-cols-2 md:grid-cols-3 gap-5">
-              {DOCUMENT_LABELS.map(([key, label]) => (
+              {shownDocuments.map(([key, label]) => (
                 <div key={key} className="rounded-xl border border-gray-100 bg-gray-50 p-3">
                   <span className="font-bold text-gray-500 text-xs uppercase block mb-2">
                     {label}
                   </span>
-                  {documents[key] ? (
+                  {documents[key] && !isImageUrl(documents[key]) ? (
+                    <a
+                      href={documents[key]}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex h-40 items-center justify-center rounded-lg border border-gray-200 bg-white text-sm font-semibold text-blue-600 hover:underline"
+                    >
+                      Open {decodeURIComponent(documents[key]).split(".").pop()?.toUpperCase()} file
+                    </a>
+                  ) : documents[key] ? (
                     <a href={documents[key]} target="_blank" rel="noopener noreferrer">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
