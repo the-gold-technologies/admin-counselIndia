@@ -399,8 +399,7 @@ export default function LeadsTable({
             const k = col.key;
             let v: any;
             if (k === "addedOn") v = row.addedOn || formatDate(row.createdAt);
-            else if (k === "mobile")
-              v = formatLeadMobile(row.mobile, row.countryCode).display;
+            else if (k === "mobile") v = formatLeadMobile(row.mobile, row.countryCode).display;
             else if (EXTRA_KEYS.includes(k)) v = row.extraData?.[k] ?? "";
             else v = row[k] ?? "";
             return `"${String(v).replace(/"/g, '""')}"`;

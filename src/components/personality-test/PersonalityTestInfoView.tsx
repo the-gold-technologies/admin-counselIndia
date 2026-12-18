@@ -93,9 +93,7 @@ export default function PersonalityTestInfoView() {
                 </tr>
               ) : (
                 <tr className="hover:bg-gray-50/70 transition-colors duration-150">
-                  <td className="py-4.5 px-6 text-center font-bold text-gray-500 text-[14px]">
-                    1
-                  </td>
+                  <td className="py-4.5 px-6 text-center font-bold text-gray-500 text-[14px]">1</td>
                   <td className="py-4.5 px-6 font-bold text-gray-900 text-[14.5px]">{info.name}</td>
                   <td className="py-4.5 px-6 text-center">
                     <span className="inline-flex items-center px-3 py-1 rounded-lg text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">

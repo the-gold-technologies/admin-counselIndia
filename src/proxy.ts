@@ -60,6 +60,9 @@ export async function proxy(request: NextRequest) {
     /^\/api\/personality-test\/questions$/,
     /^\/api\/personality-test\/tab-result$/,
     /^\/api\/personality-test\/entries$/,
+    /^\/api\/locations\/countries$/,
+    /^\/api\/locations\/countries\/\d+\/states$/,
+    /^\/api\/locations\/states\/\d+\/cities$/,
   ];
   const PUBLIC_POST: RegExp[] = [/^\/api\/leads$/, /^\/api\/personality-test\/entries$/];
   const PUBLIC_PATCH: RegExp[] = [/^\/api\/personality-test\/entries$/];

@@ -193,9 +193,7 @@ export async function POST(request: Request) {
         email: body.email?.trim() || null,
         mobile: mobileInfo.cleanNumber || null,
         countryCode:
-          mobileInfo.dialCode ||
-          normalizeLeadCountryCode(body.countryCode || body.country) ||
-          null,
+          mobileInfo.dialCode || normalizeLeadCountryCode(body.countryCode || body.country) || null,
         state: normalizeLeadState(body.state) || null,
         city: normalizeLeadCity(body.city) || null,
         medium: body.medium || "Website Personality Test",

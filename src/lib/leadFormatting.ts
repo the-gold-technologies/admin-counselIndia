@@ -81,12 +81,7 @@ export function formatLeadMobile(
   }
 
   let display = cleanNumber;
-  if (
-    display &&
-    dialCode &&
-    !cleanNumber.startsWith("+") &&
-    !cleanNumber.startsWith(dialCode)
-  ) {
+  if (display && dialCode && !cleanNumber.startsWith("+") && !cleanNumber.startsWith(dialCode)) {
     display = `${dialCode} ${cleanNumber}`;
   }
 
